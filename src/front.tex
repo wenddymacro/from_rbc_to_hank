@@ -1,0 +1,171 @@
+\frontmatter
+\begin{titlepage}
+\setlength{\parindent}{0pt}
+\color{accent}
+\vspace*{2.2cm}
+%%zh
+{\fontsize{30}{38}\selectfont\bfseries 从 RBC 到 HANK\par}
+\vspace{0.5cm}
+{\Large 用搭积木的方法学习动态随机一般均衡模型\par}
+%%en
+{\fontsize{30}{38}\selectfont\bfseries From RBC to HANK\par}
+\vspace{0.5cm}
+{\Large Building Dynamic Stochastic General Equilibrium\\ Models Block by Block\par}
+%%
+\vspace{1.1cm}
+{\color{soft}\rule{0.35\textwidth}{0.6pt}\par}
+\vspace{1.1cm}
+\color{black}
+%%zh
+{\Large 许文立\par}
+\vspace{0.25cm}
+{\normalsize 澳门城市大学金融学院\par}
+%%en
+{\Large Wenli Xu\par}
+\vspace{0.25cm}
+{\normalsize Faculty of Finance, City University of Macau\par}
+%%
+\vspace{0.1cm}
+{\normalsize\texttt{wlxu@cityu.edu.mo}\par}
+\vfill
+{\small\color{soft}\zhen{全书、代码与数据}{Book, code and data}\zhen{：}{: }\url{https://github.com/wenddymacro/from_rbc_to_hank}\par}
+\vspace{0.15cm}
+{\small\color{soft}\zhen{2026 年 12 月}{December 2026}\par}
+\end{titlepage}
+
+%%zh
+\chapter{前言}
+
+2026 年 10 月，瑞典皇家科学院把诺贝尔经济学奖授予 Michael Woodford 和 Robert E. Hall，授奖理由是“宏观经济稳定的微观经济基础” \parencite*{nobel2026}。两位得主做的事，也是本书要教的事：从家庭和企业的决策出发，写出能够回答政策问题的宏观模型。
+
+事情要从 20 世纪 70 年代的滞胀说起。当时的政策模型建立在通胀、失业、消费和收入之间的统计关系上，石油危机之后，这些关系不再可靠。\textcite{lucas1976} 指出了原因：政策一变，人们的预期和行为随之改变，原来的统计关系也就变了。模型应当从个人和企业的决策写起，这个道理不难接受，难的是写出一个既有微观基础、又简单得可以使用的模型。\textcite{hall1978} 先解决了消费：家庭若着眼于未来安排支出，消费的变化就无法预测。\textcite{hallmishkin1982} 再用约两千户家庭的食品支出数据检验，结果相当于八成家庭这样行事，其余两成有多少收入就按比例花多少。\textcite{woodford2003} 把向前看的家庭与不能随时改价的企业放进同一个模型，归结为三方程，分别描述总需求、通胀和利率政策。这个小模型说明了中央银行怎样用利率稳定经济，也说明了预期和沟通为什么重要。今天许多中央银行和财政部门使用的模型，都是在它的基础上扩展而来的。
+
+\section*{从三方程到政策模型}
+三方程与实际使用的政策模型之间，还有很长一段路。中等规模的动态随机一般均衡（DSGE）模型往往有五六十方程，包括投资、工资、财政、银行和对外贸易。近年的研究又把代表性家庭换成收入和财富各不相同的许多家庭。初学者在这段路的两端都容易受挫：只学最小的教学模型，看不出它与政策讨论有什么关系；直接面对中等规模的模型，又看不出哪个方程回答哪个问题。DSGE 模型因此常给人两种印象：方程太多，或者假设太怪。本书的用处，就是陪读者走完中间这段路。
+
+这段路最近有了一位出色的向导。\textcite{kaplan2026} 的 \textit{Macro} 面向非专业读者，起因是研究前沿对衰退和稳定政策的认识，与政策讨论、媒体乃至大学课堂上的说法相距太远。书中从 IS--LM 模型和永久收入假说讲起，经过代表性家庭的新凯恩斯模型，一直讲到考虑预防性储蓄和非流动资产的异质性家庭新凯恩斯（HANK）模型；Kaplan 本人就是这类模型的提出者之一 \parencite{kmv2018}。书中有一个看法与本书的写法相通：模型是靠找出并替换关键假设而进步的，所谓关键假设，就是改得更接近现实之后，问题的答案也会跟着改变的假设。本书每章只加一块积木，再把新旧模型放在一起比较，就是要让读者亲手找出哪些假设是关键的。两本书适合对照着读：\textit{Macro} 用文字讲清楚这些模型的来历和政策含义，本书给出推导和可以运行的代码，并加入银行、开放经济和气候等 \textit{Macro} 没有展开的内容。
+
+第 1 章是只有家庭和企业的实际经济周期（RBC）模型，共十一方程。此后每一章只加一块积木：投资调整成本、粘性价格、粘性工资、税收与政府债务、银行、另一个国家、碳排放、月光族、收入风险，最后是有几百种财富水平的异质性家庭。两位得主的工作在书中都有着落。Hall 研究的消费决策，就是第 1 章的欧拉方程；他与 Mishkin 发现的那些按当期收入花钱的家庭，在第 9 章成为“月光族”。Woodford 模型中的通胀方程和利率规则在第 3 章推导，他所强调的产出缺口见附录第 \ref{sec:x_gap} 节。从第 9 章起，本书越过他 2003 年的模型，考察家庭之间的差别怎样改变政策的传导。
+
+每加一块积木，都回答四个问题，次序是有意安排的。先问它的\keyterm{现实经济基础}：模型不是从公理里长出来的，而是被某件解释不了的事逼出来的。所以每章从一桩真实的困惑说起，再看微观数据和宏观事实在哪里支持新的假设，又在哪里不支持。然后问它的\keyterm{微观经济基础}：谁在约束下优化，约束是什么，这里面有什么超出本模型的一般规律。弄清了这两点，才谈得上把它变成方程，包括建模、推导，以及每个方程的经济含义。最后要问它改变了什么：把新模型与上一章的模型放在同一张图里比较，再用一个现实案例检验。孔子说“温故而知新”，各章的新旧对照图可以看作这句话的插图。
+
+诺贝尔奖表彰的微观经济基础是第二个问题。本书把另外三个问题与它并列，因为有微观基础的模型仍然可能是错的：假设要对照数据，推导要能重做，结论要与别的设定比较。读完本书，读者应当能说出模型中每个方程来自谁的什么决策，判断它的结论在什么条件下成立，并且能自己动手修改它。
+
+每章末尾都有完整的模型和可以直接运行的 Dynare 代码。完整模型一节列出的是全部方程，不只是新加的，次序和编号都与代码一致，可以逐行对照。书中所有脉冲响应、数值和案例结果都由这些代码算出，正文里印出的代码就是实际运行的文件。
+
+\section*{关于典故}
+经济学的困惑很少是新的。养猴人把朝三暮四改成朝四暮三，猴子便高兴了，这是名义与实际之争；卖炭翁衣裳单薄，却担心天不够冷，这是碳价要面对的分配问题；贾府“内囊却也尽上来了”，这是全书最后一章的主角。古人遇见这些事的时候没有方程，却往往看得很准，所以书中常请他们出来说话。但他们是引子，不是证据。海瑞买肉的故事不能证明工资有粘性，数据才能。
+
+本书有中文和英文两个版本，公式、数字、图表和代码完全相同，讲的故事却不同：中文版多取中国的历史与文学，英文版多取欧美的，两版并非逐句对译。读到会心处，不妨翻翻另一版的同一节，看看同一个模型在另一种文化里是怎样被人遇见的。
+
+\section*{读者与预备知识}
+本书面向宏观经济学方向的研究生和高年级本科生，也面向需要读懂或修改 DSGE 模型的研究人员。读者应学过中级宏观、多元微积分和基本的动态优化；会写简单的 MATLAB 程序会有帮助，但不是必需。第 11、12 章用到的数值方法在正文和附录中从头讲起。
+
+\section*{怎样使用这本书}
+第 1 至第 4 章是主干，应按顺序读，读完得到一个中等规模的新凯恩斯模型。第 5 至第 8 章是四个相互独立的分支，都从第 4 章长出来，可以按兴趣选读。第 9 至第 12 章是另一条主线，研究家庭之间的差别怎样改变宏观政策的传导，应按顺序读。
+
+正文对每块积木只讲一种设定。文献中常见的其他写法，如 Rotemberg 调价成本、Kimball 聚合、资本调整成本、共同增长趋势、多国模型、碳配额市场，放在附录 \ref{app:price} 至附录 \ref{app:policy}，同样给出推导和代码。每章和每个附录末尾都有“进一步阅读”，概括近几年发表在主要英文期刊上的相关论文；各章还列出经典文献，并指出可以接着读附录的哪一节。期刊已接收、尚未刊出的论文，在参考文献中注明“待刊”。
+
+\section*{关于案例}
+每章有一个现实案例。案例的目的是示范怎样把一个政策问题翻译成模型实验，怎样用数据确定冲击的大小，以及怎样判断模型的回答是否可信。它们不是对历史事件的定论。每个案例都写明了数据来源、映射时所作的假定，以及模型没有包含的因素。模型参数取文献中的常用值，没有针对任何国家作估计。
+
+\section*{关于代码}
+本书中英文两版的 PDF、排版源文件、网页版的生成程序，以及全部模型代码、数据和计算结果，都放在公开仓库 \url{https://github.com/wenddymacro/from_rbc_to_hank}，以后的更新也在那里发布。
+
+全部代码都用 Dynare 7.1 在 MATLAB R2021a 和 GNU Octave 11 上各运行过一遍，共 73 种方案、七千五百多条脉冲响应。两边的相对差别一般不超过 $10^{-7}$；只有附录 \ref{app:real} 的中间品模型例外，因为它的变量量级相差悬殊，最大相对差别为 $2\times10^{-5}$。第 11、12 章用到 Dynare 7 新增的异质性家庭模块。书中模型的结果还与“宏观模型工坊”（MacroForge，\url{https://www.infsum.com/zh/products/macroforge/workbench}）的 Python 求解器逐项比较过：第 1 至第 8 章两边的脉冲响应相差不超过 $10^{-11}$，第 11、12 章相差不超过 $10^{-4}$；第 9、10 章则用嵌套关系检验，关掉新加的机制后应当回到上一章的模型，误差不超过 $10^{-10}$。附录中的替换设定也这样核对过，相差不超过 $10^{-7}$，多数在 $10^{-11}$ 以内。附录 \ref{app:code} 说明怎样运行代码，附录 \ref{app:forge} 说明怎样在工坊中重现各章模型。
+
+\section*{全书的积木}
+%%en
+\chapter{Preface}
+
+In October 2026 the Royal Swedish Academy of Sciences awarded the Nobel prize in economics to Michael Woodford and Robert E. Hall ``for microeconomic foundations of macroeconomic stabilisation'' \parencite*{nobel2026}. What the two laureates did is also what this book sets out to teach: how to start from the decisions of households and firms and arrive at a macroeconomic model that can answer questions about policy.
+
+The story begins with the stagflation of the 1970s. The policy models of the time rested on statistical relations between inflation, unemployment, consumption and income, and after the oil crises these relations were no longer reliable. \textcite{lucas1976} explained why: when policy changes, expectations and behaviour change with it, and so do the relations estimated from past data. That models should start from individual decisions was easy to accept. The hard part was to write one that had microeconomic foundations and was still simple enough to use. \textcite{hall1978} dealt with consumption first: if households look ahead when they decide how much to spend, changes in consumption cannot be predicted. \textcite{hallmishkin1982} then tested the idea on the food spending of some two thousand households. The data looked as if four families in five behaved in this way, while the fifth simply spent in proportion to its current income. \textcite{woodford2003} put forward-looking households and firms that cannot change their prices at will into one model and reduced it to three equations, for aggregate demand, inflation and interest-rate policy. This small model shows how a central bank can stabilise the economy by means of the interest rate, and why expectations and communication matter. Many of the models now used by central banks and finance ministries are extensions of it.
+
+\section*{From three equations to policy models}
+Between the three equations and a model used for policy lies a long road. A medium-scale dynamic stochastic general equilibrium (DSGE) model may have fifty or sixty equations, covering investment, wages, public finance, banks and foreign trade, and recent research has replaced the representative household with many households that differ in income and wealth. Newcomers can be discouraged at either end of the road. Someone who sees only the smallest teaching models can hardly tell what they have to do with policy. Someone who starts from a medium-scale model can hardly tell which equation answers which question. DSGE models therefore tend to leave one of two impressions: there are too many equations, or the assumptions are too strange. The purpose of this book is to take the reader along the road in between.
+
+The road has recently acquired an excellent guide. \textcite{kaplan2026} wrote \textit{Macro} for readers who are not specialists, because what researchers now understand about recessions and stabilisation policy is so far from what is said in policy debates, in the press and even in university courses. The book begins with the IS--LM model and the permanent income hypothesis, passes through the New Keynesian model with a representative household, and ends with heterogeneous-agent New Keynesian (HANK) models, in which households save as a precaution and hold illiquid assets. Kaplan is one of the originators of these models \parencite{kmv2018}. One of its ideas is close to the way this book is written: models improve when their crucial assumptions are found and replaced, an assumption being crucial if making it more realistic changes the answer. Here every chapter adds one block and sets the new model beside the old, so that readers can find out for themselves which assumptions are crucial. The two books can be read side by side. \textit{Macro} explains in words where the models came from and what they imply for policy. This book supplies the derivations and code that runs, and adds banks, the open economy and the climate, which \textit{Macro} leaves aside.
+
+Chapter 1 is a real business cycle (RBC) model with households and firms and eleven equations. Every later chapter adds one block: investment adjustment costs, sticky prices, sticky wages, taxes and public debt, banks, a second country, carbon emissions, hand-to-mouth households, income risk and, finally, households with hundreds of different levels of wealth. The work of both laureates has its place. The consumption decision that Hall studied is the Euler equation of Chapter 1, and the households he and Mishkin found to be spending out of current income become the hand-to-mouth households of Chapter 9. The inflation equation and the interest-rate rule of Woodford's model are derived in Chapter 3, and the output gap he stressed is the subject of Section~\ref{sec:x_gap} in the appendices. From Chapter 9 on, the book goes beyond his model of 2003 and asks how differences between households change the transmission of policy.
+
+For each block we answer four questions, and their order is deliberate. The first concerns its \keyterm{foundations in the real economy}. Models do not grow out of axioms. They are forced on us by something that the last one could not explain, so every chapter begins with a real puzzle and then asks what in the micro data and the macro record supports the new assumption, and where the support runs out. The second concerns its \keyterm{microeconomic foundations}: who optimises, subject to what constraint, and what is there in the problem that holds more generally than in this model? Only then does it make sense to turn the block into equations, to derive the conditions and to explain what each of them means. The last question is what it changes. We plot the new model against the previous one and then take it to a real episode.
+
+The microeconomic foundations honoured by the prize are the second question. The other three stand beside it because a model with microeconomic foundations can still be wrong: its assumptions have to be held against data, its derivations have to be reproducible, and its conclusions have to be compared with those of other specifications. Having finished the book, readers should be able to say whose decision each equation comes from, judge under what conditions a conclusion holds, and change the model themselves. The title of the book speaks of blocks, and the comparison is meant seriously. Six ordinary eight-studded LEGO bricks can be put together in 915,103,765 ways, as two Danes, Søren Eilers and Mikkel Abrahamsen, found independently of each other. What makes a builder is not the number of bricks but knowing what each of them is for.
+
+Each chapter ends with the complete model and Dynare code that runs as printed. The table of the complete model contains every equation and not only the new ones, in the order and with the numbers of the code, so that the two can be read side by side. Every impulse response, number and case result in the book was produced by that code; the listings are the files that were actually run.
+
+\section*{About the stories}
+The puzzles of economics are seldom new. Mr Micawber knew all about the budget constraint, though not how to observe it. Sir Walter Elliot, who owned a great house and could not pay his bills, is the hero of the last chapter. The Queen asked the London School of Economics why nobody had seen the crisis coming, and it took the profession some time to compose an answer. People met these problems long before there were equations for them, and often saw them clearly, which is why the book lets them speak. They are here to introduce the witnesses and are not witnesses themselves. No anecdote proves that wages are sticky; data may.
+
+The book exists in Chinese and in English. The equations, numbers, figures and code are the same and the stories are not. The English version draws mostly on the history and literature of Europe and America, the Chinese one on those of China, and neither is a translation of the other sentence by sentence. Readers who know both languages may enjoy looking up the same section in the other version, to see how the same model is met with in another culture.
+
+\section*{Readers and prerequisites}
+The book is written for graduate students and advanced undergraduates in macroeconomics, and for researchers who need to read or modify a DSGE model. Readers should have taken intermediate macroeconomics, multivariate calculus and some dynamic optimisation. Knowing how to write a simple MATLAB program helps but is not required. The numerical methods used in Chapters 11 and 12 are explained from scratch in the text and the appendices.
+
+\section*{How to use the book}
+Chapters 1 to 4 are the trunk and should be read in order; they end with a medium-scale New Keynesian model. Chapters 5 to 8 are four separate branches that all grow out of Chapter 4 and can be read selectively. Chapters 9 to 12 form a second trunk, on how differences between households change the transmission of macroeconomic policy, and should also be read in order.
+
+For each block the main text presents one specification. Others that are common in the literature, such as Rotemberg adjustment costs, Kimball aggregation, capital adjustment costs, a common growth trend, models with many countries and carbon allowance markets, are in Appendices~\ref{app:price} to~\ref{app:policy}, again with derivations and code. Every chapter and every appendix ends with a section on further reading, which summarises recent papers in the leading journals. In the chapters it also lists the classic references and points to the relevant appendix. Papers that have been accepted but not yet published are marked ``forthcoming'' in the bibliography.
+
+\section*{About the case studies}
+Each chapter has one case study. The purpose is to show how a policy question is translated into a model experiment, how data pin down the size of a shock, and how to judge whether the model's answer is credible. The cases are not verdicts on historical events. Each states its data sources, the assumptions made in the mapping, and what the model leaves out. Parameters are standard values from the literature; nothing is estimated for a particular country.
+
+\section*{About the code}
+Both editions of this book, with their LaTeX sources, the programs that generate the web edition, and all the model code, data and results, are in a public repository, \url{https://github.com/wenddymacro/from_rbc_to_hank}. Updates will appear there too.
+
+All the code was run with Dynare 7.1 under both MATLAB R2021a and GNU Octave 11: 73 variants and more than 7,500 impulse responses. The relative difference between the two is generally below $10^{-7}$. The one exception is the model with intermediate goods in Appendix~\ref{app:real}, whose variables differ greatly in magnitude; there the largest relative difference is $2\times10^{-5}$. Chapters 11 and 12 use the heterogeneity module introduced in Dynare 7. The results were also compared, response by response, with the Python solver of MacroForge, a companion model workshop (\url{https://www.infsum.com/zh/products/macroforge/workbench}). For Chapters 1 to 8 the two sets of impulse responses differ by less than $10^{-11}$, and for Chapters 11 and 12 by at most $10^{-4}$. Chapters 9 and 10 are checked by nesting: with the new mechanism switched off, each must return to the model of the chapter before, and does so to within $10^{-10}$. The alternatives in the appendices were compared in the same way; they agree to within $10^{-7}$, most of them to within $10^{-11}$. Appendix~\ref{app:code} explains how to run the code and Appendix~\ref{app:forge} how to reproduce the models in the workshop.
+
+\section*{The blocks}
+%%
+\begin{center}\small
+\renewcommand{\arraystretch}{1.25}
+%%zh
+\begin{tabularx}{\textwidth}{@{}r>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.3cm}@{}}
+\toprule
+章 & 新加的积木 & 它回答的问题 & 现实案例\\
+\midrule
+1 & 家庭与企业 & 生产率变化怎样造成波动 & 日本“失去的十年”\\
+2 & 习惯、调整成本、利用率 & 为什么数据中的响应是驼峰形的 & 中国 2009 年的投资扩张\\
+3 & 粘性价格 & 货币政策为什么有实际作用 & 美联储 2021 至 2023 年的政策\\
+4 & 粘性工资 & 通胀为什么对需求反应迟缓 & 西班牙 2008 至 2013 年\\
+5 & 税收与政府债务 & 财政政策通过什么起作用 & 中国 2019 年增值税下调\\
+6 & 银行 & 金融体系怎样放大冲击 & 2008 年金融危机与量化宽松\\
+7 & 第二个国家 & 贸易与汇率怎样传导政策 & 2018 至 2019 年中美关税\\
+8 & 排放与碳价 & 减排的宏观代价有多大 & 中国碳市场\\
+9 & 月光族（TANK） & 发钱为什么会增加消费 & 美国 2008 年退税\\
+10 & 收入风险（THANK） & 预防性储蓄怎样放大衰退 & 中国 2022 年居民储蓄\\
+11 & 财富分布（一资产） & 消费倾向的分布从哪里来 & 美国三轮现金发放\\
+12 & 流动性（两资产） & 有财产的人为什么也缺现金 & 中国 2023 年存量房贷降息\\
+\bottomrule
+\end{tabularx}
+%%en
+\begin{tabularx}{\textwidth}{@{}r>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.1cm}@{}}
+\toprule
+Ch. & New block & Question it answers & Case study\\
+\midrule
+1 & Households and firms & How do productivity changes cause fluctuations? & Japan's lost decade\\
+2 & Habits, investment adjustment costs, utilisation & Why are responses in the data hump-shaped? & China's 2009 investment drive\\
+3 & Sticky prices & Why does monetary policy have real effects? & The Federal Reserve in 2021--2023\\
+4 & Sticky wages & Why does inflation respond slowly to demand? & Spain in 2008--2013\\
+5 & Taxes and public debt & How does fiscal policy work? & China's 2019 VAT cut\\
+6 & Banks & How does finance amplify shocks? & The 2008 crisis and quantitative easing\\
+7 & A second country & How do trade and exchange rates transmit policy? & US--China tariffs, 2018--2019\\
+8 & Emissions and a carbon price & What does abatement cost the economy? & China's carbon market\\
+9 & Hand-to-mouth households (TANK) & Why do transfers raise consumption? & The 2008 US tax rebates\\
+10 & Income risk (THANK) & How does precautionary saving deepen recessions? & Household saving in China in 2022\\
+11 & A wealth distribution (one-asset HANK) & Where does the distribution of MPCs come from? & Three rounds of US payments\\
+12 & Liquid and illiquid assets (two-asset HANK) & Why are people with wealth short of cash? & China's 2023 mortgage rate cut\\
+\bottomrule
+\end{tabularx}
+%%
+\end{center}
+
+%%zh
+\section*{记号}
+除附录第 \ref{sec:x_gro} 节外，大写字母不用来表示总量；没有时间下标的变量表示稳态值，如 $y$ 是稳态产出。$\hat{x}_t=\log(x_t/x)$ 是对数偏离，$\E_t$ 是以 $t$ 期信息为条件的期望。资本 $k_t$ 是 $t$ 期末的存量，在 $t+1$ 期投入生产，与 Dynare 的约定一致。$\pi_t=P_t/P_{t-1}$ 是季度毛通胀率，稳态为 1；利率 $R_t$ 都是季度毛利率。图中的通胀和利率都乘以 4，以年化百分点表示。方程表行首的编号是该方程在代码中的次序，标有 \new 的方程是本章新加或改动过的。同一幅图里有几条线时，第一条是实线，其余用虚线或点线，并加空心圆、三角等标记，黑白打印也能分清。
+%%en
+\section*{Notation}
+A variable without a time subscript denotes its steady-state value, so $y$ is steady-state output. $\hat{x}_t=\log(x_t/x)$ is the log deviation from steady state, and $\E_t$ is the expectation conditional on information at date $t$. Capital $k_t$ is the stock at the end of period $t$ and is used in production at $t+1$, which matches Dynare's convention. $\pi_t=P_t/P_{t-1}$ is gross quarterly inflation, equal to one in steady state, and $R_t$ is always a gross quarterly interest rate. In the figures, inflation and interest rates are multiplied by four and shown in annual percentage points. In the tables of equations, the number at the start of a row is the equation's place in the code, and \new\ marks equations that are new or changed in that chapter. Where a figure has several lines, the first is solid and the others are broken lines with hollow circles, triangles and so on, so that they can be told apart in black and white.
+%%
+\tableofcontents

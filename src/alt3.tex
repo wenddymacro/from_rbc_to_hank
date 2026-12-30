@@ -1,0 +1,271 @@
+%%zh
+\chapter{增长与开放经济的其他设定}\label{app:world}
+本附录先让经济沿着趋势增长，再把第 7 章的两国模型扩展到任意多个国家，并补上关税以外的贸易成本、汇率冲击和碳边境调节。
+
+\section{共同增长趋势}\label{sec:x_gro}
+\subsection{设定}
+正文的模型没有增长，稳态中各变量不变。现实中产出、消费、投资和实际工资长期以相近的速度增长，工时却没有趋势。让技术 $Z_t$ 提高劳动的效率，就能同时得到这几个事实：
+%%en
+\chapter{Growth and Alternative Open Economies}\label{app:world}
+This appendix first lets the economy grow along a trend. It then extends the two-country model of Chapter 7 to any number of countries and adds trade costs other than tariffs, exchange-rate shocks and a carbon border adjustment.
+
+\section{A Common Growth Trend}\label{sec:x_gro}
+\subsection{Setup}
+The economies of the main text do not grow, and in steady state their variables are constant. In reality output, consumption, investment and real wages grow at similar rates over long periods while hours per person have no trend. Technology $Z_t$ that raises the efficiency of labour accounts for these facts together:
+%%
+\begin{equation}
+Y_t\Delta_t=e^{a_t}(u_tK_{t-1})^{\alpha}(Z_tn^d_t)^{1-\alpha},\qquad G_t=\frac{Z_t}{Z_{t-1}},\quad \log\frac{G_t}{G}=\rho_z\log\frac{G_{t-1}}{G}+\varepsilon^z_t.
+\end{equation}
+%%zh
+$a_t$ 是暂时的生产率冲击，过一段时间就消失；$\varepsilon^z_t$ 改变增速，对水平的影响是永久的。增速冲击 0.1\% 会使技术水平最终提高 $0.1\%/(1-\rho_z)$，取 $\rho_z=0.5$ 即 0.2\%。
+
+\subsection{去除趋势}
+求解器需要一个固定的稳态，所以先把有趋势的变量都除以 $Z_t$，用小写字母表示：$y_t=Y_t/Z_t$，$c_t=C_t/Z_t$，$w_t=W_t/Z_t$，$k_t=K_t/Z_t$。需要改动的是跨期的方程，因为相邻两期除以的数不同：
+%%en
+$a_t$ is a temporary productivity shock that fades away. $\varepsilon^z_t$ changes the growth rate, and its effect on the level is permanent. A growth shock of 0.1\% raises technology by $0.1\%/(1-\rho_z)$ in the end, 0.2\% for $\rho_z=0.5$.
+
+\subsection{Removing the trend}
+The solver needs a fixed steady state. We therefore divide every variable that has a trend by $Z_t$ and write the result in lower case: $y_t=Y_t/Z_t$, $c_t=C_t/Z_t$, $w_t=W_t/Z_t$, $k_t=K_t/Z_t$. The equations that change are those linking two periods, because adjacent periods are divided by different numbers:
+%%
+\begin{align}
+y_t\Delta_t&=e^{a_t}\left(\frac{u_tk_{t-1}}{G_t}\right)^{\alpha}(n^d_t)^{1-\alpha},\qquad
+k_t=(1-\delta)\frac{k_{t-1}}{G_t}+e^{\zeta_t}\left[1-S\!\left(\frac{x_t}{x_{t-1}}\right)\right]x_t,\\
+\lambda_t&=e^{z_t}\left(c_t-\frac{hc_{t-1}}{G_t}\right)^{-\sigma},\qquad
+1=\beta\E_t G_{t+1}^{-\sigma}\frac{\lambda_{t+1}}{\lambda_t}\frac{R_t}{\pi_{t+1}}.\label{eq:x_groeul}
+\end{align}
+%%zh
+边际效用的趋势是 $Z_t^{-\sigma}$，因此贴现因子由 $\beta$ 变为 $\beta G_{t+1}^{-\sigma}$。价格与工资合约中的现值以效用衡量，还要乘上随趋势增长的收入，贴现因子为 $\beta G_{t+1}^{1-\sigma}$。投资调整成本取决于去趋势后的增速，沿趋势增长不付成本。工资合约也按 $G$ 自动上调，否则没有机会重订的工人会越来越落后。
+
+\subsection{为什么工时没有趋势}
+劳动供给条件是 $\chi_tn_t^{\varphi}=\Lambda_tW_t$，右边的趋势是 $Z_t^{1-\sigma}$。\textcite{kpr1988} 证明，若要工时不变，要么取 $\sigma=1$，使收入效应与替代效应恰好抵消，要么改写效用函数。本书 $\sigma=2$，只有让劳动的负效用也按 $Z_t^{1-\sigma}$ 变动，工时才没有趋势。通常的解释是闲暇时间的价值也随技术进步而变化。
+
+\subsection{稳态}
+由 \eqref{eq:x_groeul}，稳态的实际利率为
+%%en
+The trend in marginal utility is $Z_t^{-\sigma}$, so the discount factor changes from $\beta$ to $\beta G_{t+1}^{-\sigma}$. The present values in price and wage contracts are measured in utility and multiply income, which grows with the trend, so their discount factor is $\beta G_{t+1}^{1-\sigma}$. Investment adjustment costs depend on the growth of detrended investment: growing along the trend costs nothing. Wage contracts are also raised automatically by $G$; otherwise workers who cannot reset would fall further and further behind.
+
+\subsection{Why hours have no trend}
+The labour supply condition is $\chi_tn_t^{\varphi}=\Lambda_tW_t$, and the right side has the trend $Z_t^{1-\sigma}$. \textcite{kpr1988} show that for hours to be constant either $\sigma=1$, in which case income and substitution effects cancel exactly, or the utility function has to be modified. In this book $\sigma=2$, and hours are free of a trend only if the disutility of work moves with $Z_t^{1-\sigma}$ as well. The usual interpretation is that technical progress also changes the value of leisure.
+
+\subsection{Steady state}
+By \eqref{eq:x_groeul} the steady-state real rate is
+%%
+\begin{equation}
+R=\frac{G^{\sigma}}{\beta}.
+\end{equation}
+%%zh
+\textbf{增长越快，利率越高。}将来更富裕的家庭不愿意现在储蓄，需要更高的回报。取年增长 2\%（$G=1.005$），若仍用 $\beta=0.99$，年实际利率将达到 8\% 以上，因此代码把 $\beta$ 改为 0.998，对应的年利率为 4.8\%。投资与资本之比由 $\delta$ 变为 $(G-1+\delta)/G$，投资占产出的比重由 19.6\% 升到 22.3\%：资本不仅要补足折旧，还要跟上趋势。
+%%en
+\textbf{Faster growth means a higher interest rate.} Households that will be richer in the future are reluctant to save now and require a higher return. With growth of 2\% a year ($G=1.005$) and $\beta=0.99$ the annual real rate would exceed 8\%. The code therefore sets $\beta=0.998$, which gives 4.8\%. The ratio of investment to capital changes from $\delta$ to $(G-1+\delta)/G$, and the share of investment in output rises from 19.6\% to 22.3\%: capital must make up for depreciation and also keep pace with the trend.
+%%
+\fig{1}{f29_growth}{\zhen{增速冲击 0.1\% 之后各变量的水平，与冲击前的趋势相比}{Levels after a growth shock of 0.1\%, relative to the trend before the shock}}
+%%zh
+\subsection{经济含义}
+对暂时的冲击，加入趋势几乎不改变结论，例如放松货币后产出的峰值由 0.30\% 变为 0.32\%。这是正文可以略去增长的理由。
+
+增速冲击则是新的现象。图 \ref{fig:f29_growth} 把去趋势的响应加回趋势。技术水平最终永久提高 0.2\%，产出与之大致同步，中期略微超过。投资反应更强，因为资本相对新的技术水平不足。消费一直落在趋势之后，习惯使它只能慢慢跟上。看脉冲响应图时要记住：模型输出的是去趋势后的变量，回到零不表示水平回到原处。
+
+\textcite{aguiargopinath2007} 认为，新兴经济体的周期主要来自趋势增速的变动，发达经济体的周期主要来自围绕趋势的暂时波动。好消息如果是永久的，家庭会借钱提前消费，于是消费的波动大于产出，贸易收支在繁荣时恶化。这两点正是新兴经济体的特征。
+%%en
+\subsection{Economic interpretation}
+For temporary shocks the trend changes almost nothing. The peak of output after a monetary easing, for example, goes from 0.30\% to 0.32\%. This is why the main text can leave growth out.
+
+Growth shocks are new. Figure~\ref{fig:f29_growth} adds the trend back to the detrended responses. Technology ends up permanently higher by 0.2\%. Output moves roughly in step and overshoots slightly in the medium run. Investment responds more strongly because capital is scarce relative to the new level of technology. Consumption lags behind the trend throughout, since habits allow it to catch up only slowly. When you read impulse responses, remember that the model reports detrended variables: a return to zero does not mean that the level is back where it was.
+
+\textcite{aguiargopinath2007} argue that business cycles in emerging economies come mainly from changes in trend growth and those in advanced economies from temporary fluctuations around the trend. If good news is permanent, households borrow to consume ahead of their income. Consumption is then more volatile than output, and the trade balance deteriorates in booms. Both are features of emerging economies.
+%%
+\codefile{alt_growth.mod}
+
+%%zh
+\section{多国模型与计价货币}\label{sec:x_wor}
+\subsection{从两国到多国}
+两国模型把本国以外的世界当作一个整体，无法回答涉及第三国的问题：美国加息怎样影响欧洲与中国之间的贸易？对一国加征关税，订单会转到哪里？多国模型的结构与第 7 章相同，只是每种双边关系各有一组方程。
+
+国家 $i$ 的篮子由国产品与来自各国的进口品合成：
+%%en
+\section{Many Countries and the Currency of Invoicing}\label{sec:x_wor}
+\subsection{From two countries to many}
+A two-country model treats the rest of the world as a single block and cannot answer questions that involve a third country. How does a US rate rise affect trade between Europe and China? Where do orders go when a tariff is imposed on one country? A model with many countries has the same structure as Chapter 7, with one set of equations for every bilateral relation.
+
+The basket of country $i$ combines home goods with imports from every other country:
+%%
+\begin{equation}
+m_{ij,t}=\omega_{ij}\left(\frac{p^x_{ji,t}s_{j,t}}{s_{i,t}}\right)^{-\eta}(c_{i,t}+x_{i,t}),\qquad \omega_{ii}+\sum_{j\ne i}\omega_{ij}=1.
+\end{equation}
+%%zh
+$m_{ij}$ 是 $i$ 国自 $j$ 国的进口，$p^x_{ji}$ 是 $j$ 国销往 $i$ 国的价格，以 $j$ 国的篮子计。$s_i$ 是 $i$ 国的篮子值多少个基准国的篮子，$s_i$ 下降表示 $i$ 国货币对基准国实际贬值，任意两国之间的实际汇率就是 $s_j/s_i$。有了它，$N$ 个国家只需 $N-1$ 个汇率。
+
+各国债券的头寸 $b_i$ 都以基准国货币计价，持有成本与第 7 章相同：
+%%en
+$m_{ij}$ are imports of country $i$ from country $j$, and $p^x_{ji}$ is the price at which $j$ sells to $i$, in units of $j$'s basket. $s_i$ is the value of $i$'s basket in baskets of the reference country. When it falls, $i$'s currency depreciates in real terms against that of the reference country. The real exchange rate between any two countries is $s_j/s_i$, so $N$ countries need only $N-1$ exchange rates.
+
+Bond positions $b_i$ are all denominated in the currency of the reference country, with the holding cost of Chapter 7:
+%%
+\begin{equation}
+1=\beta\E_t\frac{\lambda_{i,t+1}}{\lambda_{i,t}}\frac{R_{0,t}}{\pi_{0,t+1}}\frac{s_{i,t}}{s_{i,t+1}}e^{-\phi_eb_{i,t}},\qquad
+b_{i,t}=\frac{R_{0,t-1}}{\pi_{0,t}}b_{i,t-1}+s_{i,t}tb_{i,t},\qquad \sum_ib_{i,t}=0.
+\end{equation}
+%%zh
+\subsection{用 Dynare 的宏语言写}
+代码开头是一份名单：
+\begin{center}\file{@\#define C = ["US", "EA", "CN", "RW"]}\end{center}
+其余部分用 \file{@\#for i in C} 与 \file{@\#for j in C} 循环展开，四个国家时共有 212 个变量。增减国家只需改名单，第一个是基准国。为了让稳态容易计算，代码假定各国规模相同、进口份额均为 15\% 并平均分给其他国家。改用实际的贸易矩阵时，要保证每个国家的出口等于进口，否则稳态的净出口不为零。
+
+\subsection{出口价格以哪种货币定价}
+第 7 章假定出口企业按本国货币定价。价格有粘性时，用哪种货币报价决定了汇率变动由谁承担，文献据此区分三种情形。价格若以出口国货币固定，叫作\keyterm{生产者货币定价}（PCP），出口国货币贬值，进口国的买价立即下降，教科书里的汇率大多如此。价格若以进口国货币固定，叫作\keyterm{当地货币定价}（LCP），汇率变动只影响出口企业的利润，进口国的买价暂时不变。\textcite{devereuxengel2003} 说明，这时浮动汇率失去了调节相对价格的作用，最优的货币政策会让汇率保持不变。
+
+第三种情形最接近今天的现实。一家中国工厂向欧洲卖货，买卖双方都不在美国，合同上写的却多半是美元。无论谁卖给谁，都以美元报价，叫作\keyterm{主导货币定价}（DCP）。\textcite{gopinath2020} 提出这一设定；\textcite{boz2020} 的数据显示，以美元计价的出口约占世界出口的 23\%，而销往美国的只占 10\%（均不含大宗商品）。
+
+企业对每个目的地各有一份 Calvo 合约。设计价货币是国家 $v$ 的货币，合约价格的涨幅为
+%%en
+\subsection{Writing it in Dynare's macro language}
+The code begins with a list:
+\begin{center}\file{@\#define C = ["US", "EA", "CN", "RW"]}\end{center}
+The rest is generated by the loops \file{@\#for i in C} and \file{@\#for j in C}. With four countries there are 212 variables. To add or drop countries, change the list; the first entry is the reference country. To keep the steady state simple, the code assumes that all countries have the same size and that imports are 15\% of the basket, spread evenly over the other countries. If you use an actual trade matrix, make sure that exports equal imports for every country, or steady-state net exports will not be zero.
+
+\subsection{In which currency are export prices set?}
+In Chapter 7 exporters set prices in their own currency. When prices are sticky, the currency in which they are quoted determines who bears a change in the exchange rate, and the literature distinguishes three cases. Under \keyterm{producer currency pricing} (PCP) prices are fixed in the exporter's currency, and when it depreciates the price paid by the importer falls at once. This is the exchange rate of most textbooks. Under \keyterm{local currency pricing} (LCP) prices are fixed in the importer's currency. A change in the exchange rate affects only the exporter's profits, and the importer's price does not move for the time being. \textcite{devereuxengel2003} show that a flexible exchange rate then no longer adjusts relative prices, and that optimal monetary policy keeps it constant.
+
+The third case is the closest to the world as it is. When a factory in Shenzhen sells to a shop in Hamburg neither party is American, and yet the contract is probably in dollars. Under \keyterm{dominant currency pricing} (DCP) prices are quoted in dollars, whoever sells to whom. \textcite{gopinath2020} propose this specification. In the data of \textcite{boz2020} about 23\% of world exports are invoiced in dollars, while only 10\% go to the United States (commodities excluded in both cases).
+
+Firms have a separate Calvo contract for every destination. If prices are quoted in the currency of country $v$, the contract price grows by
+%%
+\begin{equation}
+\pi^x_{ij,t}=\frac{p^x_{ij,t}}{p^x_{ij,t-1}}\,\frac{s_{i,t}/s_{v,t}}{s_{i,t-1}/s_{v,t-1}}\,\pi_{v,t},\qquad v=\begin{cases}i&\text{PCP}\\j&\text{LCP}\\0&\text{DCP}\end{cases}
+\end{equation}
+%%zh
+把第 3 章价格方程中的 $\pi_t$ 换成 $\pi^x_{ij,t}$，就得到出口价格的方程。在代码中，三种情形只差一个字母。
+%%en
+Replacing $\pi_t$ in the price equations of Chapter 3 by $\pi^x_{ij,t}$ gives the equations for export prices. In the code the three cases differ by a single letter.
+%%
+\fig{1}{f30_world}{\zhen{美国加息 1 个百分点（年化）后的响应：三种计价货币}{Responses to a rise of 1 percentage point (annualised) in the US interest rate: three invoicing currencies}}
+%%zh
+\subsection{经济含义}
+图 \ref{fig:f30_world} 是美国加息的例子。欧元对美元实际贬值 0.6\% 至 0.8\%，三种情形差别不大，但贸易量的反应完全不同。生产者货币定价时，美国自欧元区的进口上升 0.61\%，欧元区自美国的进口下降 1.09\%，汇率把支出推向便宜的一方，一如教科书所说。换成当地货币定价，两个方向的进口都只变动 0.1\% 至 0.3\%，汇率几乎不影响贸易量。
+
+美元定价时，两个方向就不再对称。美国的进口价格不动，自欧元区的进口跟随内需下降 0.31\%；欧元区自美国的进口却下降 1.06\%。自中国的进口也下降 0.95\%，尽管欧元与人民币之间的汇率没有变：两国之间的货物以美元标价，美元升值使它们都变贵了。城门失火，殃及池鱼，说的就是这种第三方。
+
+通胀也由定价方式决定，欧元区在三种情形下分别上升 0.17、0.01 和 0.45 个百分点。美元定价使其他国家一同承受进口涨价和贸易收缩，货币贬值却得不到出口增加的好处。这是理解美元周期影响全球贸易的关键。
+
+本节假定四国规模相同，数值只用于比较三种定价方式，不能当作对实际经济的估计。
+%%en
+\subsection{Economic interpretation}
+Figure~\ref{fig:f30_world} shows a rise in the US interest rate. The euro depreciates against the dollar by 0.6\% to 0.8\% in real terms, much the same in all three cases, but trade volumes respond in entirely different ways. With producer currency pricing US imports from the euro area rise by 0.61\% and euro area imports from the US fall by 1.09\%. The exchange rate pushes spending towards the cheaper side, as the textbooks say it should. With local currency pricing imports change by only 0.1\% to 0.3\% in either direction, and the exchange rate has almost no effect on volumes.
+
+With dollar pricing the symmetry is gone. US import prices do not move, and US imports from the euro area fall by 0.31\% along with domestic demand, while euro area imports from the US fall by 1.06\%. Those from China fall by 0.95\% as well, although the exchange rate between the euro and the renminbi has not changed: goods traded between the two are priced in dollars, and the stronger dollar makes all of them more expensive. In 1971 John Connally, the US Treasury secretary, told his European colleagues that the dollar was America's currency and their problem. This is the general equilibrium version.
+
+Inflation depends on pricing too. In the euro area it rises by 0.17, 0.01 and 0.45 percentage points in the three cases. With dollar pricing other countries suffer dearer imports and shrinking trade together, and their depreciation does not bring the benefit of higher exports. This is the key to the effect of the dollar cycle on world trade.
+
+All four countries are assumed to be of the same size. The numbers serve to compare the three kinds of pricing and are not estimates for actual economies.
+%%
+\codefile{alt_world.mod}
+
+%%zh
+\section{其他贸易成本与汇率冲击}\label{sec:x_tra}
+\subsection{三种贸易成本}
+《史记·货殖列传》引过一句当时的谚语：“百里不贩樵，千里不贩籴。”柴火重而贱，运出百里就不够脚钱；粮食稍好一点，千里也是极限。两千多年以后，关税仍然只是贸易成本中的一小部分。\textcite{awv2004} 综合各种证据后认为，发达国家的贸易成本折合成从价税约为 170\%，其中国内批发零售一项约 55\%，关税与非关税壁垒只有几个百分点。
+
+这些成本对买方来说都是涨价，对一国来说却大不相同，区别在于多付的钱去了哪里。\keyterm{关税} $\tau_t$ 成为政府收入，退还家庭，没有资源被消耗。\keyterm{冰山成本} $\iota^m_t$ 则是真的没有了：运到 1 单位，须发出 $\iota^m_t$ 单位，其余在途中“融化”，好比挑夫一路吃掉了担子里的粮，运费和保险都属此类。\keyterm{分销成本} $\delta^m_t$ 介于两者之间，每单位进口品要配上 $\delta^m_t-1$ 单位国产品才能到达消费者手中，如本地的仓储、运输与零售 \parencite{bnr2003}，资源用掉了，用的却是本国人的劳动。三者写进模型，进口品的到岸价与最终采购价为
+%%en
+\section{Other Trade Costs and Exchange-Rate Shocks}\label{sec:x_tra}
+\subsection{Three kinds of trade costs}
+Adam Smith reckoned that six or eight men with a ship could carry as much between London and Edinburgh, in the same time, as fifty broad-wheeled waggons with a hundred men and four hundred horses. The waggons are gone, but tariffs are still a small part of the cost of trade. Bringing together many kinds of evidence, \textcite{awv2004} put trade costs of rich countries at the equivalent of an ad valorem tax of about 170\%. Local wholesale and retail distribution alone accounts for about 55\%, tariff and non-tariff barriers for only a few percentage points.
+
+To the buyer all these costs are the same, a higher price. To the country they are not, and what matters is where the money goes. A \keyterm{tariff} $\tau_t$ becomes government revenue and is returned to households, so that no resources are used up. An \keyterm{iceberg cost} $\iota^m_t$ is a true loss: for one unit to arrive, $\iota^m_t$ units must be shipped, and the rest ``melts'' on the way, as freight and insurance do. Smith's four hundred horses ate their share. A \keyterm{distribution cost} $\delta^m_t$ lies in between. Every imported unit needs $\delta^m_t-1$ units of home goods to reach the consumer, for local storage, transport and retailing \parencite{bnr2003}; resources are used, but they are the work of people at home. In the model, the border price of imports and the price paid by purchasers are
+%%
+\begin{equation}
+p^m_t=e_tp^*_t\iota^m_t,\qquad p^{md}_t=\tau_tp^m_t+(\delta^m_t-1)p_t,
+\end{equation}
+%%zh
+国产品市场出清变为 $y_t=d_t+g_t+(\delta^m_t-1)m_t+\iota^{m*}_tm^*_t$。
+
+\subsection{进口的调整成本}
+第 7 章的进口在关税提高的当季就大幅下降，而实际中换供应商需要时间。设进口相对国产品的用量 $r^m_t=\frac{m_t/d_t}{m_{t-1}/d_{t-1}}$ 变动时，一部分进口品被浪费，进入篮子的有效进口是
+%%en
+and market clearing for home goods becomes $y_t=d_t+g_t+(\delta^m_t-1)m_t+\iota^{m*}_tm^*_t$.
+
+\subsection{Costs of adjusting imports}
+In Chapter 7 imports drop sharply in the very quarter in which tariffs rise. In reality it takes time to change suppliers. Suppose that when the use of imports relative to home goods changes, $r^m_t=\frac{m_t/d_t}{m_{t-1}/d_{t-1}}$, part of the imports is wasted, so that effective imports are
+%%
+\begin{equation}
+m_t\left[1-\frac{\phi_m}{2}\left(r^m_t-1\right)^2\right].
+\end{equation}
+%%zh
+企业因此分期调整。短期的替代弹性很小，长期仍是 $\eta=1.5$。这与贸易文献中的发现一致：用周期波动估计的弹性低，用关税长期变动估计的弹性高。
+
+\subsection{汇率冲击}
+第 7 章的汇率完全由基本面决定。\textcite{itskhokimukhin2021} 指出，实际中的汇率波动主要来自金融市场，是投资者对不同货币资产的偏好在变。在持有外币债券的条件中加入一项 $\psi_t$：
+%%en
+Firms therefore adjust in steps. The elasticity of substitution is small in the short run and still $\eta=1.5$ in the long run. This agrees with a finding of the trade literature: elasticities estimated from cyclical fluctuations are low and those estimated from lasting tariff changes are high.
+
+\subsection{Exchange-rate shocks}
+In Chapter 7 the exchange rate is determined entirely by fundamentals. \textcite{itskhokimukhin2021} argue that exchange-rate fluctuations come mainly from financial markets, where the preferences of investors for assets in different currencies change. Add a term $\psi_t$ to the condition for holding foreign bonds:
+%%
+\begin{equation}
+1+\phi_ee_tb_t=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\frac{R^*_t}{\pi^*_{t+1}}\frac{e_{t+1}}{e_t}+\psi_t.
+\end{equation}
+%%zh
+$\psi_t$ 上升，本国投资者更想持有外币资产，本币随即贬值，直到预期升值补偿两种债券的回报差。它也可以理解为资本外流的压力。这里的持债成本写成二次式，与第 7 章的指数形式在一阶上相同。
+%%en
+When $\psi_t$ rises, home investors want more foreign assets. The home currency depreciates at once, until its expected appreciation makes up for the difference in returns. The shock can also be read as pressure for capital to leave the country. The holding cost is written as a quadratic here, which to first order is the same as the exponential form of Chapter 7.
+%%
+\fig{1}{f31_trade}{\zhen{关税、冰山成本、分销成本各上升 10\%，以及外币债券偏好上升 1 个百分点（年化）后的响应}{Responses to a 10\% rise in tariffs, iceberg costs and distribution costs, and a 1 percentage point (annualised) rise in the preference for foreign bonds}}
+%%zh
+\subsection{经济含义}
+先看图 \ref{fig:f31_trade} 中的关税。关税提高 10\%，进口当季下降 3.0\%，第五个季度降到最低，为 5.5\%；第 7 章没有调整成本，当季就下降 10.6\%。拖延的代价落在国内：进口一时减不下来，转向国产品的支出就少，产出当季下降 1.5\%，接近第 7 章的两倍。
+
+同样是进口品涨价 10\%，换成冰山成本，代价就更大，消费当季下降 0.99\%，而关税只有 0.66\%。关税收入留在国内，融化的货物却没有了。分销成本使消费下降得更多，为 1.05\%，产出却只降 0.50\%，因为增加的分销服务由国产品提供，肥水没有全流到外人田里。
+
+汇率冲击又是另一种情形，它影响价格多于产出。外币债券偏好上升 1 个百分点，本币实际贬值 1.2\%，通胀上升 1.2 个百分点，本国产出下降 0.28\%，外国产出等量上升，因为中央银行为抑制通胀而加息。净出口先略微恶化，随后改善，形成 $J$ 曲线：价格先动，数量后动 \parencite{bkk1994}。实际数据中汇率对通胀的传导比这里弱，加入上一节的当地货币定价可以缩小这一差距。
+%%en
+\subsection{Economic interpretation}
+Take the tariff in Figure~\ref{fig:f31_trade} first. When it rises by 10\%, imports fall by 3.0\% on impact and reach their low of $-5.5$\% in the fifth quarter. In Chapter 7, without adjustment costs, they fall by 10.6\% at once. The delay is paid for at home. Since imports cannot be cut quickly, less spending switches to home goods, and output falls by 1.5\% on impact, almost twice as much as in Chapter 7.
+
+If imports become 10\% dearer because of iceberg costs the damage is greater, with consumption down by 0.99\% on impact against 0.66\% for the tariff. Tariff revenue stays in the country, while goods that have melted are gone. Distribution costs lower consumption by even more, 1.05\%, but output by only 0.50\%, because the additional services are produced with home goods.
+
+The exchange-rate shock is different again and affects prices more than output. When the preference for foreign bonds rises by 1 percentage point, the home currency depreciates by 1.2\% in real terms and inflation rises by 1.2 points. Home output falls by 0.28\% and foreign output rises by as much, because the central bank raises the interest rate to contain inflation. Net exports deteriorate slightly and then improve, tracing a $J$ curve: prices move first and quantities follow \parencite{bkk1994}. In the data the pass-through of exchange rates to inflation is weaker than here. Local currency pricing, described in the last section, narrows this gap.
+%%
+\codefile{alt_trade.mod}
+
+%%zh
+\section{两国碳价与碳边境调节}\label{sec:x_cba}
+\subsection{问题}
+一国单独提高碳价，国内产品变贵，生产可能转移到没有碳价的国家，全球排放却没有减少，这称为\keyterm{碳泄漏}。\keyterm{碳边境调节}要求进口品补付两国碳价之差。欧盟的机制自 2026 年 1 月 1 日进入正式期，进口商须购买并交付证书，已在国外支付的碳价可以扣除 \parencite{eucbam2026}。
+
+\subsection{设定}
+在第 7 章的两国中各加入第 8 章的排放与减排，碳存量由两国排放共同决定。本国对每单位进口品征收
+%%en
+\section{Carbon Prices in Two Countries and a Border Adjustment}\label{sec:x_cba}
+\subsection{The question}
+When a country raises its carbon price alone, its products become more expensive. Production may move to countries without a carbon price while world emissions do not fall. This is \keyterm{carbon leakage}. A \keyterm{carbon border adjustment} makes imports pay the difference between the two carbon prices. The EU's mechanism entered its definitive period on 1 January 2026. Importers buy and surrender certificates, and a carbon price already paid abroad can be deducted \parencite{eucbam2026}.
+
+\subsection{Setup}
+We add the emissions and abatement of Chapter 8 to each of the two countries of Chapter 7; the carbon stock is determined by the emissions of both. On each unit of imports the home country charges
+%%
+\begin{equation}
+\mathcal{B}_t=\left(p^c_t-e_tp^{c*}_t\right)(1-\mu^*_t).\label{eq:x_cbam}
+\end{equation}
+%%zh
+括号内是碳价差，$1-\mu^*_t$ 是外国每单位产出的实际排放。外国企业减排越多，补征越少，因此这项政策也给外国减排的动力。进口品的买价变为 $\tau_tp^m_t+\mathcal{B}_t$，收入退还家庭。稳态中两国碳价相同，$\mathcal{B}=0$。只对进口补征是默认设定；\file{-DCBAM=2} 让两国都按差额征收或退还，本国出口因而得到补偿，相当于把碳价完全按消费地征收。
+%%en
+The first bracket is the difference in carbon prices and $1-\mu^*_t$ actual emissions per unit of foreign output. The more foreign firms abate, the less is charged, so the policy also gives them an incentive to abate. Purchasers pay $\tau_tp^m_t+\mathcal{B}_t$ for imports, and the revenue is returned to households. In steady state the two carbon prices are equal and $\mathcal{B}=0$. By default only imports are charged. With \file{-DCBAM=2} both countries charge or refund the difference, so that home exports are compensated, which amounts to levying the carbon price entirely where goods are consumed.
+%%
+\fig{1}{f32_cbam}{\zhen{本国碳价提高 10\% 后的响应}{Responses to a 10\% rise in the home carbon price}}
+%%zh
+\subsection{经济含义}
+本国碳价提高 10\%，本国排放下降 1.6\%，有没有边境调节都一样，因为减排主要由国内碳价推动。差别在贸易上（图 \ref{fig:f32_cbam}）。没有边境调节时，进口当季略升 0.01\%，外国排放微增；有边境调节时，进口下降 0.11\%，外国排放下降 0.01\%，泄漏消失。
+
+只对进口补征不能保护出口。补征使本币升值，本国出口当季的降幅由 0.04\% 扩大到 0.08\%，国内生产总值的最大降幅也由 0.04\% 变为 0.05\%。若两国都按差额征收或退还，出口当季反而上升 0.05\%。这就是欧盟内部关于是否对出口给予补偿的争论所在。
+
+这些数字都很小，原因要说清楚：模型只有一个部门，碳价约占产出的 1\%，进口占支出的 15\%。现实中的泄漏集中在钢铁、水泥、铝等少数高耗能、贸易比重大的行业，要评价具体政策，须使用多部门模型。\textcite{bbr2012} 综合十二个这类模型后认为，边境调节能有效减少泄漏、减轻高耗能行业受到的冲击，但节省的全球减排成本有限，主要后果是把一部分负担转给没有减排的国家。
+%%en
+\subsection{Economic interpretation}
+A 10\% rise in the home carbon price lowers home emissions by 1.6\%, with or without a border adjustment, since abatement is driven mainly by the domestic price. The difference is in trade (Figure~\ref{fig:f32_cbam}). Without the adjustment imports edge up by 0.01\% on impact and foreign emissions rise slightly. With it imports fall by 0.11\%, foreign emissions fall by 0.01\%, and leakage disappears.
+
+Charging imports alone does not protect exports. The charge makes the home currency appreciate, and the fall in home exports grows from 0.04\% to 0.08\% on impact. The largest fall in GDP goes from 0.04\% to 0.05\%. If both countries charge or refund the difference, exports rise by 0.05\% on impact instead. This is what the debate in the EU about compensating exporters is about.
+
+All these numbers are small, and the reason should be clear. The model has a single sector, carbon payments are about 1\% of output, and imports are 15\% of spending. Actual leakage is concentrated in a few energy-intensive and heavily traded industries such as steel, cement and aluminium. To evaluate a particular policy you need a model with several sectors. Comparing twelve models of this kind, \textcite{bbr2012} conclude that border adjustments are effective in reducing leakage and in easing the pressure on energy-intensive industries, but that they save little of the global cost of abatement and mainly shift part of the burden to countries that do not abate.
+%%
+\codefile{alt_cbam.mod}
+
+\input{readE}

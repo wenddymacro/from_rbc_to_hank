@@ -1,0 +1,389 @@
+%%zh
+\chapter{财富分布：一资产 HANK 模型}\label{ch:hank1}
+\begin{block}
+家庭不再分成两类，而是各有不同的劳动效率和资产。每户面对自己的收入风险，只能用一种资产自我保险，而且不能借债。财富分布和边际消费倾向的分布都由模型决定，并随宏观经济变动。这是标准的异质性个体新凯恩斯（HANK）模型。
+\end{block}
+
+第 9、10 章假定了谁是月光族，也假定了他们的消费倾向是 1。这一章让两者都从家庭的选择中产生。代价是模型的状态不再是几个数，而是一整个分布；好处是可以直接与微观数据对照。
+
+\section{现实经济基础}
+\subsection{李悝替农夫算的账}
+现存最早的农家收支账之一，记在《汉书·食货志》里。战国初年，李悝在魏国主政，替一户普通农家算了一笔账。一家五口种田百亩，一年收粟一百五十石，交税十五石，口粮九十石，剩下四十五石，每石卖三十钱，得一千三百五十钱。社祭与尝新用去三百，穿衣要一千五百，“不足四百五十”。这还是平年，李悝接着说，“不幸疾病死丧之费，及上赋敛，又未与此”。
+
+这笔账就是本章的预算约束，后面那句话就是本章的收入风险。账上短了四百五十钱，怎么办？晁错在两百多年后的《论贵粟疏》里给出了答案：手里有粮的半价急卖，没有的去借加倍偿还的高利贷，“于是有卖田宅鬻子孙以偿责者矣”。同样一场水旱，家底厚的人家动用存粮，家底薄的人家卖田，田产于是由薄处流向厚处。
+
+《老子》早已看清了这个方向：“天之道，损有余而补不足。人之道则不然，损不足以奉有余。”杜甫看见的则是结果：“朱门酒肉臭，路有冻死骨。”思想家感叹，诗人愤怒，经济学家的任务要冷静一些：能不能造出一个模型，里面的人生来相同，既没有好人也没有坏人，单凭运气与账本，就自己长出贫富来？
+
+\subsection{财富非常集中}
+数据中的集中程度见于美联储的分配金融账户：2026 年三季度，美国最富的 10\% 家庭拥有约 68\% 的净财富，最穷的一半只有 2.5\%。本章的模型得到 47\% 与 4\%。它能解释底部为什么几乎没有财富，但低估了顶部的集中，因为只有劳动收入风险，没有创业、遗产和资产回报的差别。换句话说，它更懂李悝的农夫，不太懂杜甫的朱门。
+
+\subsection{谁会把钱花掉}
+宏观经济学关心分布，不只为了公平，也因为分布决定总需求。第 \ref{ch:tank} 章介绍过退税研究。\textcite{fhn2021} 用挪威的彩票中奖者与税务记录提供了更干净的证据：流动资产少、中奖额小的家庭当年几乎全部花掉，流动资产多、中奖额大的家庭也花掉将近一半；其后几年还会继续花一部分。后一点很重要，\textcite{ars2024} 称之为\keyterm{跨期边际消费倾向}：今天的一笔收入怎样影响今后每一期的消费。月光族模型中它只有第一期不为零，代表性家庭模型中它处处接近于零，两者都与数据不符。要让它既在当季较高、又在以后慢慢消退，就需要一群境况各异的家庭。
+
+个人收入风险的大小也有据可查。工资的对数近似服从持久的自回归过程，好运气和坏运气都要过很久才散去。本章取季度自相关 0.966，对数标准差 0.5，与美国税后收入的离散程度大致相当，并用 Rouwenhorst 方法离散成 7 个状态；这种方法对持久的过程较为准确 \parencite{kopecky2010}。
+
+\section{微观经济基础}
+\subsection{缓冲存货：不耐烦与不放心的平衡}
+设想一个收入时高时低的家庭。收入高时存一点，收入低时动用。它为什么不一直存下去？因为它比市场利率要求的更没有耐心：等待的回报不足以补偿等待本身。防备风险的动机与急于消费的动机相互平衡，于是每个家庭都有一个目标财富。低于目标时多存，高于目标时多花，仓里总有一点粮，却不会堆成山。
+
+这一机制产生两个可观察的结果。连续遇到坏运气的家庭会把资产用光，碰到借贷约束，这时多得 1 元就花掉 1 元。连续遇到好运气的家庭会积累大量财富，消费几乎只取决于长期收入。消费倾向随财富上升而下降，这就是 \textcite{carroll1997} 所说的凹的消费函数。凹性意味着第 9 章的协方差不再由假定给出：把钱从富人移到穷人，总消费必然增加，移多少、增多少，都可以算。
+
+\subsection{富不过三代，贫富却常在}
+所有家庭偏好相同，面对的风险也相同，差别只来自运气的历史。\textcite{huggett1993} 与 \textcite{aiyagari1994} 证明，大量这样的家庭会形成稳定的财富分布：单个家庭不停地上下移动，分布的形状却不变。“富不过三代”说的是个人，“朱门”与“路旁”说的是分布，两句话可以同时成立，好比河水日夜流动，河的样子不变。
+
+这一理论还有一条推论，与第 10 章相呼应。既然人人都想多存一点以防万一，资产的价格就会被抬高，均衡利率必定低于家庭的时间偏好率。下文会看到，这不只是经济上的倾向，还是分布能够稳定的数学条件。
+
+\section{建模}
+\subsection{家庭}
+家庭 $i$ 的劳动效率 $e_{it}$ 服从马尔可夫链，均值为 1。它解如下问题：
+%%en
+\chapter{A Wealth Distribution: The One-Asset HANK Model}\label{ch:hank1}
+\begin{block}
+Households no longer fall into two groups. Each has its own labour productivity and its own assets, faces its own income risk, can insure only by holding a single asset, and cannot borrow. The distribution of wealth and the distribution of marginal propensities to consume are both determined by the model and move with the macroeconomy. This is the standard heterogeneous-agent New Keynesian (HANK) model.
+\end{block}
+
+Chapters 9 and 10 assumed who is hand-to-mouth and assumed that their propensity to consume is one. In this chapter both come out of households' choices. The price is that the state of the model is no longer a few numbers but a whole distribution. The reward is that it can be compared directly with micro data.
+
+\section{Foundations in the Real Economy}
+\subsection{Are the rich different?}
+``They are different from you and me,'' F.\ Scott Fitzgerald wrote of the very rich in 1926. The reply usually credited to Ernest Hemingway is that yes, they have more money. The exchange never quite took place, but it describes two schools of thought about inequality. For Fitzgerald the rich have different minds. For Hemingway they have the same minds and different bank balances.
+
+The model of this chapter takes Hemingway's side as far as it will go. Everybody in it is born with the same preferences and faces the same risks. There are no hard workers and no spendthrifts, no noble poor and no wicked rich. There is only luck, a budget and a rule that nobody will lend you money. The question is whether that is enough for rich and poor to emerge by themselves, and how much of what we see it can explain. The Gospel of Matthew had described the outcome: ``For unto every one that hath shall be given, and he shall have abundance: but from him that hath not shall be taken away even that which he hath.'' What was missing was the mechanism.
+
+\subsection{Wealth is highly concentrated}
+According to the Federal Reserve's Distributional Financial Accounts, in the third quarter of 2026 the richest 10\% of US households held about 68\% of net worth and the poorer half 2.5\%. The model gives 47\% and 4\%. It explains why there is almost no wealth at the bottom but understates concentration at the top, because it has labour income risk only and no entrepreneurship, bequests or differences in returns. Hemingway accounts for the lower half of the distribution, then, and Fitzgerald may have had a point about the top.
+
+\subsection{Who spends the money?}
+Macroeconomists care about distribution for its own sake and also because it decides total demand. Chapter~\ref{ch:tank} described the studies of tax rebates. \textcite{fhn2021} provide cleaner evidence from lottery winners and tax records in Norway. Those with few liquid assets who win small prizes spend almost all of it in the year of winning. Those with many liquid assets who win large prizes still spend nearly half, and winners go on spending part of the rest in the following years. This last point is important. \textcite{ars2024} speak of \keyterm{intertemporal marginal propensities to consume}: how income received today affects consumption in every later period. In the hand-to-mouth model only the first of them is non-zero, and in the representative-household model all are close to zero. Neither fits the data. To obtain a response that is strong in the first quarter and fades slowly afterwards, one needs a crowd of households in different circumstances.
+
+How large individual income risk is can also be measured. The logarithm of individual wages is well described by a persistent autoregression, in which good and bad luck both take a long time to wear off. We set the quarterly autocorrelation to 0.966 and the standard deviation of logs to 0.5, roughly the dispersion of US after-tax incomes. The process is approximated by 7 states with the Rouwenhorst method, which is accurate for persistent processes \parencite{kopecky2010}.
+
+\section{Microeconomic Foundations}
+\subsection{Buffer stocks: impatience against worry}
+Imagine a household whose income goes up and down. It saves a little when income is high and draws on savings when income is low. Why does it not go on saving for ever? Because it is less patient than the market interest rate requires: the return to waiting does not make up for the waiting. The wish to guard against risk and the wish to consume soon balance each other, and each household has a target level of wealth. Below it households save more, above it they spend more. There is always something in the larder, and it is never full.
+
+This has two observable consequences. Households with a run of bad luck use up their assets and hit the borrowing constraint, and then spend every extra unit they receive. Households with a run of good luck accumulate a great deal, and their consumption depends almost only on long-run income. The propensity to consume falls as wealth rises: the concave consumption function of \textcite{carroll1997}. Concavity means that the covariance of Chapter 9 is no longer assumed. Money moved from rich to poor must raise total consumption, and by how much can be computed.
+
+\subsection{Shirtsleeves to shirtsleeves}
+All households have the same preferences and face the same risks; they differ only in their history of luck. \textcite{huggett1993} and \textcite{aiyagari1994} show that a large number of such households forms a stable distribution of wealth. Individuals keep moving up and down while the shape of the distribution stays the same. The American saying that a family goes from shirtsleeves to shirtsleeves in three generations is about individuals, the observation that the poor are always with us is about the distribution, and there is no contradiction between them. The water in a river is never the same and the river is.
+
+The theory has a corollary that echoes Chapter 10. Since everyone wants to hold a little extra just in case, assets are dear, and the equilibrium interest rate must lie below households' rate of time preference. We shall see that this is not only an economic tendency but the mathematical condition for a stable distribution to exist.
+
+\section{Setting Up the Model}
+\subsection{Households}
+The labour productivity $e_{it}$ of household $i$ follows a Markov chain with mean 1. The household solves
+%%
+\begin{equation}
+V_t(e_{it},a_{it-1})=\max_{c_{it},a_{it}\ge0}\;e^{z_t}\left[\frac{c_{it}^{1-\sigma}}{1-\sigma}-\chi\frac{n_t^{1+\varphi}}{1+\varphi}\right]+\beta_h\E_tV_{t+1}(e_{it+1},a_{it}),\label{eq:h1_bell}
+\end{equation}
+\begin{equation}
+c_{it}+a_{it}=r^a_ta_{it-1}+Z_te_{it}+tr_t.\label{eq:h1_bc}
+\end{equation}
+%%zh
+$r^a_t$ 是资产的毛回报，$Z_t$ 是效率为 1 的家庭的非资产收入。工会仍统一决定工时，所以家庭只选择消费与储蓄。$\beta_h$ 是家庭自己的贴现因子，由资产市场出清反推。
+
+\subsection{资产与收入}
+家庭只持有一种资产，它是一个共同基金的份额，基金持有企业股权和政府债券。企业每期净派息 $d_t=y_t-w_tn^d_t-x_t$，其中 $\varsigma$ 的比例可以在市场上交易，其余直接按劳动效率分给家庭，相当于奖金和不能转让的经营收入：
+%%en
+$r^a_t$ is the gross return on assets and $Z_t$ the non-asset income of a household with productivity 1. The union still sets hours for all, so households choose only consumption and saving. $\beta_h$ is the household's own discount factor, backed out from asset market clearing.
+
+\subsection{Assets and income}
+Households hold a single asset, a share in a mutual fund that owns the equity of firms and government bonds. Firms pay out $d_t=y_t-w_tn^d_t-x_t$ net each period. A fraction $\varsigma$ of this can be traded in the market; the rest goes directly to households in proportion to productivity, like bonuses and business income that cannot be sold:
+%%
+\begin{align}
+v_t&=\E_t\frac{\pi_{t+1}}{R_t}\left(v_{t+1}+\varsigma d_{t+1}\right),\label{eq:h1_v}\\
+r^a_t&=\frac{v_t+\varsigma d_t+R_{t-1}b_{t-1}/\pi_t}{v_{t-1}+b_{t-1}},\label{eq:h1_ra}\\
+Z_t&=w_tn^d_t-t_t+(1-\varsigma)d_t.
+\end{align}
+%%zh
+$v_t$ 是可交易股权的价值。利率意外上升时 $v_t$ 立刻下降，$r^a_t$ 当期大跌，持有资产多的家庭损失最大。企业用市场利率贴现将来的利润，不再用某个家庭的随机贴现因子，因为家庭之间已经没有共同的边际效用。
+
+\subsection{加总}
+以 $D_t(e,a)$ 表示期初的家庭分布，则
+%%en
+$v_t$ is the value of tradable equity. When the interest rate rises unexpectedly $v_t$ falls at once, $r^a_t$ drops in the same period, and households with many assets lose most. Firms discount future profits at the market interest rate and no longer with some household's stochastic discount factor, because households no longer share a common marginal utility.
+
+\subsection{Aggregation}
+Let $D_t(e,a)$ be the distribution of households at the start of the period. Then
+%%
+\begin{equation}
+c_t=\int c_t(e,a)\,\dd D_t,\qquad A_t=\int a_t(e,a)\,\dd D_t=v_t+b_t,\qquad \lambda^u_t=\int e\,e^{z_t}c_t(e,a)^{-\sigma}\dd D_t.
+\end{equation}
+%%zh
+第一式进入商品市场，第二式是资产市场出清，第三式供工会定工资时使用。
+
+\section{推导}
+\subsection{家庭的最优条件}
+由 \eqref{eq:h1_bell}，欧拉方程带不等号：
+%%en
+The first enters the goods market, the second is asset market clearing, and the third is used by the union in setting wages.
+
+\section{Derivation}
+\subsection{Household optimality}
+From \eqref{eq:h1_bell} the Euler equation comes with an inequality:
+%%
+\begin{equation}
+e^{z_t}c_{it}^{-\sigma}\ge\beta_h\E_t\,V^a_{t+1}(e_{it+1},a_{it}),\quad\text{\zhen{当 $a_{it}>0$ 时取等号}{with equality if $a_{it}>0$}};\qquad V^a_t=r^a_te^{z_t}c_{it}^{-\sigma}.\label{eq:h1_euler}
+\end{equation}
+%%zh
+碰到约束的家庭希望今天多消费却借不到钱，所以左边大于右边。它的消费等于手中的现金，李悝的农夫大半辈子都活在这个不等号上。
+
+\subsection{稳态为什么要求 $\beta_hR<1$}
+如果 $\beta_hR\ge1$，预防动机没有对手，每个家庭都会无限积累。因此资产总量有限的均衡必有 $\beta_hR<1$。在本章，利率与第 9 章相同，$R=1/\beta$，再选 $\beta_h$ 使家庭愿意持有的资产恰好等于年产出的一半（季度产出的 2 倍）。结果是 $\beta_h=0.9696$，明显低于 $\beta=0.99$。
+
+\subsection{求家庭的决策：内生网格法}
+直接求解要对每个状态搜索最优储蓄，很慢。\textcite{carroll2006} 的办法是反过来做，不问“手里有这么多钱，该存多少”，而问“存了这么多的人，当初手里有多少钱”。先固定一组\emph{期末}资产 $a'$，用上一轮的 $V^a$ 算出右边 $\beta_h\E V^a(e',a')$；由 \eqref{eq:h1_euler} 便直接得到消费 $c=[\beta_h\E V^a]^{-1/\sigma}$，不需要搜索；再由预算约束得到与之对应的期初现金 $c+a'$。这样求出的现金点并不落在原来的网格上，所以用插值把结果换回固定的期初网格；现金低于最低一点时，家庭受约束，$a'=0$。最后更新 $V^a$，重复以上步骤直到收敛。倒着走，每一步都是算术。
+
+\subsection{求分布：直方图法}
+给定储蓄决策，\textcite{young2010} 把每个网格点上的家庭按距离分给相邻的两个资产点，再按马尔可夫链分配效率。这得到一个转移矩阵 $\mathcal{T}$，稳态分布满足 $D=\mathcal{T}'D$，是一个线性方程组。河的样子，就是这个方程组的解。
+
+\subsection{动态：序列空间方法}\label{sec:h1_ssj}
+难点在动态。分布是状态变量，本章的分布有 $7\times200=1400$ 个点。\textcite{ks1998} 用少数几个矩近似分布，\textcite{reiter2009} 把所有点都放进线性系统。本书用 \textcite{abrs2021} 的\keyterm{序列空间方法}。
+
+想法很简单。家庭并不关心别人有多少钱，对家庭部门来说，全部宏观信息就是几条路径：资产回报、收入、转移、偏好。总消费因而是这些路径的函数，$c_t=\mathcal{C}_t(\{r^a_s,Z_s,tr_s,z_s\}_{s\ge0})$。在一阶近似下，
+%%en
+A constrained household would like to consume more today but cannot borrow, so the left side exceeds the right. Its consumption equals its cash.
+
+\subsection{Why steady state requires $\beta_hR<1$}
+If $\beta_hR\ge1$ nothing would hold back the precautionary motive, and every household would accumulate without limit. An equilibrium with finite assets must have $\beta_hR<1$. Here the interest rate is that of Chapter 9, $R=1/\beta$, and we choose $\beta_h$ so that desired assets equal half of annual output (twice quarterly output). This gives $\beta_h=0.9696$, clearly below $\beta=0.99$.
+
+\subsection{Solving for household decisions: the endogenous grid method}
+A direct solution would search for optimal saving at every state, which is slow. \textcite{carroll2006} works backwards. Instead of asking how much people with a given amount of cash should save, he asks how much cash people must have had who saved a given amount. Fix a set of \emph{end-of-period} assets $a'$ and compute the right side $\beta_h\E V^a(e',a')$ with $V^a$ from the last iteration. Consumption then follows directly from \eqref{eq:h1_euler}, $c=[\beta_h\E V^a]^{-1/\sigma}$, without any search, and the budget constraint gives the corresponding cash at the start of the period, $c+a'$. These points do not lie on the original grid, so interpolate back to the fixed grid of initial assets; where cash is below the lowest point the household is constrained and $a'=0$. Update $V^a$ and repeat until convergence. Going backwards turns every step into arithmetic.
+
+\subsection{Solving for the distribution: the histogram method}
+Given saving decisions, \textcite{young2010} assigns the households at each grid point to the two neighbouring asset points according to distance and distributes them over productivity by the Markov chain. This gives a transition matrix $\mathcal{T}$. The stationary distribution satisfies $D=\mathcal{T}'D$, a system of linear equations whose solution is the shape of the river.
+
+\subsection{Dynamics: the sequence-space method}\label{sec:h1_ssj}
+The hard part is the dynamics. The distribution is a state variable, here with $7\times200=1400$ points. \textcite{ks1998} approximate it by a few moments, and \textcite{reiter2009} puts all the points into a linear system. We use the \keyterm{sequence-space method} of \textcite{abrs2021}.
+
+The idea is simple. Households do not care how much money other people have. All that they need to know about the macroeconomy is a few paths: asset returns, income, transfers, preferences. Aggregate consumption is therefore a function of those paths, $c_t=\mathcal{C}_t(\{r^a_s,Z_s,tr_s,z_s\}_{s\ge0})$. To first order,
+%%
+\begin{equation}
+\dd\mathbf{c}=\mathbf{M}^r\dd\mathbf{r}^a+\mathbf{M}\,\dd\mathbf{Z}+\mathbf{M}^{tr}\dd\mathbf{tr}+\mathbf{M}^z\dd\mathbf{z},\label{eq:h1_jac}
+\end{equation}
+%%zh
+粗体表示从 0 到 $T-1$ 期的整条路径，$\mathbf{M}$ 是 $T\times T$ 的雅可比矩阵，第 $(t,s)$ 个元素是 $s$ 期收入增加 1 对 $t$ 期消费的作用。分布不再出现，它已经被“消化”在矩阵里。\textcite{abrs2021} 找到了只用一次向后迭代和一次向前迭代就算出整个矩阵的办法。其余宏观方程也写成路径的形式，全部联立，就是一个普通的线性方程组。附录 A 给出计算步骤。
+
+Dynare 7 的异质性模块用的正是这一方法，截断长度 $T=300$。
+
+\subsection{跨期凯恩斯交叉}
+把 \eqref{eq:h1_jac} 与商品市场结合，可以看出放大机制。暂时略去投资并固定实际利率，$\dd\mathbf{y}=\dd\mathbf{g}+\mathbf{M}(\dd\mathbf{y}-\dd\mathbf{t})$。\textcite{ars2024} 称它为\keyterm{跨期凯恩斯交叉}。它与教科书的凯恩斯交叉形式相同，只是边际消费倾向换成了矩阵：今天的支出成为别人今天的收入，后者又部分花在明天、后天。赤字融资的支出因此有持久的作用。
+
+\section{经济含义}
+\subsection{稳态中的家庭}
+%%en
+Bold letters are whole paths from period 0 to $T-1$, and $\mathbf{M}$ is a $T\times T$ Jacobian whose element $(t,s)$ is the effect on consumption at $t$ of one more unit of income at $s$. The distribution no longer appears; it has been absorbed into the matrices. \textcite{abrs2021} found a way of computing the entire matrix with one backward and one forward iteration. The other macro equations are written in terms of paths as well, and together they are an ordinary system of linear equations. Appendix A gives the steps.
+
+This is the method used by the heterogeneity module of Dynare 7, with a truncation of $T=300$.
+
+\subsection{The intertemporal Keynesian cross}
+Combining \eqref{eq:h1_jac} with the goods market shows how amplification works. Leave out investment and hold the real rate fixed: $\dd\mathbf{y}=\dd\mathbf{g}+\mathbf{M}(\dd\mathbf{y}-\dd\mathbf{t})$. \textcite{ars2024} call this the \keyterm{intertemporal Keynesian cross}. It has the form of the textbook Keynesian cross with a matrix in place of the marginal propensity to consume: spending today is somebody's income today, part of which is spent tomorrow and the day after. Deficit-financed spending therefore has lasting effects.
+
+\section{Economic Interpretation}
+\subsection{Households in steady state}
+%%
+\fig{1}{f11_household}{\zhen{稳态中的家庭：各财富十分位的季度边际消费倾向、财富洛伦兹曲线、跨期边际消费倾向}{Households in steady state: quarterly MPC by wealth decile, Lorenz curve of wealth, and intertemporal MPCs}}
+%%zh
+图 \ref{fig:f11_household} 概括了稳态。平均季度边际消费倾向为 0.23，一年累计 0.37。它们不是假定，而是模型的结果。最穷的十分之一恰好为 1，第二个十分位为 0.82，第三个就降到 0.13，最富的只有 0.03。17\% 的家庭资产为零。生来一模一样的人，走着走着，对同一张百元钞票的看法已经判若两人。
+
+右图是跨期边际消费倾向。收到 1 元后当季花 0.23 元，此后每季花 0.05 至 0.03 元，持续很久。第一年 0.37 低于挪威数据，那里反应最弱的一组也接近一半。这说明只有一种资产、而且总资产仅为年产出一半的模型，仍然低估了消费反应。
+
+\subsection{加息怎样影响消费}
+%%en
+Figure~\ref{fig:f11_household} summarises the steady state. The average quarterly MPC is 0.23, and 0.37 over a year. These are results of the model, not assumptions. In the poorest tenth it is exactly one, in the second decile 0.82, in the third already 0.13, and in the richest only 0.03. Seventeen per cent of households have no assets. People who started out identical have come to see quite different things in the same hundred-dollar bill.
+
+The right panel shows the intertemporal MPCs. Of one unit received, households spend 0.23 in the same quarter and then between 0.05 and 0.03 per quarter for a long time. The first-year figure of 0.37 is below the Norwegian evidence, where even the group with the weakest response spends nearly half. A model with one asset, and with total assets of only half of annual output, still understates the response of consumption.
+
+\subsection{How a rate rise affects consumption}
+%%
+\fig{0.72}{f11_split}{\zhen{加息 1 个百分点（年化）后消费响应的分解}{Decomposition of the consumption response to a rate rise of 1 percentage point (annualised)}}
+%%zh
+消费当季下降 0.44\%，与代表性家庭模型的 0.43\% 几乎一样。总量相同，原因却不同。由 \eqref{eq:h1_jac}，消费的变动可以精确分成两部分（图 \ref{fig:f11_split}）。一部分来自资产回报，即直接效应，约占当季降幅的四分之三，它包括跨期替代，也包括股权价值下跌的损失。另一部分来自可支配收入，即间接效应，约占四分之一：工作减少，工资收入下降。间接效应来得小，却走得慢，一年后已成为主要部分。
+
+代表性家庭模型中，直接效应占九成以上，加息就是一道写给所有人的跨期算术题。异质性越强，利率越是通过收入而不是通过跨期替代起作用，许多家庭不是因为利率高才少花钱，而是因为加班没有了才少花钱。中央银行就越依赖劳动市场和财政政策的配合。
+
+\subsection{转移支付}
+普遍发放季度产出的 1\%，用债务融资，产出当季上升 0.21\%，消费上升 0.37\%，约为第 9 章的一半，因为平均消费倾向较低。但作用更持久：第一年平均消费仍高 0.12\%。没有花掉的钱留在家庭手中，以后慢慢花。
+
+\begin{insight}
+代表性家庭模型问：“利率变了，家庭把消费在时间上挪动多少？”HANK 模型问：“谁的收入变了，他手里有多少钱？”两种问法对加息的总量答案可以相同，对财政政策的答案则完全不同。
+\end{insight}
+
+\section{完整模型}
+%%en
+Consumption falls by 0.44\% in the quarter, almost the same as the 0.43\% in the representative-household model. The total is the same and the reasons are not. By \eqref{eq:h1_jac} the change in consumption can be split exactly into two parts (Figure~\ref{fig:f11_split}). One comes from asset returns, the direct effect. It accounts for about three quarters of the fall in the first quarter and includes intertemporal substitution as well as the loss from lower equity values. The other comes from disposable income, the indirect effect, and accounts for about a quarter: there is less work and wage income falls. The indirect effect starts small and fades slowly, and after a year it is the larger part.
+
+With a representative household the direct effect is more than nine tenths, and a rate rise is an exercise in intertemporal arithmetic set for everybody. The greater the heterogeneity, the more the interest rate works through income and the less through substitution. Many households spend less not because credit has become dear but because there is no more overtime. The central bank depends all the more on the labour market and on fiscal policy.
+
+\subsection{Transfers}
+A universal transfer of 1\% of quarterly output, financed by debt, raises output by 0.21\% and consumption by 0.37\% in the quarter. This is about half of the effect in Chapter 9, because the average propensity to consume is lower. But the effect lasts longer: over the first year consumption is still 0.12\% higher on average. Money that has not been spent stays with households and is spent slowly later.
+
+\begin{insight}
+A representative-household model asks: ``The interest rate has changed; how far do households shift consumption over time?'' A HANK model asks: ``Whose income has changed, and how much money do they have?'' For the total effect of a rate rise the two questions can have the same answer. For fiscal policy the answers are quite different.
+\end{insight}
+
+\section{The Complete Model}
+%%
+%%zh
+本章的代码有两个 \file{model} 块，所以方程表也分成两张，各自编号。表 \ref{tab:h1_hh} 是一户的四方程，家家都一样，不同的只是各人的效率 $e_{it}$ 与手里的资产。表 \ref{tab:h1_eq} 是三十四个总量方程，标 \new 的是相对第 9 章新加或改动的。持有企业的是基金而不是某一类家庭，企业于是用 $\pi_{t+1}/R_t$ 代替 $\beta\lambda_{t+1}/\lambda_t$ 贴现，投资需求、资本价值与定价的两个现值都随之改写。两张表靠 $r^a_t$、$Z_t$、$tr_t$ 与三个积分连在一起：总量告诉每一户行情如何，每一户的决定加起来又成为总量。
+%%en
+The code of this chapter has two \file{model} blocks, so there are two tables of equations, each with its own numbering. Table~\ref{tab:h1_hh} has the four equations of one household. They are the same for all; what differs is individual productivity $e_{it}$ and the assets in hand. Table~\ref{tab:h1_eq} has the thirty-four equations of the aggregates, with \new\ marking those that are new or changed relative to Chapter 9. Firms are owned by the fund and not by one type of household, so they discount with $\pi_{t+1}/R_t$ in place of $\beta\lambda_{t+1}/\lambda_t$, which rewrites investment demand, the value of capital and the two present values in price setting. The two tables are joined by $r^a_t$, $Z_t$, $tr_t$ and three integrals. The aggregates tell each household how the world is, and what the households decide, added up, becomes the aggregates.
+%%
+\begin{eqtable}{\zhen{第 11 章的完整模型：每户的方程}{The complete model of Chapter 11: each household}}{tab:h1_hh}
+ & \zhen{欧拉方程与借贷约束}{Euler equation and borrowing constraint}\new & $e^{z_t}c_{it}^{-\sigma}-\beta_h\E_tV^a_{i,t+1}\ge0\ \perp\ a_{it}\ge0$\\
+ & \zhen{预算约束}{Budget constraint}\new & $c_{it}+a_{it}=r^a_ta_{i,t-1}+Z_te_{it}+tr_t$\\
+ & \zhen{包络条件}{Envelope condition}\new & $V^a_{it}=r^a_te^{z_t}c_{it}^{-\sigma}$\\
+ & \zhen{按效率加权的边际效用}{Marginal utility weighted by productivity}\new & $\mu_{it}=e_{it}e^{z_t}c_{it}^{-\sigma}$\\
+\end{eqtable}
+\begin{eqtable}{\zhen{第 11 章的完整模型：总量方程}{The complete model of Chapter 11: aggregates}}{tab:h1_eq}
+\eqgroup{\zhen{加总、派息与资产回报}{Aggregation, payouts and asset returns}}
+ & \zhen{总消费}{Aggregate consumption}\new & $c_t=\int c_{it}\,\dd i$\\*
+ & \zhen{工会使用的边际效用}{Marginal utility used by the union}\new & $\lambda^u_t=\int\mu_{it}\,\dd i$\\*
+ & \zhen{家庭资产总和}{Household assets}\new & $A_t=\int a_{it}\,\dd i$\\
+ & \zhen{企业净派息}{Net payouts of firms}\new & $d_t=y_t-w_tn^d_t-x_t$\\
+ & \zhen{基金的股权价值}{Equity value of the fund}\new & $v_t=\E_t\frac{\pi_{t+1}}{R_t}(v_{t+1}+\varsigma d_{t+1})$\\
+ & \zhen{资产回报}{Return on household assets}\new & $r^a_t=\frac{v_t+\varsigma d_t+R_{t-1}b_{t-1}/\pi_t}{v_{t-1}+b_{t-1}}$\\
+ & \zhen{非资产收入}{Non-asset income}\new & $Z_t=w_tn^d_t-t_t+(1-\varsigma)d_t$\\
+\eqgroup{\zhen{财政}{Fiscal policy}}
+ & \zhen{政府预算}{Government budget}\new & $b_t+t_t=R_{t-1}b_{t-1}/\pi_t+g_t+tr_t$\\
+ & \zhen{财政规则}{Fiscal rule} & $t_t=t+\phi_bb_{t-1}$\\
+ & \zhen{普遍转移}{Universal transfer} & $tr_t=\rho_{tr}tr_{t-1}+y\varepsilon^{tr}_t$\\
+\eqgroup{\zhen{利率与工资}{Interest rates and wages}}
+ & \zhen{实际利率}{Real interest rate} & $R^r_t=\E_tR_t/\pi_{t+1}$\\
+ & \zhen{工资涨幅}{Wage inflation} & $\pi^w_t=\pi_tw_t/w_{t-1}$\\
+ & \zhen{劳动收入的现值}{Present value of labour income} & $h_{1,t}=\lambda^u_tw_tn^d_t+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w-1}h_{1,t+1}$\\
+ & \zhen{劳动负效用的现值}{Present value of labour disutility} & $h_{2,t}=\chi e^{z_t}(n^d_t)^{1+\varphi}+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w(1+\varphi)}h_{2,t+1}$\\
+ & \zhen{最优重设工资}{Optimal reset wage} & $(w^*_t)^{1+\varepsilon_w\varphi}=\frac{\varepsilon_w}{\varepsilon_w-1}h_{2,t}/h_{1,t}$\\
+ & \zhen{工资指数}{Wage index} & $1=\theta_w(\pi^w_t)^{\varepsilon_w-1}+(1-\theta_w)(w^*_t)^{1-\varepsilon_w}$\\
+ & \zhen{工资离散度}{Wage dispersion} & $\Delta^w_t=(1-\theta_w)(w^*_t)^{-\varepsilon_w}+\theta_w(\pi^w_t)^{\varepsilon_w}\Delta^w_{t-1}$\\
+ & \zhen{总工时与有效劳动}{Hours and effective labour} & $n_t=\Delta^w_tn^d_t$\\
+\eqgroup{\zhen{投资}{Investment}}
+ & \zhen{投资需求}{Investment demand}\new & $1=q_t\left[1-S_t-S'_t\frac{x_t}{x_{t-1}}\right]+\E_t\frac{\pi_{t+1}}{R_t}q_{t+1}S'_{t+1}\left(\frac{x_{t+1}}{x_t}\right)^2$\\
+ & \zhen{资本价值}{Value of capital}\new & $q_t=\E_t\frac{\pi_{t+1}}{R_t}\left[r^k_{t+1}+(1-\delta)q_{t+1}\right]$\\
+\eqgroup{\zhen{生产}{Production}}
+ & \zhen{生产函数}{Production function} & $y_t\Delta_t=e^{a_t}k_{t-1}^{\alpha}(n^d_t)^{1-\alpha}$\\
+ & \zhen{劳动需求}{Labour demand} & $w_t=(1-\alpha)mc_ty_t\Delta_t/n^d_t$\\
+ & \zhen{资本需求}{Capital demand} & $r^k_t=\alpha mc_ty_t\Delta_t/k_{t-1}$\\
+\eqgroup{\zhen{定价}{Price setting}}
+ & \zhen{收入的现值}{Present value of revenue}\new & $f_{1,t}=y_t+\theta\E_t\frac{\pi_{t+1}}{R_t}\pi_{t+1}^{\varepsilon-1}f_{1,t+1}$\\
+ & \zhen{成本的现值}{Present value of cost}\new & $f_{2,t}=mc_ty_t+\theta\E_t\frac{\pi_{t+1}}{R_t}\pi_{t+1}^{\varepsilon}f_{2,t+1}$\\
+ & \zhen{最优重定价格}{Optimal reset price} & $p^*_t=\frac{\varepsilon}{\varepsilon-1}f_{2,t}/f_{1,t}$\\
+ & \zhen{价格指数}{Price index} & $1=\theta\pi_t^{\varepsilon-1}+(1-\theta)(p^*_t)^{1-\varepsilon}$\\
+ & \zhen{价格离散度}{Price dispersion} & $\Delta_t=(1-\theta)(p^*_t)^{-\varepsilon}+\theta\pi_t^{\varepsilon}\Delta_{t-1}$\\
+\eqgroup{\zhen{资本积累与资源约束}{Capital accumulation and the resource constraint}}
+ & \zhen{资本积累}{Capital accumulation} & $k_t=(1-\delta)k_{t-1}+(1-S_t)x_t$\\
+ & \zhen{资源约束}{Resource constraint} & $y_t=c_t+x_t+g_t$\\
+\eqgroup{\zhen{货币政策与外生过程}{Monetary policy and exogenous processes}}
+ & \zhen{货币政策规则}{Monetary policy rule} & $\frac{R_t}{R}=\left(\frac{R_{t-1}}{R}\right)^{\rho_R}\left[\pi_t^{\phi_\pi}\left(\frac{y_t}{y}\right)^{\phi_y}\right]^{1-\rho_R}e^{\varepsilon_{r,t}}$\\
+ & \zhen{生产率}{Productivity} & $a_t=\rho_aa_{t-1}+\varepsilon_{a,t}$\\*
+ & \zhen{政府购买}{Government purchases} & $\log(g_t/g)=\rho_g\log(g_{t-1}/g)+\varepsilon_{g,t}$\\*
+ & \zhen{偏好}{Preference} & $z_t=\rho_zz_{t-1}+\varepsilon_{z,t}$\\
+\end{eqtable}
+\eqnote{\zhen{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$，$S'_t=\kappa(x_t/x_{t-1}-1)$，代码中直接展开写出。}{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$ and $S'_t=\kappa(x_t/x_{t-1}-1)$; the code writes them out in full.}}
+\begin{table}[htbp]\centering\small
+\caption{\zhen{第 11 章新增参数}{New parameters in Chapter 11}}
+\begin{tabularx}{\textwidth}{@{}lr>{\raggedright\arraybackslash}X@{}}
+\toprule
+$A/y$ & 2 & \zhen{家庭资产与季度产出之比}{household assets relative to quarterly output}\\
+$\rho_e$ & 0.966 & \zhen{个人效率的季度自相关}{quarterly autocorrelation of individual productivity}\\
+$\sigma_e$ & 0.5 & \zhen{对数效率的标准差，用 7 个状态离散}{standard deviation of log productivity, 7 states}\\
+$\beta_h$ & 0.9696 & \zhen{由资产市场出清反推}{backed out from asset market clearing}\\
+$\varsigma$ & \zhen{反推}{backed out} & \zhen{可交易的派息比例，使 $v=A$}{tradable share of payouts such that $v=A$}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%%zh
+资产与季度产出之比取 2，远低于全部财富，因为只有流动的部分能随时用来应付风险。这样校准，模型得到合理的消费倾向，却必须放弃大部分财富。这是一资产模型的根本矛盾，也是下一章的起点。
+
+表 \ref{tab:h1_eq} 没有列出资产市场出清 $A_t=v_t+b_t$，因为它可以由其余方程推出。代码用资源约束求解，再用资产市场检验，两边相差在 $10^{-6}$ 以内。
+
+\codesection{Dynare 代码}
+Dynare 7 新增了异质性模块。\file{heterogeneity\_dimension} 声明一群家庭；带 \file{heterogeneity=households} 的 \file{model} 块写一户的方程，\file{\_|\_} 表示互补条件；\file{SUM()} 对分布加总。稳态要由用户提供，这里由 \file{hank1\_steady.m} 计算，它依次实现了上文的内生网格法、直方图法和对 $\beta_h$ 的求根。
+%%en
+Assets are set to twice quarterly output, far below total wealth, because only the liquid part can be used at any time to meet risk. With this calibration the model has reasonable propensities to consume but has to give up most of wealth. This is the basic contradiction of the one-asset model, and the next chapter starts from it.
+
+Table~\ref{tab:h1_eq} leaves out asset market clearing, $A_t=v_t+b_t$, because it is implied by the other equations. The code solves the model with the resource constraint and uses the asset market as a check; the two sides agree to within $10^{-6}$.
+
+\codesection{Dynare Code}
+Dynare 7 has a new module for heterogeneity. \file{heterogeneity\_dimension} declares a population of households. The \file{model} block with \file{heterogeneity=households} contains the equations of one household, where \file{\_|\_} marks a complementarity condition, and \file{SUM()} aggregates over the distribution. The user has to supply the steady state. Here it is computed by \file{hank1\_steady.m}, which implements in turn the endogenous grid method, the histogram method and the root search for $\beta_h$.
+%%
+\codefile{ch11_hank1.mod}
+\codefile{hank1_steady.m}
+
+%%zh
+\section{现实案例：美国三轮现金发放}
+\subsection{背景}
+疫情期间，美国联邦政府分三轮向大多数家庭直接发放现金：2020 年 4 月起每人最多 1200 美元，2020 年底起每人最多 600 美元，2021 年 3 月起每人最多 1400 美元。三轮合计约 8375 亿美元。第一轮的 2710 亿美元几乎都在 2020 年二季度到账，相当于当季产出的 5.5\%；后两轮主要集中在 2021 年一季度，约为 9.7\%。这是检验异质性模型的一次大规模试验：钱给了几乎所有人，不分贫富。
+%%en
+\section{Case Study: Three Rounds of US Payments}
+\subsection{Background}
+During the pandemic the US federal government sent cash to most households in three rounds: up to 1200 dollars per person from April 2020, up to 600 from the end of 2020, and up to 1400 from March 2021. The total was about 837.5 billion dollars. Almost all of the 271 billion of the first round arrived in the second quarter of 2020 and was worth 5.5\% of that quarter's output. The second and third rounds were concentrated in the first quarter of 2021 and came to about 9.7\%. For heterogeneous-agent models this was a large-scale test: money went to almost everybody, rich or poor.
+%%
+\fig{0.72}{f11_saving}{\zhen{美国个人储蓄率。数据来源：FRED。}{US personal saving rate. Source: FRED.}}
+%%zh
+\subsection{模型实验}
+把两次集中发放当作两次意外的普遍转移，由政府债务融资，债务由一次性税缓慢偿还。模型没有封锁措施，也没有同期的失业补助和企业贷款，只计算现金发放本身的贡献。耿寿昌开仓以前要先囤粮，今天的政府借债就能开仓，账留到以后再算。
+%%en
+\subsection{The experiment}
+We treat the two waves as two unexpected universal transfers financed by public debt, which is slowly repaid with lump-sum taxes. The model has no lockdown and none of the unemployment benefits and business loans of the time. It computes the contribution of the payments alone.
+%%
+\fig{1}{f11_payments}{\zhen{三轮现金发放的模型响应}{Model responses to the three rounds of payments}}
+%%zh
+\subsection{结果}
+第一波发放使 2020 年二季度的消费高 2.0\%，产出高 1.2\%；第二波使 2021 年一季度的消费高 3.7\%，产出高 1.9\%。当季花掉的比例为 0.22，一年累计为 0.28。其余存了起来：家庭资产在 2021 年一季度比没有发放时多出季度产出的 12\% 左右，三年后仍多出 7\% 左右。
+
+这与图 \ref{fig:f11_saving} 相符。储蓄率在两次发放时都急剧上升。此后几年，美国家庭手中的“超额储蓄”慢慢减少，支撑了 2022 至 2023 年的消费。\textcite{ars2023} 用类似的模型说明，超额储蓄会从消费倾向高的家庭逐步流向富裕家庭，因此对需求的支持虽然持久，却越来越弱。穷人花出去的钱成了富人账上的钱，老子说的“损不足以奉有余”，在这里表现为一条缓缓下降的曲线。模型中，发放对消费的作用在三年后仍为正，但只有 0.04\%。
+
+通胀方面，第二波发放使 2021 年一季度的通胀上升约 1.1 个百分点（年化），一年后仍高约 0.4 个百分点。2021 年美国的实际通胀远高于此，现金发放只是原因之一。
+
+\subsection{怎样看待这个回答}
+消费的时点最可疑。2020 年春天许多消费场所关闭，想花钱也花不了，当时的实际消费倾向可能更低；餐饮、旅行重新开放后又可能更高，模型把后来的一部分消费错记到了前面。发放的对象则使模型略微低估了作用：它不分收入人人有份，实际上高收入者被排除，而他们的消费倾向最低。
+
+余下的两点都与非线性有关。模型是一阶近似，5\% 和 10\% 的发放按比例放大；实际上金额越大，受约束的家庭越会脱离约束，花掉的比例越低，给将要渴死的人第一杯水和第十杯水，喝法不会一样。菲利普斯曲线在 2021 年也可能变得更陡，那样同样的需求会更多地变成通胀、更少地变成产出。前一点使模型高估消费，后一点使它低估物价，读者看待上面的通胀数字时应当记得它更像下限。
+
+\codefile{ch11_payments.mod}
+
+\section{小结}
+让家庭面对自己的收入风险和借贷约束，就得到财富和消费倾向的分布，不需要假定谁勤劳谁懒惰。加息的总作用与代表性家庭模型接近，渠道却更多地通过收入；赤字和转移支付则有了持久的作用。一资产模型必须在“合理的消费倾向”与“合理的财富总量”之间二选一，下一章用两种资产解决它。
+
+\begin{exercises}
+\item 证明当 $\beta_hR\ge1$ 时，没有借贷约束以外的力量能阻止资产无限增长。（提示：考虑 $M_t=(\beta_hR)^tu'(c_t)$ 是一个非负上鞅。）
+\item 把 \file{wy} 改为 1、4、8，记录 $\beta_h$、平均消费倾向和受约束家庭的比重。能否同时得到年产出三倍的财富和 0.2 的季度消费倾向？
+\item 把 \file{sde} 由 0.5 改为 0.3 和 0.7。预防性储蓄增加时，$\beta_h$ 与基尼系数怎样变化？
+\item 在案例中把 \file{phib} 改为 0.02 和 0.2。债务偿还越慢，消费的反应是否越大？用跨期边际消费倾向解释。
+\item 用 \file{hank1\_steady.m} 计算一次性发放 100、1000、10000 元时的平均消费倾向（以平均季度收入 30000 元换算）。非线性有多强？
+\end{exercises}
+
+\further
+\textcite{abrs2021} 是序列空间方法的来源，附有公开代码。\textcite{ars2024} 用跨期边际消费倾向分析财政政策。\textcite{auclert2019} 说明货币政策怎样通过重新分配收入与财富影响消费。\textcite{kv2014} 讨论为什么一资产模型难以同时解释财富与消费倾向。
+%%en
+\subsection{Results}
+The first wave raised consumption by 2.0\% and output by 1.2\% in the second quarter of 2020. The second raised consumption by 3.7\% and output by 1.9\% in the first quarter of 2021. Households spent 0.22 of the money in the same quarter and 0.28 within a year. The rest was saved: in the first quarter of 2021 household assets were higher than without the payments by about 12\% of quarterly output, and three years later still by some 7\%.
+
+This agrees with Figure~\ref{fig:f11_saving}, where the saving rate shoots up at both dates. Over the following years the ``excess savings'' of US households were gradually run down and supported consumption in 2022 and 2023. With a similar model, \textcite{ars2023} show that excess savings move over time from households with high propensities to consume to the rich, so that the support to demand is long-lasting but ever weaker. What the poor spend ends up in the accounts of the rich, and Matthew's verse takes the form of a slowly declining curve. In our model the effect on consumption is still positive after three years, but only 0.04\%.
+
+As to inflation, the second wave raised it by about 1.1 points (annualised) in the first quarter of 2021 and by 0.4 points a year later. Actual US inflation in 2021 was far higher; the payments were only one of the causes.
+
+\subsection{How to read this answer}
+The timing of consumption is the most doubtful part. In the spring of 2020 many places to spend money were closed, and actual propensities to consume may have been lower; when restaurants and travel reopened they may have been higher. The model books some of the later spending too early. The choice of recipients, on the other hand, makes it understate the effect a little. Its payments go to everyone, whereas high earners, whose propensities are lowest, were in fact excluded.
+
+The other two doubts concern non-linearity. The model is a first-order approximation, and payments of 5\% and 10\% are scaled up in proportion. In reality, the larger the amount, the more households leave the constraint and the smaller the share they spend; nobody drinks the tenth glass of water like the first. The Phillips curve may also have become steeper in 2021, in which case the same demand turned more into inflation and less into output. The first point means that the model overstates consumption and the second that it understates prices. The inflation figures above are best remembered as a lower bound.
+
+\codefile{ch11_payments.mod}
+
+\section{Summary}
+Letting households face their own income risk and a borrowing constraint yields distributions of wealth and of propensities to consume, without assuming that anyone is industrious or idle. The total effect of a rate rise is close to that of the representative-household model but works more through income, while deficits and transfers now have lasting effects. The one-asset model must choose between reasonable propensities to consume and a reasonable amount of wealth. The next chapter resolves this with two assets.
+
+\begin{exercises}
+\item Show that when $\beta_hR\ge1$ nothing keeps assets from growing without bound. (Hint: consider $M_t=(\beta_hR)^tu'(c_t)$, a non-negative supermartingale.)
+\item Set \file{wy} to 1, 4 and 8 and record $\beta_h$, the average MPC and the share of constrained households. Can the model have wealth of three times annual output and a quarterly MPC of 0.2 at the same time?
+\item Change \file{sde} from 0.5 to 0.3 and to 0.7. What happens to $\beta_h$ and the Gini coefficient as precautionary saving increases?
+\item In the case, set \file{phib} to 0.02 and to 0.2. Does slower repayment of debt mean a larger response of consumption? Explain with intertemporal MPCs.
+\item Use \file{hank1\_steady.m} to compute the average MPC out of one-off payments of 100, 1000 and 10000 dollars, taking average quarterly income as 15000 dollars. How strong is the non-linearity?
+\end{exercises}
+
+\further
+\textcite{abrs2021} is the source of the sequence-space method and comes with public code. \textcite{ars2024} analyse fiscal policy with intertemporal MPCs. \textcite{auclert2019} shows how monetary policy affects consumption by redistributing income and wealth. \textcite{kv2014} discuss why one-asset models have trouble explaining wealth and propensities to consume at the same time.
+%%
+\input{read11}

@@ -1,0 +1,232 @@
+%%zh
+\chapter{记号与校准}\label{app:notation}
+\section{主要变量}
+\begin{center}\small
+\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{4.3cm}l>{\raggedright\arraybackslash}p{4.3cm}@{}}
+\toprule
+符号 & 含义 & 符号 & 含义\\
+\midrule
+\endhead
+$y_t,\ c_t,\ x_t,\ g_t$ & 产出、消费、投资、政府购买 & $k_t$ & $t$ 期末的资本\\
+$n_t,\ n^d_t$ & 工作时间、有效劳动 & $w_t,\ r^k_t$ & 实际工资、资本租金\\
+$\lambda_t$ & 消费的边际效用 & $r_t,\ R_t$ & 实际利率、名义利率（季度毛利率）\\
+$q_t$ & 资本的价格 & $u_t$ & 资本利用率\\
+$\pi_t,\ \pi^w_t$ & 价格通胀、工资通胀（毛） & $mc_t$ & 实际边际成本\\
+$p^*_t,\ w^*_t$ & 相对最优价格、相对最优工资 & $\Delta_t,\ \Delta^w_t$ & 价格离散、工资离散\\
+$b_t,\ t_t$ & 政府债务、一次性税 & $\tau^c_t,\ \tau^l_t,\ \tau^k_t$ & 增值税率、劳动税率、资本税率\\
+$tr_t,\ tr^H_t$ & 普遍转移、定向转移 & $d_t,\ v_t$ & 利润或净派息、股权价值\\
+$c^S_t,\ c^H_t$ & 储蓄者、月光族的消费 & $h_t$ & 失去收入来源的概率\\
+$Z_t$ & 非资产收入 & $r^a_t,\ r^b_t$ & （非流动）资产回报、流动资产回报\\
+$A_t,\ B_t$ & 家庭的（非流动）资产、流动资产总量 & $D_t(\cdot)$ & 家庭的分布\\
+\bottomrule
+\end{longtable}
+\end{center}
+\section{代码中的变量名}
+变量在代码中的名称多半就是记号的字母，例如 \file{y}、\file{c}、\file{mc}。下表按首次出现的章列出写法不同的那些，每个代码名后面是它在书中的记号。第 7 章的变量名后还带国别 \file{\_H} 或 \file{\_F}。
+\begin{center}\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+\zhen{第 1 章}{Chapter 1} & \file{rk}~$r^k_t$\quad \file{rr}~$R^r_t$\quad \file{lam}~$\lambda_t$\\
+\zhen{第 2 章}{Chapter 2} & \file{au}~$a(u_t)$\quad \file{zeta}~$\zeta_t$\\
+\zhen{第 3 章}{Chapter 3} & \file{infl}~$\pi_t$\quad \file{pstar}~$p^*_t$\quad \file{dp}~$\Delta_t$\quad \file{f1}~$f_{1,t}$\quad \file{f2}~$f_{2,t}$\quad \file{rn}~$R_t$\\
+\zhen{第 4 章}{Chapter 4} & \file{nd}~$n^d_t$\quad \file{piw}~$\pi^w_t$\quad \file{wstar}~$w^*_t$\quad \file{dw}~$\Delta^w_t$\quad \file{h1}~$h_{1,t}$\quad \file{h2}~$h_{2,t}$\\
+\zhen{第 5 章}{Chapter 5} & \file{tc}~$\tau^c_t$\quad \file{tl}~$\tau^l_t$\quad \file{tk}~$\tau^k_t$\quad \file{qb}~$q^b_t$\\
+\zhen{第 6 章}{Chapter 6} & \file{xi}~$\xi_t$\quad \file{rkr}~$R^k_t$\quad \file{rd}~$R^d_t$\quad \file{nw}~$n^b_t$\quad \file{lev}~$\ell_t$\quad \file{nub}~$\nu_t$\quad \file{etab}~$\eta_t$\quad \file{spread}~$sp_t$\quad \file{cb}~$\varsigma_t$\\
+\zhen{第 7 章}{Chapter 7} & \file{pinf}~$\pi^d_t$\quad \file{ph}~$p_t$\quad \file{dom}~$d_t$\quad \file{im}~$m_t$\quad \file{pm}~$p^m_t$\quad \file{tar}~$\tau_t$\quad \file{rer}~$e_t$\quad \file{bf}~$b_t$\\
+\zhen{第 8 章}{Chapter 8} & \file{yg}~$y^g_t$\quad \file{mcn}~$mc^n_t$\quad \file{ab}~$\mu_t$\quad \file{abc}~$ac_t$\quad \file{dam}~$D_t$\quad \file{kc}~$\iota_t$\quad \file{pc}~$p^c_t$\\
+\zhen{第 9 章}{Chapter 9} & \file{cs}~$c^S_t$\quad \file{ch}~$c^H_t$\quad \file{lamh}~$\lambda^H_t$\quad \file{lamu}~$\lambda^u_t$\quad \file{trh}~$tr^H_t$\\
+\zhen{第 10 章}{Chapter 10} & \file{hr}~$h_t$\\
+\zhen{第 11 章}{Chapter 11} & \file{ra}~$r^a_t$\quad \file{inc}~$Z_t$\quad \file{atot}~$A_t$\quad \file{ci}~$c_{it}$\quad \file{ai}~$a_{it}$\quad \file{Va}~$V^a_{it}$\quad \file{mui}~$\mu_{it}$\quad \file{ei}~$e_{it}$\\
+\zhen{第 12 章}{Chapter 12} & \file{rb}~$r^b_t$\quad \file{liq}~$B_t$\quad \file{cost}~$\Phi_t$\quad \file{bi}~$b_{it}$\quad \file{feei}~$\Phi_{it}$\quad \file{Vb}~$V^b_{it}$\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\section{冲击}
+\begin{center}\small
+\begin{tabular}{@{}lllll@{}}
+\toprule
+代码 & 冲击 & 持久性 & 标准差 & 首次出现\\
+\midrule
+\file{ea} & 全要素生产率 $a_t$ & 0.95 & 0.007 & 第 1 章\\
+\file{eg} & 政府购买 $g_t$ & 0.90 & 0.01 & 第 1 章\\
+\file{ei} & 投资效率 $\zeta_t$ & 0.90 & 0.01 & 第 2 章\\
+\file{ez} & 偏好 $z_t$ & 0.90 & 0.01 & 第 2 章\\
+\file{er} & 货币政策 & 0 & 0.0025 & 第 3 章\\
+\file{etr} & 普遍转移（占产出） & 0 & 0.01 & 第 9 章\\
+\file{ev} & 收入风险 $v_t$ & 0.90 & 0.25 & 第 10 章\\
+\bottomrule
+\end{tabular}
+\end{center}
+第 5 至第 8 章特有的冲击见各章的参数表，附录 \ref{app:price} 至 \ref{app:policy} 特有的见各代码文件。这四个附录中新引入的记号只在所在的一节内有效。
+\section{共同校准}
+下表汇总至少用于两章的参数。其余参数见各章的参数表。
+%%en
+\chapter{Notation and Calibration}\label{app:notation}
+\section{Main Variables}
+\begin{center}\small
+\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{4.3cm}l>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+Symbol & Meaning & Symbol & Meaning\\
+\midrule
+\endhead
+$y_t,\ c_t,\ x_t,\ g_t$ & output, consumption, investment, government purchases & $k_t$ & capital at the end of period $t$\\
+$n_t,\ n^d_t$ & hours, effective labour & $w_t,\ r^k_t$ & real wage, rental rate of capital\\
+$\lambda_t$ & marginal utility of consumption & $r_t,\ R_t$ & real and nominal interest rate (gross, quarterly)\\
+$q_t$ & price of capital & $u_t$ & capital utilisation\\
+$\pi_t,\ \pi^w_t$ & price and wage inflation (gross) & $mc_t$ & real marginal cost\\
+$p^*_t,\ w^*_t$ & relative optimal price and wage & $\Delta_t,\ \Delta^w_t$ & price and wage dispersion\\
+$b_t,\ t_t$ & government debt, lump-sum tax & $\tau^c_t,\ \tau^l_t,\ \tau^k_t$ & tax rates on consumption, labour and capital\\
+$tr_t,\ tr^H_t$ & universal and targeted transfers & $d_t,\ v_t$ & profits or net payouts, equity value\\
+$c^S_t,\ c^H_t$ & consumption of savers and of the hand-to-mouth & $h_t$ & probability of losing the source of income\\
+$Z_t$ & non-asset income & $r^a_t,\ r^b_t$ & return on (illiquid) assets and on liquid assets\\
+$A_t,\ B_t$ & households' (illiquid) and liquid assets & $D_t(\cdot)$ & distribution of households\\
+\bottomrule
+\end{longtable}
+\end{center}
+\section{Variable Names in the Code}
+Most variables have the same letters in the code as in the book, such as \file{y}, \file{c} and \file{mc}. The table lists those that do not, by the chapter in which they first appear; each name is followed by the symbol used in the book. In Chapter 7 the names also carry the country, \file{\_H} or \file{\_F}.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+\zhen{第 1 章}{Chapter 1} & \file{rk}~$r^k_t$\quad \file{rr}~$R^r_t$\quad \file{lam}~$\lambda_t$\\
+\zhen{第 2 章}{Chapter 2} & \file{au}~$a(u_t)$\quad \file{zeta}~$\zeta_t$\\
+\zhen{第 3 章}{Chapter 3} & \file{infl}~$\pi_t$\quad \file{pstar}~$p^*_t$\quad \file{dp}~$\Delta_t$\quad \file{f1}~$f_{1,t}$\quad \file{f2}~$f_{2,t}$\quad \file{rn}~$R_t$\\
+\zhen{第 4 章}{Chapter 4} & \file{nd}~$n^d_t$\quad \file{piw}~$\pi^w_t$\quad \file{wstar}~$w^*_t$\quad \file{dw}~$\Delta^w_t$\quad \file{h1}~$h_{1,t}$\quad \file{h2}~$h_{2,t}$\\
+\zhen{第 5 章}{Chapter 5} & \file{tc}~$\tau^c_t$\quad \file{tl}~$\tau^l_t$\quad \file{tk}~$\tau^k_t$\quad \file{qb}~$q^b_t$\\
+\zhen{第 6 章}{Chapter 6} & \file{xi}~$\xi_t$\quad \file{rkr}~$R^k_t$\quad \file{rd}~$R^d_t$\quad \file{nw}~$n^b_t$\quad \file{lev}~$\ell_t$\quad \file{nub}~$\nu_t$\quad \file{etab}~$\eta_t$\quad \file{spread}~$sp_t$\quad \file{cb}~$\varsigma_t$\\
+\zhen{第 7 章}{Chapter 7} & \file{pinf}~$\pi^d_t$\quad \file{ph}~$p_t$\quad \file{dom}~$d_t$\quad \file{im}~$m_t$\quad \file{pm}~$p^m_t$\quad \file{tar}~$\tau_t$\quad \file{rer}~$e_t$\quad \file{bf}~$b_t$\\
+\zhen{第 8 章}{Chapter 8} & \file{yg}~$y^g_t$\quad \file{mcn}~$mc^n_t$\quad \file{ab}~$\mu_t$\quad \file{abc}~$ac_t$\quad \file{dam}~$D_t$\quad \file{kc}~$\iota_t$\quad \file{pc}~$p^c_t$\\
+\zhen{第 9 章}{Chapter 9} & \file{cs}~$c^S_t$\quad \file{ch}~$c^H_t$\quad \file{lamh}~$\lambda^H_t$\quad \file{lamu}~$\lambda^u_t$\quad \file{trh}~$tr^H_t$\\
+\zhen{第 10 章}{Chapter 10} & \file{hr}~$h_t$\\
+\zhen{第 11 章}{Chapter 11} & \file{ra}~$r^a_t$\quad \file{inc}~$Z_t$\quad \file{atot}~$A_t$\quad \file{ci}~$c_{it}$\quad \file{ai}~$a_{it}$\quad \file{Va}~$V^a_{it}$\quad \file{mui}~$\mu_{it}$\quad \file{ei}~$e_{it}$\\
+\zhen{第 12 章}{Chapter 12} & \file{rb}~$r^b_t$\quad \file{liq}~$B_t$\quad \file{cost}~$\Phi_t$\quad \file{bi}~$b_{it}$\quad \file{feei}~$\Phi_{it}$\quad \file{Vb}~$V^b_{it}$\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\section{Shocks}
+\begin{center}\small
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Code & Shock & Persistence & Std. dev. & First used\\
+\midrule
+\file{ea} & total factor productivity $a_t$ & 0.95 & 0.007 & Chapter 1\\
+\file{eg} & government purchases $g_t$ & 0.90 & 0.01 & Chapter 1\\
+\file{ei} & investment efficiency $\zeta_t$ & 0.90 & 0.01 & Chapter 2\\
+\file{ez} & preferences $z_t$ & 0.90 & 0.01 & Chapter 2\\
+\file{er} & monetary policy & 0 & 0.0025 & Chapter 3\\
+\file{etr} & universal transfer (share of output) & 0 & 0.01 & Chapter 9\\
+\file{ev} & income risk $v_t$ & 0.90 & 0.25 & Chapter 10\\
+\bottomrule
+\end{tabular}
+\end{center}
+For shocks specific to Chapters 5 to 8 see the parameter tables there, and for those of Appendices~\ref{app:price} to~\ref{app:policy} the code. Symbols introduced in these four appendices are used only in the section where they appear.
+\section{Common Calibration}
+The table collects the parameters used in at least two chapters. For the others see the tables in each chapter.
+%%
+\begin{center}\small
+\begin{tabular}{@{}lrlll@{}}
+\toprule
+ & \zhen{数值}{Value} & \zhen{代码}{Code} & \zhen{含义}{Meaning} & \zhen{章}{Chapters}\\
+\midrule
+$\beta$ & 0.99 & \file{beta} & \zhen{贴现因子}{discount factor} & \zhen{全部}{all}\\
+$\sigma$ & 2 & \file{sigma} & \zhen{相对风险厌恶系数}{relative risk aversion} & \zhen{全部}{all}\\
+$\varphi$ & 1 & \file{phi} & \zhen{Frisch 弹性的倒数}{inverse Frisch elasticity} & \zhen{全部}{all}\\
+$\alpha$ & 0.33 & \file{alpha} & \zhen{资本份额}{capital share} & \zhen{全部}{all}\\
+$\delta$ & 0.025 & \file{delta} & \zhen{折旧率}{depreciation} & \zhen{全部}{all}\\
+$n$ & 0.3 & \file{nss} & \zhen{稳态工作时间}{steady-state hours} & \zhen{全部}{all}\\
+$g/y$ & 0.2 & \file{gy} & \zhen{政府购买占产出}{purchases over output} & \zhen{全部}{all}\\
+$\kappa$ & 4 & \file{kappa} & \zhen{投资调整成本}{investment adjustment cost} & 2--12\\
+$h$ & 0.7 & \file{h} & \zhen{外部习惯}{external habits} & \zhen{2--6、8}{2--6, 8}\\
+$\psi$ & 0.5 & \file{psi} & \zhen{利用成本曲率}{utilisation cost} & \zhen{2--6、8}{2--6, 8}\\
+$\varepsilon,\ \theta$ & \zhen{6、0.75}{6, 0.75} & \file{eps}, \file{theta} & \zhen{商品替代弹性、价格粘性}{goods elasticity, price stickiness} & 3--12\\
+$\varepsilon_w,\ \theta_w$ & \zhen{6、0.75}{6, 0.75} & \file{epsw}, \file{thetaw} & \zhen{劳动替代弹性、工资粘性}{labour elasticity, wage stickiness} & 4--12\\
+$\rho_R$ & 0.8 & \file{rhor} & \zhen{利率平滑}{interest rate smoothing} & 3--12\\
+$\phi_\pi,\ \phi_y$ & \zhen{1.7、0.125}{1.7, 0.125} & \file{phipi}, \file{phiy} & \zhen{对通胀、产出的反应}{response to inflation, output} & 3--12\\
+$\phi_b$ & 0.05 & \file{phib} & \zhen{税对债务的反应}{response of taxes to debt} & \zhen{5、9、11、12}{5, 9, 11, 12}\\
+$\Lambda$ & 0.3 & \file{lh} & \zhen{月光族的比重}{share of the hand-to-mouth} & \zhen{9、10}{9, 10}\\
+\bottomrule
+\end{tabular}
+\end{center}
+%%zh
+案例为贴近所研究的国家改用了部分参数，改动写在案例正文和代码开头。
+
+\input{readG}
+
+\chapter{在宏观模型工坊中重现}\label{app:forge}
+“宏观模型工坊”（MacroForge）是一个以选项组合模型的程序，网址是 \url{https://www.infsum.com/zh/products/macroforge/workbench}。选好家庭、企业、价格、政策等模块后，它生成非线性方程、稳态、推导与 Dynare 代码，并直接求解。本书各章与它的模块一一对应，可以用来核对结果，也可以试验书中没有写到的组合。
+\section{最快的办法：导入配置}
+公开仓库的 \file{replication/workshop} 文件夹（\url{https://github.com/wenddymacro/from_rbc_to_hank}）中有第 1 至 8 章和第 11、12 章的配置文件。打开工坊，点击“导入配置”，选择例如 \file{ch04.json}，再点击“生成并求解”。脉冲响应与本书的图相同。第 1 至 8 章的响应与书中代码相差不到 $10^{-11}$；第 11、12 章因网格和算法不同，相差不超过 $10^{-4}$。
+
+附录 \ref{app:price} 至 \ref{app:policy} 的替换设定也有配置文件，名称与代码文件相同，例如 \file{alt\_kimball.json}；带选项的以后缀区分，例如 \file{alt\_world\_dcp.json}。有几处不同：工坊中有效消费的系数限于 0 至 1，因此没有公私互补的情形；工坊的碳边境调节总是两国对称，对应代码中的 \file{-DCBAM=2}；大冲击的非线性路径与逆周期费率关闭的情形不必另存配置。中间品与固定成本同时存在时，两边相差约 $3\times10^{-8}$，来自 Dynare 默认解法的舍入误差，在 \file{stoch\_simul} 中加上 \file{dr=cycle\_reduction} 即可消除。
+
+单位要注意：工坊默认显示一个标准差的冲击；图中的百分比是对稳态的偏离，与本书一致。
+\section{自己选择模块}
+也可以从预设开始逐项选择。所有章都要在“参数与冲击”中把政府购买占产出的比重 \file{gshare} 改为 0.2。
+\begin{center}\small
+\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{8.6cm}@{}}
+\toprule
+章 & 起点 & 需要改动的选项\\
+\midrule
+\endhead
+1 & 实际经济周期 · RBC & 无\\
+2 & 实际经济周期 · RBC & 消费习惯：外部习惯；调整成本：投资调整；资本利用的资源成本：二次\\
+3 & 新凯恩斯模型 · NK & 同第 2 章的三项\\
+4 & 新凯恩斯模型 · NK & 第 3 章的选项，加上劳动市场：垄断竞争；工资机制：Calvo\\
+5 & 新凯恩斯模型 · NK & 第 4 章的选项，加上增值税、劳动所得税、资本所得税、政府债券；税率与债务参数见第 5 章参数表\\
+6 & 新凯恩斯模型 · NK & 第 4 章的选项，加上金融中介：Gertler–Karadi\\
+7 & 两国经济 · 单币种债券 & 投资调整成本；垄断竞争的劳动市场与 Calvo 工资；进口关税；贸易成本冲击\\
+8 & 新凯恩斯模型 · NK & 第 4 章的选项，加上碳循环与气候损害；气候政策：碳税\\
+11 & 一资产 HANK & 家庭资产与产出之比 \file{hankwealth} 取 2\\
+12 & 两资产 HANK & 无\\
+\bottomrule
+\end{longtable}
+\end{center}
+第 9、10 章对应“双主体新凯恩斯 · TANK”与“易处理 HANK · THANK”两个预设。它们的机制相同，但转移支付、利润分配和税收规则的默认设定与本书不同，数值不会逐点相等。第 11、12 章中，工坊的政府每期平衡预算，因此请比较生产率、偏好与货币政策冲击；政府购买的响应与本书不同。
+\section{组合新模型}
+学完各章后，可以在工坊里回答更复杂的问题。银行危机对月光族的影响有多大？在第 6 章的设定上打开“非储蓄家庭”便知。碳价对低收入家庭的影响有多大？在第 8 章的设定上打开同一个选项，再比较不同的占比。关税在工资灵活和工资粘性的经济中有何不同？在第 7 章的设定上改变工资机制即可。
+
+每次只改一个选项，用“设为对照”把前后两个模型画在一起，再用本书对应章节的推导解释差别。陆游对儿子说：“纸上得来终觉浅，绝知此事要躬行。”这也是写作本书的方法。
+%%en
+The case studies change some parameters to fit the country in question. The changes are stated in the text and at the top of the code.
+
+\input{readG}
+
+\chapter{Reproducing the Models in MacroForge}\label{app:forge}
+MacroForge (\url{https://www.infsum.com/zh/products/macroforge/workbench}) is a program that assembles models from options. After you choose modules for households, firms, prices and policy, it generates the non-linear equations, the steady state, a derivation and Dynare code, and solves the model. The chapters of this book correspond to its modules, so it can be used to check results and to try combinations the book does not cover. Its interface is in Chinese; the option names below are the keys used in its configuration files.
+\section{The Quickest Way: Import a Configuration}
+The folder \file{replication/workshop} of the public repository (\url{https://github.com/wenddymacro/from_rbc_to_hank}) contains configuration files for Chapters 1 to 8, 11 and 12. Open MacroForge, press the import button (the first of the file buttons at the top), choose for example \file{ch04.json}, and press the blue button to generate and solve. The impulse responses are those shown in this book. For Chapters 1 to 8 they differ from the book's code by less than $10^{-11}$; for Chapters 11 and 12, where grids and algorithms differ, by at most $10^{-4}$.
+
+The alternatives of Appendices~\ref{app:price} to~\ref{app:policy} have configuration files too. They carry the name of the code file, for example \file{alt\_kimball.json}, with a suffix for options, for example \file{alt\_world\_dcp.json}. A few things differ. The coefficient of effective consumption is limited to values between 0 and 1 in MacroForge, so there is no file for complements. Its carbon border adjustment is always symmetric and corresponds to \file{-DCBAM=2}. There are no files for the non-linear paths after large shocks or for the levy switched off. With intermediate inputs and fixed costs together the two sides differ by about $3\times10^{-8}$, which is rounding error in Dynare's default solver; the option \file{dr=cycle\_reduction} of \file{stoch\_simul} removes it.
+
+By default MacroForge shows shocks of one standard deviation. Percentages are deviations from steady state, as in this book.
+\section{Choosing the Modules Yourself}
+You can also start from a preset and choose options one by one. In every chapter set the parameter \file{gshare}, government purchases over output, to 0.2.
+\begin{center}\small
+\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}p{10.4cm}@{}}
+\toprule
+Ch. & Preset & Options to change\\
+\midrule
+\endhead
+1 & \file{rbc} & none\\
+2 & \file{rbc} & external habits; investment adjustment costs; quadratic utilisation cost\\
+3 & \file{nk} & the three options of Chapter 2\\
+4 & \file{nk} & as Chapter 3, plus a monopolistically competitive labour market with Calvo wages\\
+5 & \file{nk} & as Chapter 4, plus taxes on consumption, labour and capital and government bonds; for tax rates and debt see the parameter table of Chapter 5\\
+6 & \file{nk} & as Chapter 4, plus the Gertler--Karadi banking sector\\
+7 & \file{open1} & investment adjustment costs; monopolistically competitive labour market with Calvo wages; tariffs; trade cost shocks\\
+8 & \file{nk} & as Chapter 4, plus the carbon cycle with climate damage and a carbon tax\\
+11 & \file{hank1} & assets relative to output, \file{hankwealth}, equal to 2\\
+12 & \file{hank2} & none\\
+\bottomrule
+\end{longtable}
+\end{center}
+Chapters 9 and 10 correspond to the presets \file{tank} and \file{thank}. The mechanisms are the same, but the default assumptions about transfers, the division of profits and taxes differ from the book, so the numbers are not identical. For Chapters 11 and 12 compare the productivity, preference and monetary policy shocks: MacroForge balances the government budget every period, so responses to government purchases differ from the book.
+\section{Combining New Models}
+Having finished the book, you can use MacroForge for harder questions. How much does a banking crisis hurt the hand-to-mouth? Add hand-to-mouth households to the settings of Chapter 6. How do low-income households fare under a carbon price? Add them to the settings of Chapter 8 and compare different shares. How do tariffs differ between economies with flexible and with sticky wages? Change wage setting in the settings of Chapter 7.
+
+Change one option at a time, plot the models before and after together, and explain the difference with the derivations in the corresponding chapter. ``For the things we have to learn before we can do them,'' says Aristotle, ``we learn by doing them.'' This is also how the book was written.
+%%
+
+\input{readH}

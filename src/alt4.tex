@@ -1,0 +1,130 @@
+%%zh
+\chapter{政策的其他设定}\label{app:policy}
+《黄帝内经》说：“圣人不治已病治未病，不治已乱治未乱。”第 6 章只讨论了中央银行在危机中购买资产，那是治已病；第 8 章只讨论了碳税。本附录补上两类常用的政策：平时约束信贷的宏观审慎政策，以及控制数量的碳市场。
+
+\section{逆周期宏观审慎政策}\label{sec:x_mac}
+\subsection{现实与依据}
+2008 年以后，各国监管者普遍认为，单个银行稳健不等于整个体系稳健。\keyterm{宏观审慎政策}着眼于总量：信贷扩张过快时提高对银行的要求，收缩时放松。巴塞尔协议 III 的逆周期资本缓冲就是一例，要求在风险加权资产的 0 至 2.5\% 之间浮动，主要参考信贷与国内生产总值之比对其趋势的偏离 \parencite{bcbs2010}。
+
+为什么市场自己做不好？\textcite{bianchi2011} 指出，每个借款人把资产价格当作给定，不考虑自己在危机中抛售资产会压低价格、收紧别人的约束。这种外部性使平时借债过多。\textcite{farhiwerning2016} 指出另一种外部性：价格有粘性而货币政策受到限制时，例如利率已降到零，谁借了多少还会影响总需求，个人同样不会考虑。两种外部性都为干预金融交易提供了理由。
+
+\subsection{设定}
+对银行资产按比例征费，费率随信贷与产出之比变动：
+%%en
+\chapter{Alternative Policies}\label{app:policy}
+An ounce of prevention is worth a pound of cure, wrote Benjamin Franklin, who was thinking of fires in Philadelphia. Chapter 6 discusses only the cure, asset purchases by the central bank in a crisis, and Chapter 8 only a carbon tax. This appendix adds two common policies: macroprudential policy, which restrains credit in normal times, and carbon markets, which control quantities.
+
+\section{Countercyclical Macroprudential Policy}\label{sec:x_mac}
+\subsection{Practice and rationale}
+Since 2008 regulators have widely accepted that sound individual banks do not add up to a sound system. \keyterm{Macroprudential policy} looks at the aggregate: it asks more of banks when credit expands too fast and less when it contracts. One example is the countercyclical capital buffer of Basel III, which varies between 0 and 2.5\% of risk-weighted assets and is guided mainly by the deviation of the ratio of credit to GDP from its trend \parencite{bcbs2010}.
+
+Why do markets not get this right by themselves? \textcite{bianchi2011} points out that each borrower takes asset prices as given and ignores that selling assets in a crisis depresses their price and tightens the constraints of others. This externality leads to too much borrowing in normal times. \textcite{farhiwerning2016} add a second externality: when prices are sticky and monetary policy is constrained, for instance by the zero lower bound, who has borrowed how much also affects aggregate demand, and again individuals ignore it. Both provide a rationale for intervening in financial transactions.
+
+\subsection{Setup}
+Banks pay a levy in proportion to their assets, at a rate that varies with the ratio of credit to output:
+%%
+\begin{equation}
+\tau^b_t=\kappa_b\log\frac{q_tk_t/y_t}{qk/y}.
+\end{equation}
+%%zh
+信贷与产出之比处于稳态时费率为零；高于稳态时征收，低于稳态时变为补贴。收入一次性退还家庭。
+
+\subsection{推导}
+费用按资金成本计收，银行每单位资产的净回报由 $R^k_{t+1}-R^d_{t+1}$ 变为 $R^k_{t+1}-(1+\tau^b_t)R^d_{t+1}$。沿用第 6 章的步骤，资产的边际价值与净值变为
+%%en
+The rate is zero when the ratio is at its steady state, positive above it, and a subsidy below it. The revenue is returned to households as a lump sum.
+
+\subsection{Derivation}
+The levy is charged on funding costs. A bank's net return per unit of assets changes from $R^k_{t+1}-R^d_{t+1}$ to $R^k_{t+1}-(1+\tau^b_t)R^d_{t+1}$. Following the steps of Chapter 6, the marginal value of assets and net worth become
+%%
+\begin{align}
+\nu_t&=\E_t\Lambda_{t,t+1}\left(1-\gamma+\gamma\vartheta\ell_{t+1}\right)\left[R^k_{t+1}-(1+\tau^b_t)R^d_{t+1}\right],\\
+n^b_t&=\gamma\left\{\left[R^k_t-(1+\tau^b_{t-1})R^d_t\right]\ell_{t-1}+R^d_t\right\}n^b_{t-1}e^{\varepsilon^n_t}+\omega_bq_tk_{t-1}.
+\end{align}
+%%zh
+费率通过两条渠道起作用。它降低 $\nu_t$，由 \eqref{eq:bk_lev}，杠杆率随之下降；它也逐期影响银行的利润，从而影响净值的积累。
+
+\subsection{经济含义}
+图 \ref{fig:f33_macropru} 重复第 6 章的危机：资本质量下降 5\%。取 $\kappa_b=0.02$，信贷与产出之比下降使费率降到约 $-1.3$ 个百分点（年化），即对银行的补贴，以后逐渐收回。
+%%en
+The levy works through two channels. It lowers $\nu_t$ and, by \eqref{eq:bk_lev}, leverage. It also changes bank profits period by period and hence the accumulation of net worth.
+
+\subsection{Economic interpretation}
+Figure~\ref{fig:f33_macropru} repeats the crisis of Chapter 6, a 5\% fall in the quality of capital. With $\kappa_b=0.02$ the fall in the ratio of credit to output takes the levy to about $-1.3$ percentage points (annualised), a subsidy to banks that is gradually withdrawn.
+%%
+\fig{1}{f33_macropru}{\zhen{资本质量下降 5\% 后的响应：有无逆周期费率}{Responses to a 5\% fall in the quality of capital, with and without the countercyclical levy}}
+%%zh
+利差的首季升幅由 8.2 个百分点降到 6.4 个百分点，银行净值少损失约七分之一，投资的最大降幅由 20\% 缩小到 10\%，产出的最大降幅由 3.5\% 缩小到 2.0\%。消费反而多降一些（3.5\% 对 3.1\%），因为资源留给了投资：财富损失既然无法避免，恢复资本就要多储蓄。
+
+这些数字看上去很诱人，使用时却不可忘乎所以。规则是对称的，繁荣时它会征费，抑制信贷。只在危机中放松、平时不收紧，就成了救助，银行会预期到这一点而多冒险，一阶近似的模型看不到这种行为变化。而且这里没有计算福利，投资波动变小不等于福利提高。药量也有讲究，$\kappa_b$ 取 0.02 时，投资在恢复期已经高出稳态约 8\%；取 0.05 时高出约 15\%，政策本身成了波动的来源，治未病治出病来。
+%%en
+The impact rise in the spread falls from 8.2 to 6.4 percentage points, and banks lose about one seventh less net worth. The largest fall in investment shrinks from 20\% to 10\% and that in output from 3.5\% to 2.0\%. Consumption falls by a little more (3.5\% against 3.1\%), because resources go to investment: the loss of wealth cannot be avoided, and rebuilding capital requires saving.
+
+The numbers are attractive and should be handled with care. The rule is symmetric and restrains credit in booms. A policy that relaxes in crises and never tightens in good times is a bail-out. Banks will expect it and take more risk, a change in behaviour that a first-order approximation does not show. Nor have we computed welfare, and smaller fluctuations in investment do not imply higher welfare. The dose matters as well. With $\kappa_b=0.02$ investment already overshoots its steady state by about 8\% during the recovery. With 0.05 the figure is about 15\%, and the policy itself becomes a source of fluctuations.
+%%
+\codefile{alt_macropru.mod}
+
+%%zh
+\section{总量控制与强度目标}\label{sec:x_car}
+\subsection{三种管理排放的方式}
+第 8 章的碳税固定价格，让排放自己调整。碳市场反过来固定数量，由配额交易决定价格。数量又有两种定法：规定排放的总量，或者规定单位产出的排放。中国的全国碳市场起初按单位产出的排放分配配额，属于\keyterm{强度目标}；按照 2025 年 8 月的文件，到 2027 年对排放总量相对稳定的行业优先实施配额总量控制，到 2030 年基本建成以\keyterm{总量控制}为基础的市场 \parencite{chinacap2025}。
+
+\textcite{weitzman1974} 早已指出，成本不确定时，价格工具与数量工具不等价：前者固定边际成本，后者固定排放。在随周期波动的经济中，这一区别会影响产出与通胀的波动。
+
+\subsection{设定}
+只需把第 8 章的碳价过程换成配额市场的出清条件：
+%%en
+\section{A Cap and an Intensity Target}\label{sec:x_car}
+\subsection{Three ways of managing emissions}
+The carbon tax of Chapter 8 fixes the price and lets emissions adjust. A carbon market does the reverse: it fixes the quantity, and trade in allowances determines the price. The quantity can be set in two ways, as total emissions or as emissions per unit of output. China's national market began by allocating allowances according to emissions per unit of output, which is an \keyterm{intensity target}. According to a policy document of August 2025, by 2027 absolute caps will be introduced first in industries whose total emissions are relatively stable, and by 2030 a market based on an \keyterm{absolute cap} will be largely in place \parencite{chinacap2025}.
+
+\textcite{weitzman1974} pointed out long ago that price and quantity instruments are not equivalent when costs are uncertain: the first fixes marginal cost and the second emissions. In an economy with business cycles this difference affects fluctuations in output and inflation.
+
+\subsection{Setup}
+It is enough to replace the process for the carbon price in Chapter 8 by the clearing condition of the allowance market:
+%%
+\begin{equation}
+em_t=\bar{E}_t\quad\text{\zhen{（总量控制）}{(cap)}},\qquad em_t=\bar{E}_t\,y_t\quad\text{\zhen{（强度目标）。}{(intensity target).}}
+\end{equation}
+%%zh
+碳价 $p^c_t$ 成为内生变量，仍通过 \eqref{eq:cl_foc} 决定减排率。配额收入退还家庭。$\bar{E}_t$ 是上限，可以逐步收紧。为便于比较，稳态与第 8 章相同。
+
+\subsection{强度目标为什么像碳税}
+由 $em_t=\iota_t(1-\mu_t)y^g_t$ 与 $y_t\Delta_t=(1-\theta_1\mu_t^{\theta_2})y^g_t$，略去二阶的价格离散，强度目标就是
+%%en
+The carbon price $p^c_t$ becomes endogenous and still determines abatement through \eqref{eq:cl_foc}. Allowance revenue is returned to households. $\bar{E}_t$ is the limit, which can be tightened over time. For comparability the steady state is that of Chapter 8.
+
+\subsection{Why an intensity target resembles a carbon tax}
+Since $em_t=\iota_t(1-\mu_t)y^g_t$ and $y_t\Delta_t=(1-\theta_1\mu_t^{\theta_2})y^g_t$, and price dispersion is of second order, the intensity target amounts to
+%%
+\begin{equation}
+\frac{\iota_t(1-\mu_t)}{1-\theta_1\mu_t^{\theta_2}}=\bar{E}_t.
+\end{equation}
+%%zh
+式中没有产出。只要排放强度 $\iota_t$ 与上限不变，减排率就不变，碳价也不变，与碳税没有分别。产出再高，配额也会同比例增加。若变动的是 $\iota_t$，减排率必须改变，这时强度目标又与总量控制相近。
+%%en
+Output does not appear. As long as emission intensity $\iota_t$ and the limit are constant, so are the abatement rate and the carbon price, just as under a tax. However high output is, allowances grow in proportion. If $\iota_t$ changes, the abatement rate has to change, and an intensity target then resembles a cap.
+%%
+\fig{1}{f34_carbon}{\zhen{三种碳政策下的响应。上：生产率上升一个标准差；下：排放强度上升 1\%}{Responses under three carbon policies. Top: a one-standard-deviation rise in productivity. Bottom: a 1\% rise in emission intensity}}
+%%zh
+\subsection{经济含义}
+图 \ref{fig:f34_carbon} 验证了上面的推导。生产率上升时，碳税下排放随产出上升，最多 0.56\%，碳价不动。总量控制下排放不变，碳价最多上升 3.4\%，产出的峰值由 0.56\% 降到 0.53\%。强度目标与碳税的结果完全相同。
+
+排放强度上升 1\% 时，强度目标就换了阵营。碳税下排放上升 0.84\%；总量控制与强度目标下碳价分别要上升 5.4\% 与 5.5\%，使减排率提高 0.8 个百分点，把排放压回原处。
+
+因此，总量控制是一种自动稳定器：经济过热时碳价上涨，衰退时下跌。放松货币刺激产出，也会使碳价上升 1.9\%。\textcite{fischerspringborn2011} 在实际经济周期模型中得到类似的结论：总量控制减弱生产率冲击对各变量的影响，强度目标则使劳动、资本与产出的水平更高，预期成本更低。\textcite{annic2015} 在带粘性价格的模型中说明，政策的比较还取决于货币政策怎样反应。
+
+从强度目标转向总量控制，排放总量更有把握，碳价却会随周期波动。多数碳市场用价格上下限或储备配额来缩小这种波动，相当于在价格工具与数量工具之间取折中。
+%%en
+\subsection{Economic interpretation}
+Figure~\ref{fig:f34_carbon} confirms the derivation. When productivity rises, emissions under a tax rise with output by up to 0.56\% while the carbon price stays put. Under a cap emissions do not change, the carbon price rises by up to 3.4\%, and the peak of output falls from 0.56\% to 0.53\%. The intensity target gives exactly the same result as the tax.
+
+When emission intensity rises by 1\% the intensity target changes sides. Under a tax emissions rise by 0.84\%. Under a cap or an intensity target the carbon price has to rise by 5.4\% or 5.5\% respectively, which raises the abatement rate by 0.8 percentage points and brings emissions back.
+
+A cap is therefore an automatic stabiliser: the carbon price rises when the economy overheats and falls in recessions. A monetary easing that stimulates output also raises it, by 1.9\%. \textcite{fischerspringborn2011} reach similar conclusions in a real business cycle model: a cap dampens the effects of productivity shocks, and an intensity target gives higher levels of labour, capital and output at a lower expected cost. \textcite{annic2015} show in a model with sticky prices that the comparison also depends on how monetary policy reacts.
+
+Moving from an intensity target to a cap makes total emissions more certain and exposes the carbon price to the cycle. Many carbon markets use price floors and ceilings or allowance reserves to dampen these swings, a compromise between price and quantity instruments.
+%%
+\codefile{alt_carbon.mod}
+
+\input{readF}

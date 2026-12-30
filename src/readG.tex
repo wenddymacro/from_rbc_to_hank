@@ -1,0 +1,22 @@
+\further
+%%zh
+\theme{校准也有误差}\textcite{cocci2025} 把校准看作矩估计，说明只要知道每个目标矩各自的标准误，不必知道它们之间的相关性，就能给出参数的保守置信区间。\textcite{ags2020} 给出研究透明度的定义，并说明结构估计可以怎样以很小的计算代价变得更透明，让读者自己判断换一种假定会怎样。读者用本书的模型做研究时，两篇都值得参照。
+
+\theme{本书的取值与证据}荟萃分析汇集大量估计，并校正“只发表显著结果”造成的偏差，是选取参数的好起点。对照之下，本书有几个取值需要说明。
+
+先看劳动供给。Frisch 弹性本书取 1，\textcite{elminejad2023} 汇总七百多个估计，校正后总工时的弹性约为 0.25。宏观模型常取较大的数值以符合工时的波动，读者应当试算 $\varphi=4$ 的情形。跨期替代弹性的情形相似，本书取 $\sigma=2$，即弹性为 0.5，\textcite{best2020} 利用英国房贷利率在贷款成数门槛处的跳跃，估计约为 0.1。弹性越小，利率对消费的直接作用越弱。
+
+生产一方也有同样的问题。Cobb--Douglas 生产函数意味着资本与劳动的替代弹性等于 1，\textcite{gechert2022} 汇总三千多个估计，校正后约为 0.3。只有国产品与进口品之间的替代弹性，本书的取值可能偏低而不是偏高。本书取 1.5，\textcite{bajzik2020} 校正后的范围是 2.5 至 5.1，中位数 3.8；\textcite{blp2023} 的短期估计则低于 1。微观、长期的数字较大，总量、短期的数字较小，季度模型通常取后一类。
+
+这些差异不说明模型错了，但说明结论应当在合理的参数范围内都成立。代码中的参数集中写在开头，改一个数再运行一次并不费事。
+%%en
+\theme{Calibration has errors too} \textcite{cocci2025} treat calibration as moment estimation and show that conservative confidence intervals for the parameters can be computed from the standard error of each target alone, without knowing how the targets are correlated. \textcite{ags2020} define what it means for research to be transparent and show how structural estimation can be made more so at little computational cost, so that readers can judge for themselves what a different assumption would imply. Both are worth following when the models of this book are used for research.
+
+\theme{The values in this book and the evidence} Meta-analyses collect many estimates and correct for the tendency to publish only significant results, which makes them a good place to start when choosing parameters. Measured against them, several values used in this book need comment.
+
+Take labour supply first. The Frisch elasticity is 1 in this book. \textcite{elminejad2023} collect more than seven hundred estimates; after correction the elasticity of total hours is about 0.25. Macroeconomic models often use a larger value to match the volatility of hours. Readers should also try $\varphi=4$. The elasticity of intertemporal substitution is in a similar position. It is 0.5 here, since $\sigma=2$. \textcite{best2020} use jumps in UK mortgage rates at loan-to-value thresholds and obtain about 0.1. The smaller the elasticity, the weaker the direct effect of the interest rate on consumption.
+
+Production raises the same question. The elasticity between capital and labour equals 1 in a Cobb--Douglas production function. \textcite{gechert2022} collect more than three thousand estimates; after correction the mean is about 0.3. Only for the elasticity between home goods and imports, which is 1.5 in this book, may the value be too low and not too high. \textcite{bajzik2020} obtain a corrected range of 2.5 to 5.1 with a median of 3.8, while the short-run estimate of \textcite{blp2023} is below 1. Micro and long-run numbers are large, aggregate and short-run numbers small, and quarterly models usually adopt the latter.
+
+The differences do not prove the models wrong. They do mean that a conclusion should hold over a reasonable range of parameters. The parameters are collected at the top of the code, and it takes little effort to change one and run the model again.
+%%

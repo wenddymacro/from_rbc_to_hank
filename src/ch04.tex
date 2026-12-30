@@ -1,0 +1,308 @@
+%%zh
+\chapter{粘性工资：完整的中等规模模型}\label{ch:wages}
+\begin{block}
+每个家庭提供一种有差别的劳动，自己定工资，但每期只有一部分工资合同能重新谈判。工资与价格都有粘性以后，模型成为 \textcite{cee2005} 与 \textcite{sw2007} 一类的中等规模模型，也是后面各章的共同骨架。
+\end{block}
+
+第 3 章末尾留下一个问题。加息 1 个百分点使实际工资下降 0.78\%，边际成本随之大跌，通胀也就立刻下降。数据中，工资和通胀对货币政策的反应都很慢。问题出在劳动市场：如果工资每个季度都让劳动供求相等，任何需求变化都会立即变成成本变化。
+
+\section{现实经济基础}
+\subsection{猴子的账与官员的俸}
+《庄子·齐物论》里有一则人人知道的寓言。养猴的人分橡子，说早上三升、晚上四升，众猴大怒；改口说早上四升、晚上三升，众猴大喜。庄子评论说：“名实未亏，而喜怒为用。”东西没有少，说法变了，情绪就变了。我们笑话猴子，是因为自己也常常这样。\textcite{kkt1986} 用电话调查问过一组加拿大人：经济不景气，物价没有上涨，公司把工资降低 7\%，公平吗？六成以上的人说不公平。换一种说法：物价上涨 12\%，公司只给加薪 5\%，公平吗？说不公平的只有两成多。两种情形下，工资能买到的东西同样少了大约 7\%。
+
+一个社会若把某种工资的数目定死，会发生什么，明朝做过一次长达两百多年的实验。洪武二十五年（1392 年）朝廷重定百官俸禄，正一品每月米八十七石，以下递减，《明史·食货志》说“自后为永制”。数目从此不动，变的是支付的东西：俸米逐渐折成宝钞和布匹，宝钞又不断贬值，到成化年间，一石俸米折算下来只值十四五文钱，连史官都感叹“自古官俸之薄，未有若此者”。名义上朝廷从未降薪，实际的俸禄却被通货膨胀吃去了一大半。嘉靖年间，淳安知县海瑞给母亲过寿，买了两斤肉，总督胡宗宪当作新闻讲给别人听。
+
+这两个故事合起来，就是劳动经济学家所说的\keyterm{名义工资向下刚性}：人们对数目上的减少极为敏感，对物价造成的缩水却迟钝得多。一家企业遇到困难，宁可冻结招聘、削减奖金，甚至裁掉一部分人，也很少把所有人的基本工资砍掉一截。
+
+\subsection{模型为什么需要它}
+这件事为什么重要？回到第 3 章的困境。那里的工资每季度都重新使劳动供求相等，于是需求一降，工资立刻下跌，企业的成本随之大跌，物价也就跟着下来，产出反而少受损失。这样的经济有一种现实中少见的本领，能靠迅速降薪化解衰退。\textcite{cee2005} 估计他们的模型时发现，要解释通胀的迟缓和产出的持久，起关键作用的是工资粘性，不是价格粘性：把工资改成灵活的，模型就再也对不上数据。第 1 章留下的悬案，即实际工资为什么几乎不随周期变动，也在这里有了着落。
+
+微观证据给出了工资变动的频率。\textcite{bbg2014} 用美国调查数据发现，名义工资在一个季度内变动的概率为 21\% 至 27\%，换工作时更容易改变；不换工作的人，变动的可能性在上次调整后第十二个月最高，这是年度调薪的痕迹。\textcite{ghy2021} 用薪资处理公司的行政数据得到相近的结论，并发现全年基本工资被下调的在职员工只占 2\% 左右。应当说明，本章采用的 Calvo 模型是对称的，涨与跌同样困难，因此会低估衰退时的问题。
+
+宏观层面的例子见图 \ref{fig:f04_data}。2008 年后西班牙的失业率由 2009 年初的 16.7\% 升到 2013 年初的 26.3\%，四个想工作的人里就有一个找不到工作，每小时名义工资却继续上涨，到 2011 年三季度比 2008 年初高 8.4\%，此后只是停止上涨。前两章的模型看到这张图会一头雾水，本章末尾的案例将专门讨论它。
+%%en
+\chapter{Sticky Wages: A Complete Medium-Scale Model}\label{ch:wages}
+\begin{block}
+Each household supplies a differentiated kind of labour and sets its own wage, but only some wage contracts can be renegotiated in any period. With both wages and prices sticky, the model belongs to the medium-scale class of \textcite{cee2005} and \textcite{sw2007}. It is the common frame for all later chapters.
+\end{block}
+
+Chapter 3 ended with a problem. A rate rise of 1 percentage point lowers the real wage by 0.78\%, marginal cost drops with it, and inflation falls at once. In the data both wages and inflation respond slowly to monetary policy. The trouble lies in the labour market: if the wage equates labour demand and supply in every quarter, any change in demand is immediately a change in cost.
+
+\section{Foundations in the Real Economy}
+\subsection{Not a penny off the pay}
+In April 1925 Winston Churchill, as Chancellor of the Exchequer, returned the pound to gold at its pre-war parity. British prices were about a tenth too high for that exchange rate, and since the exchange rate could no longer give way, wages would have to. In a flexible-price model this is a matter of an afternoon. John Maynard Keynes, in a pamphlet called \emph{The Economic Consequences of Mr.\ Churchill}, asked how exactly it was to be done, since no one has a lever that lowers all wages together, and each group of workers that is asked to go first sees only that it is falling behind the others. The coal miners were asked to go first. Their answer was ``Not a penny off the pay, not a minute on the day'', and in May 1926 much of the country went on strike with them for nine days.
+
+Keynes generalised the experience in Chapter 2 of the \emph{General Theory}. Workers resist a cut in money wages, he observed, though they rarely strike because the price of bread has gone up, and he thought this less foolish than it looks, because a rise in prices touches everybody alike while a wage cut singles one out. \textcite{kkt1986} later put the matter to Canadians over the telephone. In a slump without inflation a company cuts wages by 7\%: is that fair? More than six in ten said no. With inflation at 12\% it raises wages by only 5\%: is that fair? Only about two in ten objected. In both cases the wage buys some 7\% less. \textcite{bewley1999}, whose earlier work had been in high mathematical theory, did something even less usual for an economist and went to ask the employers. More than three hundred managers, union officials and advisers in the American northeast told him why they had not cut pay in the recession of the early 1990s: it would have wrecked morale, and the best people would have been the first to leave. Lay-offs were less harmful, they said, because the misery walks out of the door.
+
+The pattern is called \keyterm{downward nominal wage rigidity}. People are acutely sensitive to a fall in the number on the payslip and much less so to what inflation does to it.
+
+\subsection{Why the model needs it}
+Return to the predicament of Chapter 3. There the wage clears the labour market every quarter. When demand falls wages fall at once, costs fall with them, prices follow, and output is spared most of the damage. An economy like this can dissolve a recession by taking a prompt pay cut, a talent rarely observed. When \textcite{cee2005} estimated their model, they found that the feature needed to explain slow inflation and long-lasting output was sticky wages and not sticky prices; with flexible wages the model no longer fits the data. The puzzle left over from Chapter 1, why real wages hardly move over the cycle, is resolved here as well.
+
+Micro evidence tells us how often wages change. Using US survey data, \textcite{bbg2014} find that the probability of a nominal wage change in a quarter lies between 21\% and 27\%, higher when a worker changes jobs, and that the chance of a change peaks twelve months after the last one, which is the footprint of the annual pay review. \textcite{ghy2021} reach similar conclusions with administrative records from a payroll processor, and find that only about 2\% of workers who stay in their job see their base wage cut over a year. We should add that the Calvo model used in this chapter is symmetric, with rises as difficult as cuts, and will therefore understate the problem in recessions.
+
+Figure~\ref{fig:f04_data} is an example at the macro level. After 2008 the Spanish unemployment rate rose from 16.7\% in early 2009 to 26.3\% in early 2013, so that one person in four who wanted a job had none. Hourly nominal wages went on rising all the same: in the third quarter of 2011 they were 8.4\% above early 2008, and after that they merely stopped rising. The models of the last two chapters would not know what to make of this picture. The case study at the end of the chapter returns to it.
+%%
+\fig{1}{f04_data}{\zhen{西班牙的失业率与名义工资。数据来源：Eurostat。}{Unemployment and nominal wages in Spain. Source: Eurostat.}}
+%%zh
+\section{微观经济基础}
+\subsection{劳动也是一种有差别的商品}
+第 3 章说，要谈定价先得有定价权，工资也是如此。\textcite{ehl2000} 用与产品市场对称的办法刻画它：劳动有许多种，厨师与会计彼此可以替代但不完全，每种劳动由一个家庭（或工会）垄断供给。加成定价的一般规律原样适用，只是边际成本换成了闲暇的边际价值，即边际替代率。工资定在它之上，差额就是工资加成。工资不变时，家庭愿意按需求提供劳动，理由也与企业相同：工资高于边际替代率，多做一小时仍然合算。
+
+对称之中藏着一处不对称，它是本章最重要的理论内容。企业的边际成本取决于全行业的工资和租金，与自己卖出多少无关；而人的疲劳取决于自己干了多少小时。边际成本若随自己的数量上升，定价者就会互相盯着，不愿偏离太远：谁把价钱定得比别人低，生意就会挤破门，干到精疲力竭，最后一小时苦不堪言。于是每次调整的幅度都变小。这是定价理论的一条普遍规律，称为\keyterm{实际刚性}：名义上的一点粘性，经过互相观望，会放大成总体上的很大粘性。下文的 $1+\varepsilon_w\varphi$ 就是它的数学形式。
+
+\subsection{会赌气的生产要素}
+为什么工资不能随时改？钢铁降价，钢铁不会有意见；工人降薪，工人会，而且会带着意见继续上班。劳动是唯一有士气的生产要素，几种理论都从这里出发。效率工资理论认为，努力程度难以监督，较高的工资是买忠诚的钱，降薪省下的开支会从怠工里赔回去。隐性合同理论把企业看作保险公司，工人怕收入波动，企业更能承担风险，于是双方心照不宣：景气时不多给，不景气时也不少给。还有公平感。孔子说“不患寡而患不均”，员工衡量工资，看的多半不是物价指数，而是隔壁工位。\textcite{bewley1999} 访谈了三百多位美国的管理者、工会人士和顾问，问他们衰退时为什么不降薪，得到的回答与这些理论遥相呼应：降薪伤士气，而且先走的总是最能干的人。
+
+这些理论都说明工资为什么难改，却各有各的数学。模型仍用 Calvo 假定把它们统统概括成一个数字：每期以概率 $1-\theta_w$ 重新定工资。上一章的仙女现在也兼管人事。
+
+\subsection{保险的代价}
+家庭有的能改工资、有的不能，收入因此不同，代表性家庭眼看就要解体。为了保住它，假定家庭之间可以完全互相保险，消费相同，只有工时不同。这是第 1 章所说的第二张资格证明，代价很高，因为现实中没有哪家保险公司肯承保“涨薪没轮到我”。这个假定在第四部分将被放弃。
+
+\section{建模}
+企业使用的劳动是各种劳动 $i\in[0,1]$ 的合成，$n^d_t=\left(\int n_t(i)^{\frac{\varepsilon_w-1}{\varepsilon_w}}\dd i\right)^{\frac{\varepsilon_w}{\varepsilon_w-1}}$。成本最小化给出对每种劳动的需求 $n_t(i)=(W_t(i)/W_t)^{-\varepsilon_w}n^d_t$。
+
+在 $t$ 期能改工资的家庭选择名义工资 $W^*_t$，它将以概率 $\theta_w^s$ 用到 $t+s$ 期。家庭要权衡的是每小时挣得多还是干得多：工资定高了，时薪好看，企业却雇用得少。目标是最大化
+%%en
+\section{Microeconomic Foundations}
+\subsection{Labour as a differentiated good}
+Price setting requires pricing power, as Chapter 3 pointed out, and so does wage setting. \textcite{ehl2000} treat it symmetrically to the goods market. There are many kinds of labour, cooks and accountants being imperfect substitutes for one another, and each is supplied by one household, or union, with monopoly power. The general law of the markup applies unchanged, with the marginal value of leisure, that is, the marginal rate of substitution, in place of marginal cost. The wage is set above it, and the difference is the wage markup. While the wage is fixed the household is willing to supply whatever labour is demanded, for the same reason as the firm: the wage exceeds the marginal rate of substitution, so one more hour is still worthwhile.
+
+Within the symmetry hides an asymmetry, and it is the most important piece of theory in the chapter. A firm's marginal cost depends on wages and rents in the whole economy and not on how much it sells itself. A person's fatigue depends on that person's own hours. When marginal cost rises with one's own quantity, price setters keep an eye on one another and hesitate to stray: whoever charges less than the others is overrun with work and finds the last hour of the day unbearable. Every adjustment is therefore smaller. This is a general principle of price setting, known as \keyterm{real rigidity}: a little nominal stickiness, passed back and forth among people who are watching each other, becomes a great deal of stickiness in the aggregate. The factor $1+\varepsilon_w\varphi$ below is its mathematical form.
+
+\subsection{The one input with feelings}
+Why can wages not be changed at any moment? When the price of steel falls, the steel takes no offence. Workers do, and then come to work the next morning. Labour is the only input with morale, and several theories start from there. In efficiency wage theory effort is hard to monitor, a good wage buys loyalty, and what a pay cut saves is lost again through slacking. In the theory of implicit contracts the firm is a kind of insurance company: workers dislike risk, the firm can bear it more easily, and there is a tacit understanding that wages will not soar in good times and will not be cut in bad ones. And there is fairness, on which Bewley's managers insisted, since people compare their pay less with the consumer price index than with the next desk.
+
+Each theory has its own mathematics. The model again compresses all of them into one number with a Calvo assumption: a wage is reset with probability $1-\theta_w$ per period. The fairy of the last chapter has been put in charge of personnel.
+
+\subsection{The price of insurance}
+Some households can change their wage and others cannot, so their incomes differ, and the representative household is about to fall apart. To hold it together we assume that households insure one another completely, consume the same amount and differ only in hours. This is the second of the credentials inspected in Chapter 1, and an expensive one: no insurer has yet offered a policy against not being given a raise. Part IV gives up the assumption.
+
+\section{Setting Up the Model}
+Firms use a composite of the different kinds of labour $i\in[0,1]$: $n^d_t=\left(\int n_t(i)^{\frac{\varepsilon_w-1}{\varepsilon_w}}\dd i\right)^{\frac{\varepsilon_w}{\varepsilon_w-1}}$. Cost minimisation gives the demand for each kind, $n_t(i)=(W_t(i)/W_t)^{-\varepsilon_w}n^d_t$.
+
+A household that can change its wage at $t$ chooses the nominal wage $W^*_t$, which will still be in force at $t+s$ with probability $\theta_w^s$. It has to weigh pay per hour against the number of hours, since a higher wage earns more and is hired less. It maximises
+%%
+\begin{equation*}
+\E_t\sum_{s=0}^{\infty}(\beta\theta_w)^s\left[\lambda_{t+s}\frac{W^*_t}{P_{t+s}}n_{t+s|t}-\chi e^{z_{t+s}}\frac{n_{t+s|t}^{1+\varphi}}{1+\varphi}\right],\qquad n_{t+s|t}=\left(\frac{W^*_t}{W_{t+s}}\right)^{-\varepsilon_w}n^d_{t+s}.
+\end{equation*}
+%%zh
+\section{推导}
+\subsection{重设工资}
+记 $w^*_t=W^*_t/W_t$，工资涨幅 $\pi^w_t=W_t/W_{t-1}=\pi_tw_t/w_{t-1}$。对 $W^*_t$ 求导并整理，
+%%en
+\section{Derivation}
+\subsection{The reset wage}
+Let $w^*_t=W^*_t/W_t$ and let wage inflation be $\pi^w_t=W_t/W_{t-1}=\pi_tw_t/w_{t-1}$. Differentiating with respect to $W^*_t$ and rearranging,
+%%
+\begin{equation}
+(w^*_t)^{1+\varepsilon_w\varphi}=\frac{\varepsilon_w}{\varepsilon_w-1}\,\frac{h_{2,t}}{h_{1,t}},\label{eq:wg_reset}
+\end{equation}
+\begin{align}
+h_{1,t}&=\lambda_tw_tn^d_t+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w-1}h_{1,t+1},\\
+h_{2,t}&=\chi e^{z_t}(n^d_t)^{1+\varphi}+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w(1+\varphi)}h_{2,t+1}.
+\end{align}
+%%zh
+$h_1$ 是劳动收入的现值，用消费的边际效用衡量；$h_2$ 是劳动负效用的现值。结构与第 3 章的 $f_1$、$f_2$ 完全对应，差别只在指数 $1+\varepsilon_w\varphi$，它就是前面说的实际刚性：一个家庭若把工资定得低于别人，需求会涌来，工时大增，边际负效用也跟着上升，所以它不愿意偏离别人太远。$\varepsilon_w$ 越大，客人越容易涌来；$\varphi$ 越大，人越怕累；两者相乘，决定了观望的程度。
+
+工资指数与工资离散度为
+%%en
+$h_1$ is the present value of labour income in units of marginal utility and $h_2$ that of labour disutility. The structure mirrors $f_1$ and $f_2$ in Chapter 3 except for the exponent $1+\varepsilon_w\varphi$, which is the real rigidity described above. A household that sets its wage below the others attracts a flood of demand, works far more and suffers a higher marginal disutility, so it is reluctant to stray from the others. The larger is $\varepsilon_w$, the faster the customers come running; the larger is $\varphi$, the faster fatigue sets in; the product of the two measures how closely wage setters watch each other.
+
+The wage index and wage dispersion are
+%%
+\begin{equation}
+1=\theta_w(\pi^w_t)^{\varepsilon_w-1}+(1-\theta_w)(w^*_t)^{1-\varepsilon_w},\qquad \Delta^w_t=(1-\theta_w)(w^*_t)^{-\varepsilon_w}+\theta_w(\pi^w_t)^{\varepsilon_w}\Delta^w_{t-1},
+\end{equation}
+%%zh
+总工时 $n_t=\Delta^w_tn^d_t$。工资参差不齐时，同样的有效劳动需要更多工时。
+
+\subsection{工资的菲利普斯曲线}
+线性化后得到
+%%en
+and total hours are $n_t=\Delta^w_tn^d_t$. When wages are uneven, the same effective labour takes more hours.
+
+\subsection{The wage Phillips curve}
+Linearising gives
+%%
+\begin{equation}
+\hat{\pi}^w_t=\beta\E_t\hat{\pi}^w_{t+1}+\kappa_w\left(\widehat{mrs}_t-\hat{w}_t\right),\qquad \kappa_w=\frac{(1-\theta_w)(1-\beta\theta_w)}{\theta_w(1+\varepsilon_w\varphi)}.\label{eq:wg_pc}
+\end{equation}
+%%zh
+其中 $\widehat{mrs}_t=\varphi\hat{n}_t+z_t-\hat{\lambda}_t$ 是闲暇与消费的边际替代率。取 $\theta_w=\theta=0.75$，$\kappa_w=0.012$，只有价格曲线斜率的七分之一。仙女点到工资与点到价格的次数一样多，工资却比价格粘得多，差别全来自互相观望。
+
+实际工资由恒等式 $\hat{w}_t=\hat{w}_{t-1}+\hat{\pi}^w_t-\hat{\pi}_t$ 决定。它成了新的状态变量：工资与物价都慢，它们的比值也就慢。
+
+\section{经济含义}
+\subsection{加息}
+%%en
+where $\widehat{mrs}_t=\varphi\hat{n}_t+z_t-\hat{\lambda}_t$ is the marginal rate of substitution between leisure and consumption. With $\theta_w=\theta=0.75$ we get $\kappa_w=0.012$, a seventh of the slope of the price curve. The fairy visits wages exactly as often as prices, and yet wages are much the stickier of the two. The whole difference comes from watching one another.
+
+The real wage follows from the identity $\hat{w}_t=\hat{w}_{t-1}+\hat{\pi}^w_t-\hat{\pi}_t$ and becomes a new state variable: when wages and prices are both slow, so is their ratio.
+
+\section{Economic Interpretation}
+\subsection{A rate rise}
+%%
+\fig{1}{f04_irf}{\zhen{货币政策收紧 1 个百分点（年化）后的响应：弹性工资与粘性工资}{Responses to a monetary tightening of 1 percentage point (annualised): flexible and sticky wages}}
+%%zh
+图 \ref{fig:f04_irf} 比较有无工资粘性时的响应。先看成本一侧。实际工资几乎不动，最大降幅由 0.78\% 变成 0.03\%，边际成本的降幅也由 0.67\% 变成 0.08\%。成本不动，改价的企业就没有多少降价的理由，通胀当季只下降 0.16 个百分点（年化），是上一章的四分之一。
+
+再看数量一侧。产出最多下降 0.30\%，谷底出现在第三个季度；投资最多下降 0.74\%，是上一章的两倍。产出跌得更深、更久，也与通胀有关：通胀下降得少，利率规则就不会很快回调，实际利率高得更久，家庭和企业便继续观望。
+
+两侧其实是同一件事。总需求下降必须有个去处，就像水退下来总要流到某处。工资灵活时，它主要变成物价下降；工资有粘性时，它主要变成产量下降。工人守住了工资单上的数字，代价由工作时数来付。
+
+\subsection{各种冲击下的作用}
+工资粘性对供给冲击的影响小得多。生产率上升时实际工资本来就要上升，工资调整慢只使上升推迟几个季度，好消息晚到一点，不伤筋骨。对投资效率冲击就不同了。粘性工资使产出的峰值由弹性价格模型的 0.23\% 升到 0.25\%，投资的峰值由 1.2\% 升到 1.5\%，消费的下降减半。第 2 章说过，价格灵活时消费与投资此消彼长，是各分一块定量的饼；有了名义刚性，投资带来的需求可以把饼做大一点，两者就不必那么剑拔弩张。估计模型时，正是名义刚性使投资冲击能够解释同步的周期波动，这是 \textcite{jpt2010} 强调的机制。
+
+\begin{insight}
+价格粘性决定货币政策有没有实际作用，工资粘性决定这个作用有多大、多久。只有价格粘性时，成本会很快跟上，把通胀也带走。
+\end{insight}
+%%en
+Figure~\ref{fig:f04_irf} compares the responses with and without wage stickiness. Look first at costs. The real wage hardly moves: its largest fall goes from 0.78\% to 0.03\%, and that of marginal cost from 0.67\% to 0.08\%. With costs standing still, firms that may change their price have little reason to cut it, and inflation falls by only 0.16 points (annualised) on impact, a quarter of the previous chapter's response.
+
+Now look at quantities. Output falls by at most 0.30\%, reaching its trough in the third quarter, and investment by at most 0.74\%, twice as much as before. That output falls further and for longer is again connected with inflation. With a smaller fall in inflation the rule is slower to bring the rate back, the real rate stays high for longer, and households and firms go on waiting.
+
+The two sides are one thing. A fall in aggregate demand has to go somewhere, as water does. With flexible wages it goes mostly into prices; with sticky wages it goes mostly into quantities. The miners kept every penny on the pay, and the economy paid in minutes on the day.
+
+\subsection{Other shocks}
+Wage stickiness matters much less for supply shocks. When productivity rises the real wage has to rise anyway, and slow wage adjustment only delays the increase by a few quarters: good news arrives late and does no harm. An investment efficiency shock is different. Nominal rigidities raise the peak of output from 0.23\% in the flexible-price model to 0.25\% and that of investment from 1.2\% to 1.5\%, and halve the fall in consumption. In Chapter 2 consumption and investment fought over a cake of given size. With nominal rigidities the demand created by investment can enlarge the cake a little, and the fight is less bitter. In estimated models it is nominal rigidity that lets investment shocks explain fluctuations in which quantities move together, a mechanism stressed by \textcite{jpt2010}.
+
+\begin{insight}
+Price stickiness decides whether monetary policy has real effects; wage stickiness decides how large they are and how long they last. With sticky prices alone, costs soon catch up and take inflation with them.
+\end{insight}
+%%
+
+%%zh
+\subsection{定量检查}
+这个模型中产出增长的一阶自相关系数为 0.85，高于数据的 0.32。原因是习惯和投资调整成本的参数来自与更多冲击一起估计的模型，单独用在生产率冲击上就显得过于平滑。借别人的参数如同借别人的眼镜，度数是按人家整副眼睛配的。参数只有放在整个模型里才有意义，这是把别人的估计值拿来就用时要小心的地方。
+
+\section{完整模型}
+至此我们有了二十九个内生变量的中等规模模型。表 \ref{tab:wg_full} 按决策分组，列出全部二十九方程，后面各章都由它出发。第 3 章的劳动供给不见了，取代它的是工资设定的七方程；企业现在雇用的是有效劳动 $n^d_t$，生产函数与劳动需求随之改写；其余二十方程不变。稳态中 $\pi^w=w^*=\Delta^w=1$，$\chi=\frac{\varepsilon_w-1}{\varepsilon_w}\lambda w/n^{\varphi}$，其余与第 3 章相同。方程看上去多，每一个都已在前面单独见过，读者不妨逐行问一句：这是谁的什么决策？
+%%en
+\subsection{A quantitative check}
+In this model the first-order autocorrelation of output growth is 0.85, above the 0.32 in the data. The habit and adjustment cost parameters come from models estimated jointly with many more shocks, and on their own with productivity shocks they make the model too smooth. Borrowing someone's parameters is like borrowing someone's glasses: they were ground for a whole pair of eyes. Parameters have meaning only within a whole model, something to keep in mind when other people's estimates are at hand.
+
+\section{The Complete Model}
+We now have a medium-scale model with twenty-nine endogenous variables. Table~\ref{tab:wg_full} lists all twenty-nine equations, grouped by decision, and every later chapter starts from it. The labour supply equation of Chapter 3 is gone and the seven equations of wage setting take its place. Firms now hire effective labour $n^d_t$, so the production function and labour demand are rewritten; the other twenty equations are unchanged. In steady state $\pi^w=w^*=\Delta^w=1$ and $\chi=\frac{\varepsilon_w-1}{\varepsilon_w}\lambda w/n^{\varphi}$; the rest is as in Chapter 3. It looks like a crowd, but each member has been introduced separately, and it is a good exercise to go down the rows asking whose decision each one is.
+%%
+\begin{eqtable}{\zhen{第 4 章的完整模型}{The complete model of Chapter 4}}{tab:wg_full}
+\eqgroup{\zhen{消费与工资}{Consumption and wages}}
+ & \zhen{边际效用}{Marginal utility} & $\lambda_t=e^{z_t}(c_t-hc_{t-1})^{-\sigma}$\\*
+ & \zhen{工资涨幅}{Wage inflation}\new & $\pi^w_t=\pi_tw_t/w_{t-1}$\\*
+ & \zhen{劳动收入的现值}{Present value of labour income}\new & $h_{1,t}=\lambda_tw_tn^d_t+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w-1}h_{1,t+1}$\\
+ & \zhen{劳动负效用的现值}{Present value of labour disutility}\new & $h_{2,t}=\chi e^{z_t}(n^d_t)^{1+\varphi}+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w(1+\varphi)}h_{2,t+1}$\\
+ & \zhen{最优重设工资}{Optimal reset wage}\new & $(w^*_t)^{1+\varepsilon_w\varphi}=\frac{\varepsilon_w}{\varepsilon_w-1}h_{2,t}/h_{1,t}$\\
+ & \zhen{工资指数}{Wage index}\new & $1=\theta_w(\pi^w_t)^{\varepsilon_w-1}+(1-\theta_w)(w^*_t)^{1-\varepsilon_w}$\\
+ & \zhen{工资离散度}{Wage dispersion}\new & $\Delta^w_t=(1-\theta_w)(w^*_t)^{-\varepsilon_w}+\theta_w(\pi^w_t)^{\varepsilon_w}\Delta^w_{t-1}$\\
+ & \zhen{总工时与有效劳动}{Hours and effective labour}\new & $n_t=\Delta^w_tn^d_t$\\
+\eqgroup{\zhen{投资与储蓄}{Investment and saving}}
+ & \zhen{投资需求}{Investment demand} & $1=q_te^{\zeta_t}\left[1-S_t-S'_t\frac{x_t}{x_{t-1}}\right]+\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}q_{t+1}e^{\zeta_{t+1}}S'_{t+1}\left(\frac{x_{t+1}}{x_t}\right)^2$\\
+ & \zhen{资本价值}{Value of capital} & $q_t=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\left[r^k_{t+1}u_{t+1}-a(u_{t+1})+(1-\delta)q_{t+1}\right]$\\
+ & \zhen{利用率}{Utilisation} & $r^k_t=a_1\left[1+\frac{\psi}{1-\psi}(u_t-1)\right]$\\
+ & \zhen{利用成本}{Utilisation cost} & $a(u_t)=a_1\left[(u_t-1)+\frac{\psi}{1-\psi}\frac{(u_t-1)^2}{2}\right]$\\
+ & \zhen{名义债券的欧拉方程}{Nominal bond Euler equation} & $1=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\frac{R_t}{\pi_{t+1}}$\\
+ & \zhen{实际利率}{Real interest rate} & $R^r_t=\E_tR_t/\pi_{t+1}$\\
+\eqgroup{\zhen{生产}{Production}}
+ & \zhen{生产函数}{Production function}\new & $y_t\Delta_t=e^{a_t}(u_tk_{t-1})^{\alpha}(n^d_t)^{1-\alpha}$\\
+ & \zhen{劳动需求}{Labour demand}\new & $w_t=(1-\alpha)mc_ty_t\Delta_t/n^d_t$\\
+ & \zhen{资本需求}{Capital demand} & $r^k_t=\alpha mc_ty_t\Delta_t/(u_tk_{t-1})$\\
+\eqgroup{\zhen{定价}{Price setting}}
+ & \zhen{收入的现值}{Present value of revenue} & $f_{1,t}=\lambda_ty_t+\beta\theta\E_t\pi_{t+1}^{\varepsilon-1}f_{1,t+1}$\\
+ & \zhen{成本的现值}{Present value of cost} & $f_{2,t}=\lambda_tmc_ty_t+\beta\theta\E_t\pi_{t+1}^{\varepsilon}f_{2,t+1}$\\
+ & \zhen{最优重定价格}{Optimal reset price} & $p^*_t=\frac{\varepsilon}{\varepsilon-1}f_{2,t}/f_{1,t}$\\
+ & \zhen{价格指数}{Price index} & $1=\theta\pi_t^{\varepsilon-1}+(1-\theta)(p^*_t)^{1-\varepsilon}$\\
+ & \zhen{价格离散度}{Price dispersion} & $\Delta_t=(1-\theta)(p^*_t)^{-\varepsilon}+\theta\pi_t^{\varepsilon}\Delta_{t-1}$\\
+\eqgroup{\zhen{资本积累与资源约束}{Capital accumulation and the resource constraint}}
+ & \zhen{资本积累}{Capital accumulation} & $k_t=(1-\delta)k_{t-1}+e^{\zeta_t}(1-S_t)x_t$\\
+ & \zhen{资源约束}{Resource constraint} & $y_t=c_t+x_t+g_t+a(u_t)k_{t-1}$\\
+\eqgroup{\zhen{货币政策与外生过程}{Monetary policy and exogenous processes}}
+ & \zhen{货币政策规则}{Monetary policy rule} & $\frac{R_t}{R}=\left(\frac{R_{t-1}}{R}\right)^{\rho_R}\left[\pi_t^{\phi_\pi}\left(\frac{y_t}{y}\right)^{\phi_y}\right]^{1-\rho_R}e^{\varepsilon_{r,t}}$\\
+ & \zhen{生产率}{Productivity} & $a_t=\rho_aa_{t-1}+\varepsilon_{a,t}$\\
+ & \zhen{政府购买}{Government purchases} & $\log(g_t/g)=\rho_g\log(g_{t-1}/g)+\varepsilon_{g,t}$\\*
+ & \zhen{投资效率}{Investment efficiency} & $\zeta_t=\rho_{\zeta}\zeta_{t-1}+\varepsilon_{\zeta,t}$\\*
+ & \zhen{偏好}{Preference} & $z_t=\rho_zz_{t-1}+\varepsilon_{z,t}$\\
+\end{eqtable}
+\eqnote{\zhen{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$，$S'_t=\kappa(x_t/x_{t-1}-1)$，代码中直接展开写出。}{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$ and $S'_t=\kappa(x_t/x_{t-1}-1)$; the code writes them out in full.}}
+\begin{table}[htbp]\centering\small
+\caption{\zhen{第 4 章新增参数}{New parameters in Chapter 4}}
+\begin{tabularx}{\textwidth}{@{}lr>{\raggedright\arraybackslash}X@{}}
+\toprule
+$\varepsilon_w$ & 6 & \zhen{劳动品种的替代弹性，稳态工资加成 20\%}{elasticity of substitution between kinds of labour; steady-state wage markup of 20\%}\\
+$\theta_w$ & 0.75 & \zhen{工资不变的概率，平均持续四个季度}{probability of no wage change; average duration of four quarters}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\codesection{\zhen{Dynare 代码}{Dynare Code}}
+\codefile{ch04_wages.mod}
+
+%%zh
+\section{现实案例：西班牙 2008 至 2013 年}
+\subsection{背景与问题}
+危机以前资本大量流入西班牙，工资上涨快于德国。2008 年后资本撤出，国内需求骤降，2013 年的产出比 2008 年初低约 9\%。作为欧元区成员，西班牙不能自行降息，也不能让货币贬值，三样常用的药少了两样，剩下的一样是降工资。常见的论点是：若工资更灵活，失业就不会这么严重。\textcite{sgu2016} 用固定汇率加名义工资向下刚性的模型支持了这一论点；\textcite{galimonacelli2016} 则指出，在没有独立货币政策的经济里，工资更灵活可能反而使产出更不稳定。我们用本章的模型看看两种说法各在什么条件下成立。
+
+\subsection{模型实验}
+模型是封闭经济，抓住的是“名义利率由别处决定”这一点。设风险溢价连续四个季度比平时高 2 个百分点（年化），随后四个季度高 1 个百分点，代表资本撤出时借款成本的上升。风险溢价 $e^{rp_t}$ 乘在债券的欧拉方程上：$\lambda_t=\beta\E_t\lambda_{t+1}R_te^{rp_t}/\pi_{t+1}$。比较两种利率安排：名义利率两年不动，或者按泰勒规则调整；再比较两种工资刚性，$\theta_w=0.75$ 与 $\theta_w=0.5$。
+%%en
+\section{Case Study: Spain, 2008--2013}
+\subsection{Background and question}
+Before the crisis capital poured into Spain and wages rose faster than in Germany. After 2008 the capital withdrew, domestic demand collapsed, and in 2013 output was about 9\% below its level of early 2008. As a member of the euro area, Spain could neither cut interest rates on its own nor let its currency depreciate. Like Churchill's Britain, it had a fixed exchange rate and wages that were too high for it. A common argument is that unemployment would have been far lower had wages been more flexible. \textcite{sgu2016} support it with a model of a fixed exchange rate and downward nominal wage rigidity. \textcite{galimonacelli2016}, by contrast, point out that in an economy without its own monetary policy more flexible wages can make output less stable. We use the model of this chapter to see under what conditions each view holds.
+
+\subsection{The experiment}
+The model is a closed economy; what it captures is that the nominal interest rate is decided elsewhere. Suppose that the risk premium is 2 percentage points (annualised) above normal for four quarters and 1 point above for another four, representing the higher cost of borrowing when capital leaves. The premium $e^{rp_t}$ multiplies the bond Euler equation: $\lambda_t=\beta\E_t\lambda_{t+1}R_te^{rp_t}/\pi_{t+1}$. We compare two interest rate arrangements, a nominal rate fixed for two years and a Taylor rule, and two degrees of wage rigidity, $\theta_w=0.75$ and $\theta_w=0.5$.
+%%
+\fig{1}{f04_spain}{\zhen{风险溢价上升后的响应：利率固定与泰勒规则，工资粘性与工资较灵活}{Responses to a higher risk premium: fixed rate and Taylor rule, sticky and more flexible wages}}
+%%zh
+\subsection{结果}
+利率按泰勒规则调整时，工资更灵活略有好处：产出谷底由 $-0.85$\% 变为 $-0.74$\%。中央银行看到通胀下降就降息，工资下降有助于稳定就业。
+
+利率固定时，结论反过来。工资粘性下产出谷底为 $-1.71$\%，工资较灵活时为 $-3.25$\%。原因在实际利率：工资降得快，物价也降得快，两年累计下降 5.6\%；名义利率不动，通缩使实际利率第一个季度就上升 4.8 个百分点，家庭和企业推迟支出，需求进一步下降。药没有错，错在没有药引子：工资灵活的好处，要靠中央银行降息配合才能兑现。
+
+\subsection{怎样看待这个回答}
+这个实验故意去掉了一条重要渠道。西班牙的物价若相对德国下降，出口会增加，这是“内部贬值”的本意。封闭经济模型没有这条渠道，因此夸大了工资灵活的坏处。\textcite{galimonacelli2016} 的模型是开放经济，两种力量都有，结论取决于贸易对相对价格有多敏感、风险溢价冲击占多大比重。模型的刚性又是对称的，而现实中工资难降易升，\textcite{sgu2016} 用向下刚性得到了大得多的失业，这一点使本章的模型低估了工资粘性的坏处。
+
+两处偏差方向相反，不能指望它们恰好抵消，但问题的结构已经清楚：根源在于名义利率和汇率都不能调整，工资刚性决定这个问题以失业还是以通缩的形式表现出来。
+
+\codefile{ch04_spain.mod}
+
+\section{小结}
+工资粘性使边际成本反应迟缓，通胀因此平稳，产出波动更大、更持久。这一章得到的模型是后面八章的骨架。从这里起，读者可以按兴趣走两条路：第 5 至第 8 章给它加上财政、银行、外国和气候；第 9 至第 12 章改变家庭。
+
+\begin{exercises}
+\item 推导 \eqref{eq:wg_pc}，说明分母中的 $1+\varepsilon_w\varphi$ 从哪里来。若劳动负效用是线性的（$\varphi=0$），工资与价格的粘性还有差别吗？
+\item 令 $\theta_w=0.01$，核对模型回到第 3 章。令 $\theta=0.01$ 而 $\theta_w=0.75$，加息后实际工资上升还是下降？
+\item 用 \file{ch04\_spain.mod}，把利率固定的时间由 8 季改为 2、4、6 季，找出工资灵活由有利变成不利的临界长度。
+\item 加入工资指数化：不能重设工资的家庭按上期通胀调整工资。写出新的工资指数，说明通胀的惯性怎样变化，再与附录第 \ref{sec:x_ind} 节对照。
+\item 计算第 1 至第 4 章模型的方差分解，说明技术冲击对产出的重要性怎样随名义刚性变化。
+\end{exercises}
+
+\further
+\textcite{ehl2000} 证明，当工资与价格都有粘性时，中央银行不能同时稳定通胀、工资涨幅与产出缺口。\textcite{blanchardgali2007} 讨论了实际工资刚性怎样造成类似的取舍。
+%%en
+\subsection{Results}
+When the interest rate follows the Taylor rule, more flexible wages help a little: the trough of output goes from $-0.85$\% to $-0.74$\%. The central bank sees inflation fall and cuts rates, and lower wages help to steady employment.
+
+With a fixed rate the conclusion is reversed. The trough is $-1.71$\% with sticky wages and $-3.25$\% with more flexible ones. The reason is the real interest rate. Faster wage cuts mean faster price cuts, a cumulative 5.6\% over two years. With the nominal rate stuck, deflation raises the real rate by 4.8 points in the first quarter alone, households and firms postpone spending, and demand falls further. The medicine is sound but has to be taken with something: the benefits of flexible wages can only be collected with the help of a central bank that cuts rates. Keynes argued much the same in Chapter 19 of the \emph{General Theory}.
+
+\subsection{How to read this answer}
+The experiment deliberately removes one important channel. If Spanish prices fall relative to German ones, exports rise; that is the whole point of an ``internal devaluation''. A closed-economy model lacks the channel and so overstates the harm done by flexible wages. The model of \textcite{galimonacelli2016} is an open economy with both forces at work, and the outcome depends on how sensitive trade is to relative prices and how important risk premium shocks are. The rigidity in our model is also symmetric, whereas actual wages rise easily and fall with difficulty. With downward rigidity \textcite{sgu2016} obtain much more unemployment, and in this respect the chapter understates the harm done by sticky wages.
+
+The two biases point in opposite directions, and one should not count on their cancelling. The structure of the problem is clear all the same. Its root was that neither the interest rate nor the exchange rate could adjust, and wage rigidity determined whether it showed up as unemployment or as deflation.
+
+\codefile{ch04_spain.mod}
+
+\section{Summary}
+Sticky wages make marginal cost slow to respond, so inflation is smooth and output fluctuates more and for longer. The model of this chapter is the frame for the next eight. From here readers can take two roads. Chapters 5 to 8 add fiscal policy, banks, a foreign country and the climate. Chapters 9 to 12 change the household.
+
+\begin{exercises}
+\item Derive \eqref{eq:wg_pc} and explain where the factor $1+\varepsilon_w\varphi$ in the denominator comes from. If the disutility of labour is linear ($\varphi=0$), is there still a difference between wage and price stickiness?
+\item Set $\theta_w=0.01$ and check that the model returns to Chapter 3. With $\theta=0.01$ and $\theta_w=0.75$, does the real wage rise or fall after a rate rise?
+\item In \file{ch04\_spain.mod}, change the length of the fixed-rate period from 8 to 2, 4 and 6 quarters and find the length at which flexible wages turn from a help into a hindrance.
+\item Add wage indexation: households that cannot reset their wage raise it by last period's inflation. Write down the new wage index, explain how the inertia of inflation changes, and compare with Section~\ref{sec:x_ind} in the appendices.
+\item Compute variance decompositions for the models of Chapters 1 to 4 and describe how the importance of technology shocks for output changes with nominal rigidity.
+\end{exercises}
+
+\further
+\textcite{ehl2000} show that when wages and prices are both sticky, the central bank cannot stabilise inflation, wage growth and the output gap at the same time. \textcite{blanchardgali2007} discuss how real wage rigidity creates a similar trade-off.
+%%
+\input{read04}

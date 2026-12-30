@@ -1,0 +1,14 @@
+\further
+%%zh
+\theme{线性模型}\textcite{mgs2024} 用近百个模型比较求解矩阵二次方程的几种牛顿法。这些方法比本附录介绍的广义 Schur 分解更精确，计算量相近，缺点是不能保证收敛到稳定的那个解。模型求解之后往往还要估计，\textcite{fvsurvey} 综述了粒子滤波、哈密顿蒙特卡洛等较新的方法。
+
+\theme{异质性模型}序列空间方法之外还有几条路线。\textcite{bl2020} 先求没有总量冲击的稳态，再对分布与价值函数作稀疏展开，用扰动法求解总量动态，适合个体状态较多的模型。\textcite{achdou2022} 把一资产模型写成连续时间，家庭决策与财富分布归结为两个偏微分方程，既得到解析结论，也有简便快速的算法。\textcite{liupm} 说明怎样把总量时间序列与微观截面数据放进同一个似然函数来估计这类模型。
+
+\theme{神经网络}上述处理总量冲击的方法大多在稳态附近作线性近似。要处理零下限、违约和很大的冲击，需要全局解。\textcite{mmw2021} 与 \textcite{azinovic2022} 用神经网络逼近决策规则，以均衡条件的误差为训练目标。\textcite{deepham} 用少量由数据学得的矩概括整个分布。\textcite{kmr} 进一步同时求解和估计带零下限的非线性 HANK 模型，发现零下限与财富差异的相互作用是总量波动的重要来源。用这类方法时，第 \ref{sec:check} 节的检查更不能省略。
+%%en
+\theme{Linear models} \textcite{mgs2024} use nearly a hundred models to compare Newton methods for the matrix quadratic equation. They are more accurate than the generalised Schur decomposition described in this appendix at a similar cost, but convergence to the stable solution is not guaranteed. A model that has been solved often has to be estimated next; \textcite{fvsurvey} survey newer methods such as particle filters and Hamiltonian Monte Carlo.
+
+\theme{Heterogeneous agents} There are several routes besides the sequence space. \textcite{bl2020} first solve for the steady state without aggregate shocks, then expand the distribution and the value functions sparsely around it and solve for aggregate dynamics by perturbation, which suits models with many individual states. \textcite{achdou2022} write the one-asset model in continuous time. Household decisions and the wealth distribution reduce to two partial differential equations, which yield analytical results as well as a simple and fast algorithm. \textcite{liupm} show how to combine aggregate time series and micro cross-sections in one likelihood function to estimate such models.
+
+\theme{Neural networks} Most of the methods above treat aggregate shocks by linear approximation around the steady state. The lower bound, default and very large shocks call for global solutions. \textcite{mmw2021} and \textcite{azinovic2022} approximate decision rules by neural networks trained to minimise the errors in the equilibrium conditions. \textcite{deepham} summarise the whole distribution by a few moments learned from the data. \textcite{kmr} solve and estimate a non-linear HANK model with a lower bound at the same time, and find that the interaction between the bound and differences in wealth is an important source of aggregate volatility. With such methods the checks of Section~\ref{sec:check} are even less dispensable.
+%%

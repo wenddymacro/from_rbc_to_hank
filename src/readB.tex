@@ -1,0 +1,10 @@
+\further
+%%zh
+\theme{结果能不能重现}\textcite{perignon2024} 请 168 个研究团队回答同样的金融问题，再在同样的数据上运行他们的代码，只有 52\% 的结果能完全重现；代码越复杂越难重现，而作者往往高估自己的可重现程度。\textcite{fisar2024} 检查了近 500 篇管理学论文，期刊要求公开数据与代码之后，凡数据可以取得、软硬件没有障碍的论文，95\% 以上能全部或大部分重现；若把数据无法取得的论文也算进来，比例降到 68\%。
+
+\theme{对本书读者的建议}从中可以得到几条简单的做法：把软件版本写进代码开头；每个结果由脚本直接生成，不手工抄写数字；在第二套软件上再运行一次。本书的代码就在 MATLAB 与 GNU Octave 上各运行过一遍，并因此发现两处只有 Octave 才接受的写法。
+%%en
+\theme{Can results be reproduced?} \textcite{perignon2024} asked 168 research teams to answer the same questions in finance and then ran their code on the same data. Only 52\% of the results could be reproduced exactly. More complex code was harder to reproduce, and authors tended to overestimate how reproducible their own work was. \textcite{fisar2024} examined nearly 500 papers in management science. Once the journal required data and code to be disclosed, more than 95\% of the papers for which data, hardware and software posed no obstacle were fully or largely reproducible. When papers whose data could not be accessed are counted as well, the share falls to 68\%.
+
+\theme{Advice for readers of this book} Some simple habits follow. State the software versions at the top of the code. Let a script produce every result and never copy numbers by hand. Run everything once more in a second program. The code of this book was run in both MATLAB and GNU Octave, which brought to light two expressions that only Octave accepts.
+%%

@@ -1,0 +1,74 @@
+name,file,options,section,zh,en
+ch01_rbc,ch01_rbc,,1.7,实际经济周期模型,Real business cycle model
+ch01_japan__tfp,ch01_japan,,1.8,日本：只有生产率减速,Japan: productivity slowdown only
+ch01_japan__hours,ch01_japan,-DHOURS=1,1.8,日本：再加法定工时缩短,Japan: plus the shorter legal working week
+ch02_frictions,ch02_frictions,,2.7,习惯、投资调整成本与利用率,Habits; investment adjustment costs; utilisation
+ch02_china,ch02_china,,2.8,中国 2009 年投资扩张,China's 2009 investment drive
+ch03_nk,ch03_nk,,3.7,粘性价格与利率规则,Sticky prices and an interest-rate rule
+ch03_fed__prices,ch03_fed,,3.8,美联储规则偏离：粘性价格,Fed deviations: sticky prices
+ch03_fed__wages,ch03_fed,-DWAGES=1,3.8,美联储规则偏离：再加粘性工资,Fed deviations: sticky wages as well
+ch04_wages,ch04_wages,,4.7,粘性工资的中等规模模型,Medium-scale model with sticky wages
+ch04_spain__peg_sticky,ch04_spain,-DPEG=8 -DTHW=0.75,4.8,西班牙：利率固定且工资粘性,Spain: fixed rate and sticky wages
+ch04_spain__peg_flexible,ch04_spain,-DPEG=8 -DTHW=0.5,4.8,西班牙：利率固定且工资较灵活,Spain: fixed rate and more flexible wages
+ch04_spain__rule_sticky,ch04_spain,-DPEG=0 -DTHW=0.75,4.8,西班牙：泰勒规则且工资粘性,Spain: Taylor rule and sticky wages
+ch04_spain__rule_flexible,ch04_spain,-DPEG=0 -DTHW=0.5,4.8,西班牙：泰勒规则且工资较灵活,Spain: Taylor rule and more flexible wages
+ch05_fiscal,ch05_fiscal,,5.7,三种税与政府债务,Three taxes and public debt
+ch05_vat__permanent,ch05_vat,,5.8,增值税永久下调,VAT cut: permanent
+ch05_vat__temporary,ch05_vat,-DLAST=4,5.8,增值税只下调一年,VAT cut: one year only
+ch05_vat__announced,ch05_vat,-DFIRST=5,5.8,增值税提前一年宣布下调,VAT cut: announced a year ahead
+ch06_banks,ch06_banks,,6.7,银行与信贷利差,Banks and the credit spread
+ch06_crisis__none,ch06_crisis,-DPOLICY=0,6.8,2008 年危机：没有信贷政策,2008 crisis: no credit policy
+ch06_crisis__qe,ch06_crisis,-DPOLICY=10,6.8,2008 年危机：央行按利差放贷,2008 crisis: central bank lends against the spread
+ch07_open,ch07_open,,7.7,两国模型与关税,Two countries and tariffs
+ch07_tariff__us_only,ch07_tariff,-DRETALIATE=0,7.8,中美关税：只有美国加税,US-China tariffs: US only
+ch07_tariff__both,ch07_tariff,-DRETALIATE=1,7.8,中美关税：双方加税,US-China tariffs: both sides
+ch08_climate,ch08_climate,,8.7,排放、气候损害与碳价,Emissions; climate damages; carbon price
+ch08_ets__current,ch08_ets,-DTARGET=60 -DYEARS=2,8.8,碳价 60 元：两年到位,Carbon price 60 yuan within two years
+ch08_ets__gradual,ch08_ets,-DTARGET=200 -DYEARS=10,8.8,碳价 200 元：十年到位,Carbon price 200 yuan over ten years
+ch08_ets__fast,ch08_ets,-DTARGET=200 -DYEARS=2,8.8,碳价 200 元：两年到位,Carbon price 200 yuan within two years
+ch09_tank,ch09_tank,,9.7,月光族模型（TANK）,Hand-to-mouth households (TANK)
+ch09_tank__rank,ch09_tank,-DLH=0.001,9.7,月光族比重接近零：代表性家庭,Share near zero: representative household
+ch09_rebate,ch09_rebate,,9.8,美国 2008 年退税,The 2008 US tax rebates
+ch10_thank,ch10_thank,,10.7,易处理 HANK（THANK）,Tractable HANK (THANK)
+ch10_thank__countercyclical,ch10_thank,-DCYC=5,10.7,衰退时风险上升,Risk rises in recessions
+ch10_thank__procyclical,ch10_thank,-DCYC=-5,10.7,衰退时风险下降,Risk falls in recessions
+ch10_savings,ch10_savings,,10.8,中国 2022 年居民储蓄,Household saving in China in 2022
+ch11_hank1,ch11_hank1,,11.7,一资产 HANK,One-asset HANK
+ch11_payments,ch11_payments,,11.8,美国三轮现金发放,Three rounds of US payments
+ch12_hank2,ch12_hank2,,12.8,两资产 HANK,Two-asset HANK
+ch12_mortgage,ch12_mortgage,,12.9,中国 2023 年存量房贷降息,China's 2023 mortgage rate cut
+alt_rotemberg,alt_rotemberg,,C.2,Rotemberg 调价成本,Rotemberg adjustment costs
+alt_largeshock__rotemberg,alt_largeshock,,C.2,大冲击：调价成本与降息,Large shock: adjustment costs and a rate cut
+alt_largeshock__calvo,alt_largeshock,-DROTEMBERG=0,C.2,大冲击：Calvo 与降息,Large shock: Calvo and a rate cut
+alt_largeshock__rotemberg_up,alt_largeshock,-DSIZE=0.02,C.2,大冲击：调价成本与加息,Large shock: adjustment costs and a rate rise
+alt_largeshock__calvo_up,alt_largeshock,-DROTEMBERG=0 -DSIZE=0.02,C.2,大冲击：Calvo 与加息,Large shock: Calvo and a rate rise
+alt_kimball,alt_kimball,,C.3,Kimball 聚合,Kimball aggregation
+alt_indexation,alt_indexation,,C.4,部分指数化,Partial indexation
+alt_gap,alt_gap,,C.5,灵活价格对照：利率对缺口反应,Flexible-price counterpart: rate responds to the gap
+alt_gap__level,alt_gap,-DGAPRULE=0,C.5,灵活价格对照：利率对产出水平反应,Flexible-price counterpart: rate responds to output
+alt_habits,alt_habits,,D.1,内部习惯,Internal habits
+alt_habits__fixed,alt_habits,-DFIXED=1,D.1,固定参照,Fixed reference level
+alt_publicgood,alt_publicgood,,D.2,公共服务与消费替代,Public services: substitutes
+alt_publicgood__complement,alt_publicgood,-DTHG=-0.3,D.2,公共服务与消费互补,Public services: complements
+alt_capital,alt_capital,,D.3,资本调整成本,Capital adjustment costs
+alt_utilisation,alt_utilisation,,D.4,利用率通过折旧起作用,Utilisation through depreciation
+alt_utilisation__half,alt_utilisation,-DWDEP=0.5,D.4,折旧与资源成本各占一半,Half depreciation and half resource cost
+alt_materials,alt_materials,,D.5,中间投入品与固定成本,Intermediate inputs and fixed costs
+alt_materials__nofix,alt_materials,-DFIX=0,D.5,只有中间投入品,Intermediate inputs only
+alt_materials__fixonly,alt_materials,-DMAT=0,D.5,只有固定成本,Fixed costs only
+alt_money,alt_money,,D.6,货币进入效用与利率规则,Money in utility with an interest-rate rule
+alt_money__quantity,alt_money,-DQUANTITY=1,D.6,货币进入效用与货币规则,Money in utility with a money-growth rule
+alt_money__transactions,alt_money,-DMOTIVE=2,D.6,交易费用与利率规则,Transaction costs with an interest-rate rule
+alt_money__transquantity,alt_money,-DMOTIVE=2 -DQUANTITY=1,D.6,交易费用与货币规则,Transaction costs with a money-growth rule
+alt_growth,alt_growth,,E.1,共同增长趋势,A common growth trend
+alt_world__dcp,alt_world,,E.2,三国模型：美元定价,Three countries: dollar invoicing
+alt_world__pcp,alt_world,-DINVOICE=1,E.2,三国模型：生产者货币定价,Three countries: producer-currency invoicing
+alt_world__lcp,alt_world,-DINVOICE=2,E.2,三国模型：进口国货币定价,Three countries: local-currency invoicing
+alt_trade,alt_trade,,E.3,其他贸易成本与汇率冲击,Other trade costs and exchange-rate shocks
+alt_cbam,alt_cbam,,E.4,本国征收碳边境调节,Border carbon adjustment by the home country
+alt_cbam__none,alt_cbam,-DCBAM=0,E.4,没有碳边境调节,No border carbon adjustment
+alt_cbam__both,alt_cbam,-DCBAM=2,E.4,两国都实行碳边境调节,Border carbon adjustment by both countries
+alt_macropru,alt_macropru,,F.1,逆周期宏观审慎费率,Countercyclical macroprudential levy
+alt_macropru__none,alt_macropru,-DKMP=0,F.1,费率反应为零：应回到第 6 章,Zero response: returns Chapter 6
+alt_carbon__cap,alt_carbon,,F.2,碳排放总量控制,Cap on emissions
+alt_carbon__intensity,alt_carbon,-DTOOL=2,F.2,碳排放强度目标,Emission-intensity target

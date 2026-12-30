@@ -1,0 +1,324 @@
+%%zh
+\chapter{家庭与企业的其他设定}\label{app:real}
+《晏子春秋》说，橘生淮南则为橘，生于淮北则为枳，“叶徒相似，其实味不同”。模型的结论也有水土问题：换一处设定，有的结论依然是橘，有的就成了枳。本附录仍以第 4 章为出发点，每一节只换一处，依次是习惯的参照、公共服务的作用、资本调整成本的形式、利用率的代价、生产中的中间投入品，以及货币的用途，看看哪些结论经得起移栽。
+
+\section{内部习惯与固定参照}\label{sec:x_hab}
+\subsection{设定}
+第 2 章的外部习惯以社会上期的平均消费为参照，家庭把它当作给定。另有两种写法。
+
+\textbf{内部习惯。}参照是家庭自己上期的消费。今天多消费，会提高自己明天的标准，家庭会考虑到这一点：
+%%en
+\chapter{Alternative Households and Firms}\label{app:real}
+For want of a nail, says the rhyme, the shoe was lost, and in the end the kingdom. It is a warning about details, and modellers should hang it over the desk. This appendix again starts from Chapter 4 and changes one detail in each section: the reference point of habits, the role of public services, the form of capital adjustment costs, the cost of utilisation, intermediate inputs in production, and the uses of money. Some of these turn out to be nails on which a conclusion hangs and others do not, and it is not always obvious beforehand which is which.
+
+\section{Internal Habits and a Fixed Reference Level}\label{sec:x_hab}
+\subsection{Setup}
+The external habits of Chapter 2 take last period's average consumption in society as the reference point, which each household regards as given. There are two other versions.
+
+\textbf{Internal habits.} The reference is the household's own past consumption. Consuming more today raises tomorrow's standard, and the household takes this into account:
+%%
+\begin{equation}
+\lambda_t=e^{z_t}(c_t-hc_{t-1})^{-\sigma}-\beta h\,\E_te^{z_{t+1}}(c_{t+1}-hc_t)^{-\sigma}.\label{eq:x_int}
+\end{equation}
+%%zh
+\textbf{固定参照。}参照是稳态消费，$\lambda_t=e^{z_t}(c_t-hc)^{-\sigma}$。它可以理解为最低生活标准，不会随时间变动，因此不产生惯性，只把有效的跨期替代弹性降到 $(1-h)/\sigma$。
+
+\subsection{线性化}
+内部习惯下，
+%%en
+\textbf{A fixed reference level.} The reference is steady-state consumption, $\lambda_t=e^{z_t}(c_t-hc)^{-\sigma}$. It can be read as a minimum standard of living. Since it does not move over time it creates no inertia; it only lowers the effective elasticity of intertemporal substitution to $(1-h)/\sigma$.
+
+\subsection{Linearisation}
+With internal habits,
+%%
+\begin{equation}
+\hat{\lambda}_t=-\frac{\sigma}{(1-h)(1-\beta h)}\left[(1+\beta h^2)\hat{c}_t-h\hat{c}_{t-1}-\beta h\,\E_t\hat{c}_{t+1}\right]+\frac{z_t-\beta h\,\E_tz_{t+1}}{1-\beta h}.
+\end{equation}
+%%zh
+取 $\beta=0.99$、$h=0.7$、$\sigma=2$，$\hat{c}_t$ 前的系数为 32，外部习惯时是 6.7。家庭既不愿离开过去的消费，也不愿让将来的自己失望，所以同样的利率变动引起的消费变动小得多。
+%%en
+With $\beta=0.99$, $h=0.7$ and $\sigma=2$ the coefficient on $\hat{c}_t$ is 32, against 6.7 with external habits. The household dislikes both leaving its past consumption behind and disappointing its future self, so the same change in the interest rate moves consumption far less.
+%%
+\fig{1}{f23_habits}{\zhen{货币政策放松 1 个百分点（年化）后的响应：三种习惯}{Responses to a monetary easing of 1 percentage point (annualised): three kinds of habits}}
+%%zh
+\subsection{经济含义}
+图 \ref{fig:f23_habits} 中，消费的峰值在外部习惯下为 0.19\%，在内部习惯下为 0.11\%，两者都呈驼峰形。固定参照下，消费当季上升 0.14\%，此后单调下降，没有驼峰。这说明驼峰来自会移动的参照，与参照的高低无关。
+
+外部习惯还有一层福利含义。《世说新语》记西晋的王恺与石崇斗富，一家用糖水刷锅，另一家就“用蜡烛作炊”。两人谁也没有更快活，糖和蜡烛却是真的用掉了。每个家庭多消费一点，就抬高了别人的标准，这是一种外部性，均衡中的消费因此偏多。\textcite{ljungqvistuhlig2000} 据此讨论了随周期变动的税收。内部习惯没有这种外部性。用外部习惯计算最优政策时，要分清一项政策是在纠正价格粘性，还是在纠正攀比。
+%%en
+\subsection{Economic interpretation}
+In Figure~\ref{fig:f23_habits} consumption peaks at 0.19\% with external habits and 0.11\% with internal ones, both times with a hump. With a fixed reference consumption rises by 0.14\% on impact and then declines steadily. The hump therefore comes from a reference point that moves; its level is not what matters.
+
+External habits also have a welfare implication. The trouble with keeping up with the Joneses is that the Joneses are doing the same. When one household consumes a little more it raises the standard for everyone else, nobody ends up ahead, and the resources are gone all the same. This is an externality, and consumption in equilibrium is too high. \textcite{ljungqvistuhlig2000} use it to discuss taxes that vary over the cycle. Internal habits involve no such externality. When computing optimal policy with external habits, be clear whether a policy corrects sticky prices or the effort to keep up with others.
+%%
+\codefile{alt_habits.mod}
+
+%%zh
+\section{公共服务进入效用}\label{sec:x_pub}
+\subsection{设定}
+正文中的政府购买只占用资源，不影响家庭的满足感。现实中政府提供的东西有的可以代替私人支出，例如公立学校和公费医疗；有的会带动私人支出，例如修好公路后更多人买车出行。\textcite{barro1981} 用一个系数概括两者：家庭关心的是有效消费
+%%en
+\section{Public Services in Utility}\label{sec:x_pub}
+\subsection{Setup}
+In the main text government purchases use up resources and do not affect the satisfaction of households. In reality some of what governments provide replaces private spending, such as public schools and health care, and some of it encourages private spending: once a road is built, more people buy cars. \textcite{barro1981} summarises both with one coefficient. Households care about effective consumption
+%%
+\begin{equation}
+\tilde{c}_t=c_t+\vartheta_gg_t,\qquad \lambda_t=e^{z_t}\left(\tilde{c}_t-h\tilde{c}_{t-1}\right)^{-\sigma}.
+\end{equation}
+%%zh
+$\vartheta_g>0$ 时，公共服务增加会降低私人消费的边际效用，两者互相替代；$\vartheta_g<0$ 时互补。
+
+\subsection{经济含义}
+家庭面对给定的 $\lambda_t$ 选择的是 $\tilde{c}_t$。政府购买增加一单位，私人消费先直接减少 $\vartheta_g$ 单位，然后才是正文讲过的财富效应与利率效应。
+%%en
+With $\vartheta_g>0$ more public services lower the marginal utility of private consumption, and the two are substitutes. With $\vartheta_g<0$ they are complements.
+
+\subsection{Economic interpretation}
+For given $\lambda_t$ the household chooses $\tilde{c}_t$. When government purchases rise by one unit, private consumption first falls directly by $\vartheta_g$ units, and then come the wealth and interest-rate effects discussed in the main text.
+%%
+\fig{1}{f24_public}{\zhen{政府购买增加 1\%（占产出 0.2\%）后的响应}{Responses to a 1\% rise in government purchases (0.2\% of output)}}
+%%zh
+图 \ref{fig:f24_public} 取 $\vartheta_g=\pm0.3$。产出的首季反应由 0.20\% 变为 0.14\%（替代）或 0.27\%（互补），相应的首季乘数为 0.7 和 1.3，正文的设定约为 1。私人消费在互补时上升，在替代时下降更多。
+
+政府购买增加后私人消费是升还是降，一直有争论。第 9 章用月光族解释消费上升，互补是另一种解释。\textcite{bouakezrebei2007} 估计了带习惯的模型，得到很强的互补关系。两种解释的政策含义不同：如果原因是月光族，转移支付也能带动消费；如果原因是互补，就只有特定用途的支出才行。
+%%en
+Figure~\ref{fig:f24_public} uses $\vartheta_g=\pm0.3$. The impact response of output changes from 0.20\% to 0.14\% (substitutes) or 0.27\% (complements). The impact multipliers are 0.7 and 1.3, against about 1 in the main text. Private consumption rises with complements and falls by more with substitutes.
+
+Whether private consumption rises or falls after an increase in government purchases has long been debated. Chapter 9 explains a rise with hand-to-mouth households; complementarity is another explanation. \textcite{bouakezrebei2007} estimate a model with habits and find strong complementarity. The two explanations differ in their policy implications. If hand-to-mouth households are the reason, transfers raise consumption too. If it is complementarity, only spending on particular purposes does.
+%%
+\codefile{alt_publicgood.mod}
+
+%%zh
+\section{资本调整成本}\label{sec:x_cap}
+\subsection{设定}
+第 2 章的调整成本取决于投资的增速。更早的写法取决于投资相对资本的规模，理由是新机器要安装、调试，一次装得太多会打乱生产：
+%%en
+\section{Capital Adjustment Costs}\label{sec:x_cap}
+\subsection{Setup}
+The adjustment cost of Chapter 2 depends on the growth of investment. An older specification makes it depend on investment relative to capital: new machines have to be installed and tested, and installing too many at once disrupts production,
+%%
+\begin{equation}
+k_t=(1-\delta)k_{t-1}+e^{\zeta_t}\left[x_t-\frac{\phi_k}{2}\left(\frac{x_t}{k_{t-1}}-\delta\right)^2k_{t-1}\right].
+\end{equation}
+%%zh
+\subsection{推导}
+投资的一阶条件不再有下一期的项：
+%%en
+\subsection{Derivation}
+The first-order condition for investment no longer contains a term for the next period:
+%%
+\begin{equation}
+1=q_te^{\zeta_t}\left[1-\phi_k\left(\frac{x_t}{k_{t-1}}-\delta\right)\right].\label{eq:x_capx}
+\end{equation}
+%%zh
+但资本多了一项好处：资本越多，同样的投资对它的冲击越小。记 $i_t=x_t/k_{t-1}$，
+%%en
+But capital has an additional benefit: the larger the stock, the less it is disrupted by a given amount of investment. With $i_t=x_t/k_{t-1}$,
+%%
+\begin{equation}
+q_t=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\left\{r^k_{t+1}u_{t+1}-a(u_{t+1})+q_{t+1}\left[1-\delta+e^{\zeta_{t+1}}\phi_k\left(i_{t+1}(i_{t+1}-\delta)-\tfrac12(i_{t+1}-\delta)^2\right)\right]\right\}.
+\end{equation}
+%%zh
+线性化 \eqref{eq:x_capx}，$\hat{q}_t+\zeta_t=\phi_k\delta(\hat{x}_t-\hat{k}_{t-1})$。投资只由今天的 $q$ 决定。这正是托宾的设想：企业看到一单位资本的市场价值高于重置成本，就投资。\textcite{hayashi1982} 证明，当生产与调整成本都是一次齐次时，边际 $q$ 等于可以从股市算出的平均 $q$。取 $\phi_k=10$，资本价格对投资率的弹性 $\phi_k\delta=0.25$，与 \textcite{bgg1999} 相同。
+%%en
+Linearising \eqref{eq:x_capx}, $\hat{q}_t+\zeta_t=\phi_k\delta(\hat{x}_t-\hat{k}_{t-1})$. Investment depends only on today's $q$. This is what Tobin had in mind: firms invest when the market value of a unit of capital exceeds its replacement cost. \textcite{hayashi1982} shows that marginal $q$ equals average $q$, which can be computed from the stock market, when production and adjustment costs are both homogeneous of degree one. With $\phi_k=10$ the elasticity of the price of capital with respect to the investment rate is $\phi_k\delta=0.25$, as in \textcite{bgg1999}.
+%%
+\fig{1}{f25_capital}{\zhen{货币政策放松 1 个百分点（年化）后的响应：投资调整成本与资本调整成本}{Responses to a monetary easing of 1 percentage point (annualised): investment and capital adjustment costs}}
+%%zh
+\subsection{经济含义}
+图 \ref{fig:f25_capital} 中，两种成本给出的投资路径完全不同。在投资调整成本下，投资由 0.42\% 逐渐升到 0.74\%；在资本调整成本下，投资当季就上升 2.87\%，此后单调下降，产出当季上升 0.76\%。向量自回归显示投资呈驼峰形，这是第 2 章选用投资调整成本的理由。
+
+资本调整成本仍有用处。它有明确的微观含义，可以用企业数据估计；在研究金融摩擦的模型中，资产价格与投资率之间的直接联系使推导简单。换用这种成本时，对冲击当季的结论要格外小心。
+%%en
+\subsection{Economic interpretation}
+In Figure~\ref{fig:f25_capital} the two costs give entirely different paths of investment. With investment adjustment costs investment rises gradually from 0.42\% to 0.74\%. With capital adjustment costs it jumps by 2.87\% on impact and then declines steadily, and output rises by 0.76\% on impact. Vector autoregressions show a hump in investment, which is why Chapter 2 uses the first kind.
+
+Capital adjustment costs still have their uses. They have a clear microeconomic meaning and can be estimated from firm data, and the direct link between asset prices and the investment rate keeps derivations simple in models of financial frictions. When you use them, be particularly careful with conclusions about the quarter of the shock.
+%%
+\codefile{alt_capital.mod}
+
+%%zh
+\section{利用率通过折旧起作用}\label{sec:x_uti}
+\subsection{设定}
+第 2 章假定提高利用率要消耗资源 $a(u_t)$。\textcite{ghh1988} 的写法是机器用得越狠，磨损越快。折旧率成为利用率的函数：
+%%en
+\section{Utilisation that Works through Depreciation}\label{sec:x_uti}
+\subsection{Setup}
+Chapter 2 assumes that higher utilisation uses up resources $a(u_t)$. In \textcite{ghh1988} machines wear out faster the harder they are run. The depreciation rate becomes a function of utilisation:
+%%
+\begin{equation}
+\delta(u_t)=\delta+\omega_u\,a(u_t),\qquad \text{\zhen{资源成本}{resource cost}}=(1-\omega_u)\,a(u_t).
+\end{equation}
+%%zh
+$\omega_u$ 是边际成本中折旧所占的比重，$\omega_u=0$ 回到第 4 章，$\omega_u=1$ 是纯粹的折旧成本。
+
+\subsection{推导}
+多用一点机器，得到租金 $r^k_t$，代价是一部分资源和一部分提前报废的资本，后者每单位值 $q_t$：
+%%en
+$\omega_u$ is the share of depreciation in marginal cost. $\omega_u=0$ gives back Chapter 4, and $\omega_u=1$ means that depreciation is the only cost.
+
+\subsection{Derivation}
+Running machines a little harder earns the rental $r^k_t$. It costs some resources and some capital that is scrapped earlier, each unit of which is worth $q_t$:
+%%
+\begin{equation}
+r^k_t=\left(1-\omega_u+\omega_uq_t\right)a'(u_t).\label{eq:x_uti}
+\end{equation}
+%%zh
+资本积累与 $q_t$ 的方程中，$\delta$ 换成 $\delta(u_t)$。
+%%en
+In the equations for capital accumulation and for $q_t$, $\delta$ is replaced by $\delta(u_t)$.
+%%
+\fig{1}{f26_utilisation}{\zhen{货币政策放松 1 个百分点（年化）后的响应：利用率的两种代价}{Responses to a monetary easing of 1 percentage point (annualised): two costs of utilisation}}
+%%zh
+\subsection{经济含义}
+差别在 \eqref{eq:x_uti} 右边的 $q_t$。放松货币使资本变贵，用坏一台机器的损失也变大。图 \ref{fig:f26_utilisation} 中，利用率在第 4 章的设定下上升 0.12\%，在折旧设定下反而下降 0.22\%。资本服务减少，边际成本上升更多，通胀的首季反应由 0.16 个百分点变为 0.23 个百分点。
+
+对投资效率冲击，结果相反。新机器便宜时 $q_t$ 下降，旧机器正好可以多用，利用率上升，产出随即增加。\textcite{ghh1988} 正是用这一机制说明，没有生产率变动，投资冲击也能带来繁荣。选用哪种设定，取决于所研究的冲击使 $q$ 上升还是下降。
+%%en
+\subsection{Economic interpretation}
+The difference is the $q_t$ on the right of \eqref{eq:x_uti}. Easier money makes capital more expensive, so wearing out a machine costs more. In Figure~\ref{fig:f26_utilisation} utilisation rises by 0.12\% under the assumptions of Chapter 4 and falls by 0.22\% when it works through depreciation. Capital services decline, marginal cost rises by more, and the impact response of inflation goes from 0.16 to 0.23 percentage points.
+
+After an investment efficiency shock the opposite happens. When new machines become cheaper $q_t$ falls, and it pays to run the old ones harder. Utilisation and output rise at once. This is the mechanism with which \textcite{ghh1988} show that investment shocks can cause a boom without any change in productivity. Which version to use depends on whether the shock under study raises or lowers $q$.
+%%
+\codefile{alt_utilisation.mod}
+
+%%zh
+\section{中间投入品与固定成本}\label{sec:x_mat}
+\subsection{设定}
+企业不仅雇人、租机器，也购买其他企业的产品：汽车厂买钢材，餐馆买食材。用于中间投入的产品约占许多国家总产出的一半。设中间投入 $m_t$ 与最终品是同一种合成商品，价格为 1，总产出为
+%%en
+\section{Intermediate Inputs and Fixed Costs}\label{sec:x_mat}
+\subsection{Setup}
+Firms do more than hire workers and rent machines. They also buy the products of other firms: car makers buy steel, restaurants buy food. In many countries about half of gross output is used as an intermediate input. Let intermediate inputs $m_t$ be the same composite good as final output, with price one, and let gross output be
+%%
+\begin{equation}
+y^g_t=e^{a_t}m_t^{\mu_m}\left[(u_tk_{t-1})^{\alpha}(n^d_t)^{1-\alpha}\right]^{1-\mu_m}.
+\end{equation}
+%%zh
+$\mu_m$ 是中间品的产出弹性。企业每期还要支付固定成本 $\Phi$，例如总部和执照的费用。商品既卖给最终用户，也卖给其他企业，因此
+%%en
+$\mu_m$ is the output elasticity of intermediate inputs. Each period firms also pay a fixed cost $\Phi$, for headquarters or licences, say. Goods are sold both to final users and to other firms, so
+%%
+\begin{equation}
+(y_t+m_t)\Delta_t=y^g_t-\Phi.
+\end{equation}
+%%zh
+$y_t$ 是增加值，即国内生产总值。
+
+\subsection{推导}
+成本最小化给出三种投入的需求：
+%%en
+$y_t$ is value added, that is, GDP.
+
+\subsection{Derivation}
+Cost minimisation gives the demand for the three inputs:
+%%
+\begin{equation}
+m_t=\mu_mmc_ty^g_t,\qquad w_t=(1-\mu_m)(1-\alpha)mc_t\frac{y^g_t}{n^d_t},\qquad r^k_t=(1-\mu_m)\alpha mc_t\frac{y^g_t}{u_tk_{t-1}}.
+\end{equation}
+%%zh
+消去各种投入后，实际边际成本的变动为
+%%en
+Eliminating the inputs, real marginal cost moves according to
+%%
+\begin{equation}
+\widehat{mc}_t=(1-\mu_m)\left[\alpha\hat{r}^k_t+(1-\alpha)\hat{w}_t\right]-a_t.\label{eq:x_matmc}
+\end{equation}
+%%zh
+方括号前的 $1-\mu_m$ 是关键。成本的一半是别人的产品，而那些产品的价格也有粘性，所以工资和租金上升只有一半传到边际成本。
+
+固定成本改变的是稳态利润。没有它时，利润占收入的 $1/\varepsilon=17\%$，远高于实际数据。令 $\Phi=(1-mc)y^g$，稳态利润恰好为零。这时投入增加 1\%，产出增加不止 1\%，因为固定成本被摊薄了。
+%%en
+The factor $1-\mu_m$ is the key. Half of a firm's costs are other firms' products, whose prices are sticky as well, so only half of a rise in wages and rents reaches marginal cost.
+
+The fixed cost changes steady-state profits. Without it they are $1/\varepsilon=17\%$ of revenue, far above the data. With $\Phi=(1-mc)y^g$ steady-state profits are exactly zero. A 1\% increase in inputs then raises output by more than 1\%, because the fixed cost is spread over more units.
+%%
+\fig{1}{f27_materials}{\zhen{货币政策放松 1 个百分点（年化）后的响应：中间投入品与固定成本}{Responses to a monetary easing of 1 percentage point (annualised): intermediate inputs and fixed costs}}
+%%zh
+\subsection{经济含义}
+图 \ref{fig:f27_materials} 取 $\mu_m=0.5$。只加入中间品时，边际成本的反应约减半，通胀首季反应由 0.16 个百分点降到 0.11 个百分点；再加上固定成本，通胀降到 0.09 个百分点，产出峰值由 0.30\% 升到 0.34\%。
+
+\textcite{basu1995} 最早指出，小的调价成本经过企业之间层层采购，会变成总量上很大的价格粘性。\textcite{ns2010} 在菜单成本模型中发现，加入中间品使货币政策的实际作用约增为三倍。与 Kimball 需求不同，这一机制不要求企业面对巨大的个别冲击，因此更容易同微观价格数据相容。
+
+代码中 $y$ 是增加值，\file{yg} 是总产出。生产率冲击作用于总产出，同样大小的 $a_t$ 对增加值的影响大得多：产出的峰值为 1.09\%，第 4 章是 0.57\%。与其他章比较时要记住这一点。
+%%en
+\subsection{Economic interpretation}
+Figure~\ref{fig:f27_materials} uses $\mu_m=0.5$. With intermediate inputs alone the response of marginal cost is roughly halved and the impact response of inflation falls from 0.16 to 0.11 percentage points. Adding the fixed cost lowers it to 0.09 points and raises the peak of output from 0.30\% to 0.34\%.
+
+\textcite{basu1995} was the first to point out that small costs of changing prices become large aggregate price stickiness when firms buy from each other in many layers. In a menu-cost model \textcite{ns2010} find that intermediate inputs raise the real effects of monetary policy by about a factor of three. Unlike Kimball demand, this mechanism does not require firms to face huge idiosyncratic shocks and is easier to reconcile with micro price data.
+
+In the code $y$ is value added and \file{yg} gross output. The productivity shock applies to gross output, so the same $a_t$ has a much larger effect on value added: output peaks at 1.09\%, against 0.57\% in Chapter 4. Keep this in mind when comparing with other chapters.
+%%
+\codefile{alt_materials.mod}
+
+%%zh
+\section{货币：持有动机与数量规则}\label{sec:x_mon}
+\subsection{为什么正文可以没有货币}
+一本讲货币政策的书，从头到尾不见货币，难免叫人起疑。从第 3 章起，中央银行直接决定利率，模型中没有出现货币数量。这并不表示货币不存在，而是它的数量由需求决定，中央银行按目标利率供应。《管子》说“黄金刀币，民之通施也”，货币是让东西流通的工具，流通顺畅的时候，人们看见的是东西而不是工具。本节把货币放回来，并让中央银行改为控制货币增速。
+
+\subsection{两种持有动机}
+记实际货币余额为 $m^r_t$。货币不付利息，持有一单位的机会成本是 $1-1/R_t$。
+
+\textbf{货币进入效用} \parencite{sidrauski1967}。在效用中加上 $e^{z_t}\chi_m(m^r_t)^{1-\sigma_m}/(1-\sigma_m)$，得到货币需求
+%%en
+\section{Money: Motives for Holding It and a Quantity Rule}\label{sec:x_mon}
+\subsection{Why the main text can do without money}
+A book on monetary policy in which money never appears may seem to be hiding something. From Chapter 3 on the central bank sets the interest rate directly and the quantity of money is not mentioned. This does not mean that there is no money. Its quantity is determined by demand, and the central bank supplies whatever is wanted at its target rate. Hume wrote that money ``is none of the wheels of trade; it is the oil which renders the motion of the wheels more smooth and easy'', and one does not usually draw the oil in a diagram of the engine. In this section we put money back in and let the central bank control its growth.
+
+\subsection{Two motives for holding money}
+Let real balances be $m^r_t$. Money pays no interest, and the opportunity cost of a unit is $1-1/R_t$.
+
+\textbf{Money in utility} \parencite{sidrauski1967}. Adding $e^{z_t}\chi_m(m^r_t)^{1-\sigma_m}/(1-\sigma_m)$ to utility gives the demand for money
+%%
+\begin{equation}
+\frac{\chi_me^{z_t}(m^r_t)^{-\sigma_m}}{\lambda_t}=1-\frac{1}{R_t}.\label{eq:x_miu}
+\end{equation}
+%%zh
+\textbf{货币节省交易费用。}购买 $c_t$ 要多花 $s(\mathcal{V}_t)c_t$，其中 $\mathcal{V}_t=c_t/m^r_t$ 是流通速度。\textcite{sgu2004fiscal} 取
+%%en
+\textbf{Money saves transaction costs.} Buying $c_t$ costs an extra $s(\mathcal{V}_t)c_t$, where $\mathcal{V}_t=c_t/m^r_t$ is velocity. \textcite{sgu2004fiscal} use
+%%
+\begin{equation}
+s(\mathcal{V})=A\mathcal{V}+\frac{B}{\mathcal{V}}-2\sqrt{AB},
+\end{equation}
+%%zh
+并用美国 1960 年至 1999 年的季度数据估计出 $A=0.0111$、$B=0.07524$。对消费和货币求导，
+%%en
+and estimate $A=0.0111$ and $B=0.07524$ from quarterly US data for 1960 to 1999. Differentiating with respect to consumption and money,
+%%
+\begin{equation}
+\lambda_t\left(1+2A\mathcal{V}_t-2\sqrt{AB}\right)=e^{z_t}(c_t-hc_{t-1})^{-\sigma},\qquad A\mathcal{V}_t^2-B=1-\frac{1}{R_t}.\label{eq:x_tx}
+\end{equation}
+%%zh
+利率越高，家庭持有的货币越少，流通速度越快，买东西的有效价格也越高。资源约束中的消费变为 $c_t[1+s(\mathcal{V}_t)]$。
+
+\subsection{货币重要吗}
+在利率规则下，\eqref{eq:x_miu} 只出现一个新变量 $m^r_t$，其他方程都不含货币。因此产出、通胀、利率与第 4 章完全相同，货币是算完之后才知道的结果。这就是正文可以省去货币的理由。在交易费用模型中，利率通过 \eqref{eq:x_tx} 影响消费的边际效用，但作用很小：放松货币后产出的峰值由 0.30\% 变为 0.31\%。\textcite{ireland2004} 允许货币影响产出与通胀，用美国数据估计后也发现它的作用很小。
+
+\subsection{货币增长规则}
+现在让中央银行控制名义货币的增速 $g^m_t$：
+%%en
+A higher interest rate makes households hold less money, velocity rises, and so does the effective price of buying goods. Consumption in the resource constraint becomes $c_t[1+s(\mathcal{V}_t)]$.
+
+\subsection{Does money matter?}
+With an interest-rate rule, \eqref{eq:x_miu} introduces one new variable, $m^r_t$, and money appears in no other equation. Output, inflation and the interest rate are exactly as in Chapter 4, and money is a result known only after everything else has been computed. This is why the main text can leave it out. In the transaction-cost model the interest rate affects the marginal utility of consumption through \eqref{eq:x_tx}, but the effect is small: the peak of output after an easing goes from 0.30\% to 0.31\%. \textcite{ireland2004} allows money to affect output and inflation, estimates the model on US data, and also finds that it plays a minimal role.
+
+\subsection{A money-growth rule}
+Now let the central bank control the growth rate $g^m_t$ of nominal money:
+%%
+\begin{equation}
+\frac{m^r_t\pi_t}{m^r_{t-1}}=g^m_t,\qquad \log g^m_t=\rho_m\log g^m_{t-1}-\varepsilon_{r,t}.
+\end{equation}
+\fig{1}{f28_money}{\zhen{两种规则下的货币放松：利率规则下调利率 0.25 个百分点（季度），货币规则下货币增速提高 0.25 个百分点（季度）}{Easing under two rules: a cut of 0.25 points (quarterly) in the interest rate, or a rise of 0.25 points (quarterly) in money growth}}
+%%zh
+图 \ref{fig:f28_money} 比较两种放松。货币增速提高 0.25 个百分点、随后按 $\rho_m=0.5$ 回落，名义利率几乎不动，只下降 0.01 至 0.03 个百分点；通胀首季却上升 0.27 个百分点，产出最多上升 0.34\%，峰值较晚。原因是货币增加后，物价预期随之上升，名义利率中的通胀部分抵消了实际利率的下降。\textbf{名义利率没有动，不等于货币政策没有放松。}
+
+两种规则在面对其他冲击时差别更大。偏好冲击使需求上升时，利率规则会加息，货币规则没有直接反应，产出的峰值由 0.05\% 变为 0.08\%。若货币需求本身不稳定，货币规则还会把这种波动传给产出。这是多数中央银行后来改用利率作工具的原因之一。
+%%en
+Figure~\ref{fig:f28_money} compares the two. When money growth rises by 0.25 points and then falls back with $\rho_m=0.5$, the nominal rate hardly moves, falling by 0.01 to 0.03 points. Yet inflation rises by 0.27 points on impact and output by up to 0.34\%, with a later peak. More money raises expected inflation, and the inflation component of the nominal rate offsets the fall in the real rate. \textbf{An unchanged nominal rate does not mean that monetary policy has not been eased.}
+
+The two rules differ more when other shocks occur. When a preference shock raises demand, the interest-rate rule raises the rate and the money rule does not react directly; the peak of output goes from 0.05\% to 0.08\%. If the demand for money is itself unstable, the money rule passes these fluctuations on to output. This is one reason why most central banks came to use the interest rate as their instrument.
+%%
+\codefile{alt_money.mod}
+
+\input{readD}

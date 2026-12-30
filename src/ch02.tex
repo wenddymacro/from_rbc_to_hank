@@ -1,0 +1,325 @@
+%%zh
+\chapter{实际摩擦：习惯、调整成本与利用率}\label{ch:frictions}
+\begin{block}
+在 RBC 模型上加三种实际摩擦：消费的外部习惯、投资增速的调整成本、可变的资本利用率。同时引入两种新冲击：投资效率和偏好。价格仍然完全灵活。
+\end{block}
+
+上一章的模型缺少内部传导，一个数字足以说明：1960 至 2019 年，美国季度产出增长率的一阶自相关系数是 0.32，二阶是 0.28；RBC 模型在生产率冲击下给出的两个数都是 $-0.02$。现实中的繁荣是逐渐积累起来的，模型中的繁荣一开始就到了顶点。俗话说一口吃不成胖子，第 1 章的经济偏偏做到了。本章的三块积木让消费和投资都不能一步到位。
+
+\section{现实经济基础}
+\subsection{象箸与运河}
+先说消费。《韩非子·喻老》讲过一个故事：商纣王做了一双象牙筷子，箕子见了大为惊恐。旁人不明白，一双筷子而已。箕子的推理是，用了象箸就不会再配陶碗，得配犀角玉杯；有了象箸玉杯就不会再吃豆羹，得吃牦牛、大象、豹子的胎；吃着这些就不会穿粗布、住茅屋，得有锦衣九重、广室高台。“吾畏其卒，故怖其始。”司马光在《训俭示康》里把同一个道理压缩成十个字：“由俭入奢易，由奢入俭难。”两位都看到，人衡量今天的日子，用的尺子是昨天的日子，而且这把尺子会自己变长。落到宏观数据上，就是消费在收入变动之后不肯立刻跟上：涨的时候要慢慢适应，跌的时候要咬牙撑一阵。
+
+再说投资。大业元年（605 年）三月，隋炀帝征发河南、淮北百余万人开凿通济渠，当年八月就乘龙舟南下江都。约五个月挖通一条连接黄河与淮河的水道，速度惊人，代价也惊人。同年营建东京，《资治通鉴》记载“督役严急，役丁死者什四五”。十多年后隋朝灭亡，唐人皮日休写诗说：“尽道隋亡为此河，至今千里赖通波。”这两句诗把投资的经济学说全了：河是好河，受益千年；错在挖得太急。同一条运河分二十年修，与五个月修完，用的土方一样，付出的代价天差地别。《论语》说“欲速则不达”，宋人拔苗助长的故事也是这个意思。今天的工地不至于此，但赶工意味着加班、返工、材料涨价和审批疏漏，每个装修过房子的人都有体会。
+
+\subsection{驼峰从哪里来}
+这两个故事指向同一种图形。结构向量自回归和局部投影的研究反复发现，货币政策和生产率冲击之后，产出、消费和投资的响应呈驼峰形，峰值出现在一到两年以后。第 1 章的模型画不出驼峰。\textcite{cogleynason1995} 系统检验了当时的各种实际经济周期模型，结论很不客气：输入什么样的冲击，就输出什么样的产出，模型内部几乎没有出力。
+
+本章的三种摩擦就是为了补上这一课。\textcite{cee2005} 为了拟合货币政策冲击后的驼峰，把习惯、投资调整成本和可变利用率装进同一个模型；\textcite{sw2007} 用贝叶斯方法估计的模型沿用了它们，此后它们成为中央银行模型的标准配置。摩擦装好以后，还带来一个意外收获：\textcite{jpt2010} 发现，把储蓄变成资本的效率，即投资效率，它的冲击是美国产出周期波动的首要来源，而不是第 1 章的生产率。
+
+\subsection{显微镜下的麻烦}
+宏观上如此成功的假设，拿到微观数据面前却有些窘迫。\textcite{havranek2017} 汇总了 81 项研究中的 597 个习惯参数估计值，平均约 0.4；用宏观数据得到的值平均约 0.6，用家庭微观数据得到的只有 0.1 左右。投资也是如此：工厂层面的投资常常长期不动、偶尔大幅跳跃，并不像二次成本所暗示的那样平滑。
+
+怎样理解这种反差？不妨想想广场上的队伍。每个人的步子都是一顿一顿的，从高处看，队伍却在平稳地移动。许多家庭和工厂在不同的时间调整，加总以后就显出惯性。因此，对这两种摩擦较稳妥的理解是：它们概括了总量的行为，不是单个家庭或工厂的写照。象箸的故事打动人心，但司马光教训的是儿子，不是国民账户。第 \ref{ch:hank1} 章会看到，面对收入风险的家庭不靠习惯，也会把一笔额外的收入分许多个季度慢慢花掉。
+
+\section{微观经济基础}
+\subsection{习惯：被平滑的是差距}
+标准效用函数假定各期消费互不相干，昨天吃过什么，不影响今天这顿饭的滋味。习惯放弃了这种时间可分性，令效用取决于消费与参照水平之差 $c_t-hC_{t-1}$。跨期选择的一般规律没有变，家庭仍然要让边际效用按欧拉方程移动，变的是被平滑的对象。第 1 章的家庭平滑消费的\emph{水平}，有习惯的家庭平滑的是消费与参照点的\emph{差距}，因此连消费的\emph{变化}也要平滑。水平可以跳，变化不能跳，驼峰就出来了。
+
+参照点有两种。如果它是社会上一期的平均消费 $C_{t-1}$，称为\keyterm{外部习惯}，说白了就是攀比：每个家庭都把别人的排场当作给定，不会想到自己多消费会抬高明天大家的标准。若参照水平是自己过去的消费，则是内部习惯，家庭清楚今天的象箸会让明天的陶碗难以下咽，因而多一分克制。两者的动态很接近，福利含义却不同：外部习惯是一种外部性，人人追赶别人，追赶本身又把标准抬高，竞争均衡不再是最优的，第 1 章那条福利定理由此第一次失效。外部习惯的代数更简单，本书采用它。
+
+习惯还使人格外害怕波动，因为离参照点近，些许下跌也很疼。\textcite{constantinides1990} 正是用它解释了为什么股票要付出那么高的回报才有人愿意持有。
+
+\subsection{调整成本：凸则分散，凹则集中}
+企业为什么分期投资，而不在得知好消息的当天把厂房全部建好？答案在成本函数的曲率。若调整成本是凸的，即速度加倍、成本不止加倍，把一项工程拆开分期做总是更便宜，投资就会平滑；若成本中有很大一块是固定的，只要动工就得付，那么攒到一起做更划算，投资就会成批发生。这是一条很一般的规律，搬家公司和物流公司都懂。微观数据中的成批投资说明固定成本在单个工厂里很重要，总量的平滑则说明凸成本是概括加总结果的方便写法。
+
+凸成本可以加在不同的对象上。较早的文献让成本取决于投资与资本之比，那样投资在冲击当期就达到最高，然后回落。\textcite{cee2005} 让成本取决于投资的增速：把投资从上期的 $x_{t-1}$ 改到 $x_t$，会损失其中一个比例 $S(x_t/x_{t-1})$。稳态时投资不变，损失为零。好比开车，费油的不是速度，是急加速。
+
+有了调整成本，装好的资本与没装好的投资品就不再是一回事，二者的比价称为\keyterm{托宾 $q$}。\textcite{tobin1969} 的想法极为直观：若市场对一座厂房的估价高于建一座同样厂房的花费，就值得建，否则不如去买现成的。\textcite{hayashi1982} 说明了在什么条件下，这个理论上的边际价值恰好等于股票市场上看得到的平均价值。
+
+\subsection{利用率：短期里还有什么可以动}
+资本存量短期内固定，但机器可以多开一个班次，代价是损耗和加班管理。企业把利用率 $u_t$ 提高到边际租金等于边际成本为止。这里起作用的是 Samuelson 称为勒夏特列原理的一般规律：能够调整的要素越多，供给对价格的反应就越灵敏。第 1 章的企业短期里只能调整劳动，边际成本上升得很快；多一个可以调整的边际，同样的需求增加就能引出更多产出，而价格不必涨那么多。第 \ref{ch:nk} 章讨论通胀时，这个性质会再次登场。
+
+\section{建模}
+家庭的瞬时效用改为
+%%en
+\chapter{Real Frictions: Habits, Adjustment Costs and Utilisation}\label{ch:frictions}
+\begin{block}
+Three real frictions are added to the RBC model: external habits in consumption, adjustment costs on the growth rate of investment, and variable capital utilisation. Two shocks are new, to investment efficiency and to preferences. Prices are still fully flexible.
+\end{block}
+
+The model of the last chapter lacks internal propagation, and one number makes the point. In 1960--2019 the first-order autocorrelation of quarterly US output growth was 0.32 and the second-order one 0.28. In the RBC model with productivity shocks both are $-0.02$. In reality booms build up gradually; in the model they peak on the first day. Rome, as everybody knows, was not built in a day. In Chapter 1 it could have been. The three blocks of this chapter keep consumption and investment from jumping all the way at once.
+
+\section{Foundations in the Real Economy}
+\subsection{A dressing gown and a late project}
+Consider consumption first. Some time in the 1760s Denis Diderot was given a magnificent scarlet dressing gown, and wrote an essay regretting it. Next to the gown his straw chair looked shabby, so an armchair in Moroccan leather took its place; then the desk would not do, then the prints on the wall, until the philosopher found himself in an elegant room and in debt. He had been the absolute master of his old gown, he complained, and had become the slave of the new one. Adam Smith had noticed the same force at work on whole nations. A linen shirt, he wrote in the \emph{Wealth of Nations}, is ``strictly speaking, not a necessary of life'', since the Greeks and Romans lived comfortably without one; yet in his day a labourer would have been ashamed to appear in public without it. People measure today's life with a ruler made from yesterday's, or from the neighbours', and the ruler grows. When Americans needed a phrase for this they took it from a comic strip: keeping up with the Joneses. In the aggregate it means that consumption does not follow income at once. On the way up it takes time to acquire the taste, and on the way down people grit their teeth for a while.
+
+Now consider investment. Fred Brooks managed the development of an operating system at IBM in the 1960s, and drew from the experience a law that every manager has since rediscovered: putting more people on a late software project makes it later. The newcomers have to be trained by those who were doing the work, and there are more people to misunderstand one another. Bearing a child, he added, takes nine months however many women are assigned to the task. Buildings, factories and power stations obey the same law. Double the pace, and the overtime, the rework, the scramble for materials and the permits that were not quite in order cost more than double. Anyone who has asked a builder to finish by Christmas knows the shape of this cost function.
+
+\subsection{Where the hump comes from}
+Both stories point to the same picture. Work with structural vector autoregressions and local projections finds again and again that after monetary and productivity shocks output, consumption and investment respond in a hump shape that peaks one to two years out. The model of Chapter 1 cannot draw a hump. \textcite{cogleynason1995} tested the real business cycle models of their day systematically and came to a blunt conclusion: the output that comes out looks just like the shocks that went in, and the model in between has contributed next to nothing.
+
+The three frictions of this chapter were brought in to repair that. \textcite{cee2005}, wanting to fit the hump that follows a monetary policy shock, put habits, investment adjustment costs and variable utilisation into a single model. The model estimated with Bayesian methods by \textcite{sw2007} kept them, and they became standard equipment in central bank models. Once they were in place there was a further surprise. \textcite{jpt2010} found that the leading source of business-cycle fluctuations in US output was not the productivity of Chapter 1 but shocks to investment efficiency, that is, to the ease with which saving is turned into capital.
+
+\subsection{Trouble under the microscope}
+Assumptions this successful at the macro level turn shy in front of micro data. \textcite{havranek2017} collect 597 estimates of the habit parameter from 81 studies. The mean is about 0.4; estimates from macro data average about 0.6 and those from household data only about 0.1. Investment is no better behaved. At the plant level it is often zero for long stretches and then jumps, unlike the smooth path implied by a quadratic cost.
+
+How can both be true? Watch a crowd leave a stadium. Each person moves in stops and starts, and from the top row the crowd flows. Many households and plants adjusting at different times add up to inertia in the total. A prudent reading is therefore that these two frictions summarise the behaviour of aggregates and are not a portrait of a single household or plant. Diderot's essay is a delight, but one philosopher does not make a national account. Chapter~\ref{ch:hank1} shows that households facing income risk spread an extra payment over many quarters even without habits.
+
+\section{Microeconomic Foundations}
+\subsection{Habits: what is smoothed is the gap}
+The standard utility function treats consumption at different dates as unrelated: what we ate yesterday has no effect on how dinner tastes today. Habits give up this separability and let utility depend on the distance between consumption and a reference level, $c_t-hC_{t-1}$. The general law of choice over time is untouched, since marginal utility still has to follow the Euler equation. What changes is the object being smoothed. The household of Chapter 1 smooths the \emph{level} of consumption. A household with habits smooths the \emph{gap} between consumption and its reference, and so it has to smooth the \emph{change} in consumption as well. A level can jump, but a change that is itself smoothed cannot, and that is a hump.
+
+There are two kinds of reference. If it is last period's average consumption in society, $C_{t-1}$, we speak of \keyterm{external habits}. This is the Joneses' case: every household takes other people's standard of living as given and does not think of its own spending as raising everyone's standard tomorrow. If the reference is the household's own past consumption, habits are internal, and the household knows, as Diderot learned, that today's gown will make tomorrow's chair unbearable, and shows some restraint. The dynamics are similar but the welfare implications are not. External habits are an externality: everybody runs after everybody else, the running itself moves the finishing line, and the competitive equilibrium is no longer optimal. It is the first time in this book that the welfare theorem of Chapter 1 fails. The algebra of external habits is simpler, so we use those.
+
+Habits also make people unusually afraid of fluctuations, because close to the reference point even a small fall hurts. \textcite{constantinides1990} used this to explain why shares have to offer such high returns before anyone will hold them.
+
+\subsection{Adjustment costs: convex means spread, fixed means bunch}
+Why does a firm spread its investment instead of building the whole plant on the day the good news arrives? The answer lies in the curvature of the cost. If adjustment costs are convex, so that twice the speed costs more than twice as much, it is always cheaper to split a project into stages, and investment is smooth. If a large part of the cost is fixed and has to be paid whenever anything is done at all, it is better to save jobs up, and investment comes in lumps. The principle is very general, and removal firms understand it perfectly. Lumpy investment in micro data tells us that fixed costs matter in the single plant; smooth investment in the aggregate tells us that a convex cost is a convenient way to write down the result of adding up.
+
+A convex cost can be attached to different things. In the earlier literature it depended on the ratio of investment to capital, and then investment is highest on impact and falls from there. \textcite{cee2005} let the cost depend on the growth of investment: moving from $x_{t-1}$ to $x_t$ wastes a fraction $S(x_t/x_{t-1})$ of investment. In steady state investment is constant and nothing is wasted. Drivers will see the point. It is not speed that burns the fuel but flooring the accelerator.
+
+With adjustment costs, installed capital and uninstalled investment goods are no longer the same thing, and their relative price is \keyterm{Tobin's $q$}. The idea of \textcite{tobin1969} is as plain as an estate agent's: if the market values a building at more than it would cost to put up another like it, build; if not, buy an existing one. \textcite{hayashi1982} showed under what conditions this theoretical marginal value is equal to the average value that can be read off the stock market.
+
+\subsection{Utilisation: what else can move in the short run?}
+The capital stock is fixed in the short run, but machines can run an extra shift, at the price of wear and the cost of managing overtime. The firm raises utilisation $u_t$ until the marginal rental income equals the marginal cost. Behind this is a general law that Samuelson named after the chemist Le Chatelier: the more inputs are free to adjust, the more strongly supply responds to price. The firm of Chapter 1 could adjust only labour in the short run, and its marginal cost rose steeply. With one more margin to work on, the same increase in demand calls forth more output with a smaller increase in prices. This property will come back when we discuss inflation in Chapter~\ref{ch:nk}.
+
+\section{Setting Up the Model}
+Period utility becomes
+%%
+\begin{equation}
+e^{z_t}\left[\frac{(c_t-hC_{t-1})^{1-\sigma}}{1-\sigma}-\chi\frac{n_t^{1+\varphi}}{1+\varphi}\right],
+\end{equation}
+%%zh
+其中 $C_{t-1}$ 是社会平均消费，均衡时等于 $c_{t-1}$。大写与小写的差别只在求导时有意义：家庭对小写的求导，对大写的只能仰望。$z_t$ 是偏好冲击，它同时乘在消费和劳动上，因此只改变今天与明天之间的权衡，不改变同期消费与闲暇的权衡。
+
+家庭每期选择消费、工时、投资、利用率和资本，约束为
+%%en
+where $C_{t-1}$ is average consumption, equal to $c_{t-1}$ in equilibrium. The capital letter matters only when we differentiate: the household chooses the small $c$ and can only look up at the big one. The preference shock $z_t$ multiplies both consumption and labour, so it changes the trade-off between today and tomorrow but not the one between consumption and leisure at a point in time.
+
+Each period the household chooses consumption, hours, investment, utilisation and capital subject to
+%%
+\begin{align}
+c_t+x_t+a(u_t)k_{t-1}+t_t&=w_tn_t+r^k_tu_tk_{t-1},\\
+k_t&=(1-\delta)k_{t-1}+e^{\zeta_t}\left[1-S\!\left(\frac{x_t}{x_{t-1}}\right)\right]x_t.\label{eq:fr_k}
+\end{align}
+%%zh
+$\zeta_t$ 是投资效率冲击：同样一单位投资品，能变成多少资本。两个成本函数取
+%%en
+The investment efficiency shock $\zeta_t$ determines how much capital a unit of investment goods becomes. The two cost functions are
+%%
+\begin{equation}
+S(g)=\frac{\kappa}{2}(g-1)^2,\qquad a(u)=a_1\left[(u-1)+\frac{\psi}{1-\psi}\frac{(u-1)^2}{2}\right],\quad 0<\psi<1.
+\end{equation}
+%%zh
+$a_1$ 取稳态租金，使稳态利用率恰好为 1。$\psi$ 接近 1 时利用率几乎不变，接近 0 时调整几乎无成本。企业使用的资本服务是 $u_tk_{t-1}$，生产函数为 $y_t=e^{a_t}(u_tk_{t-1})^{\alpha}n_t^{1-\alpha}$。
+
+\section{推导}
+设预算约束的乘子为 $\lambda_t$，资本积累方程的乘子为 $\lambda_tq_t$。这样写的好处是 $q_t$ 有现成的解释：它是一单位装好的资本用消费品衡量的价值，正是前面说的托宾 $q$。
+
+先看消费与劳动。家庭把 $C_{t-1}$ 当作给定，因此
+%%en
+Setting $a_1$ equal to the steady-state rental rate makes steady-state utilisation exactly one. With $\psi$ close to one utilisation hardly moves; with $\psi$ close to zero adjusting it is almost free. The firm uses capital services $u_tk_{t-1}$, and the production function is $y_t=e^{a_t}(u_tk_{t-1})^{\alpha}n_t^{1-\alpha}$.
+
+\section{Derivation}
+Let $\lambda_t$ be the multiplier on the budget constraint and $\lambda_tq_t$ the one on the accumulation equation. Written this way $q_t$ comes with its own interpretation: it is the value of a unit of installed capital in units of consumption, the Tobin's $q$ introduced above.
+
+Start with consumption and labour. The household takes $C_{t-1}$ as given, so
+%%
+\begin{equation}
+\lambda_t=e^{z_t}(c_t-hc_{t-1})^{-\sigma},\qquad \chi e^{z_t}n_t^{\varphi}=\lambda_tw_t.\label{eq:fr_lam}
+\end{equation}
+%%zh
+再看投资。它的麻烦在于 $x_t$ 出现在两期的调整成本中：它影响今天的增速 $x_t/x_{t-1}$，也影响明天的增速 $x_{t+1}/x_t$。求导得
+%%en
+Investment is more trouble, because $x_t$ appears in the adjustment cost of two periods. It affects today's growth rate $x_t/x_{t-1}$ and tomorrow's $x_{t+1}/x_t$. Differentiating gives
+%%
+\begin{equation}
+1=q_te^{\zeta_t}\left[1-S_t-S'_t\frac{x_t}{x_{t-1}}\right]+\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}q_{t+1}e^{\zeta_{t+1}}S'_{t+1}\left(\frac{x_{t+1}}{x_t}\right)^2.\label{eq:fr_x}
+\end{equation}
+%%zh
+左边是多投资一单位的代价。右边第一项是它今天变成的资本的价值，扣除调整损失；第二项是好处：今天多投资，明天再扩张就不那么急。运河若肯早挖几年，就不必赶那五个月。
+
+资本的条件是一个资产定价方程。多持有一单位资本，下期得到租金、付出利用成本，折旧后的部分仍值 $q_{t+1}$：
+%%en
+The left side is the cost of one more unit of investment. The first term on the right is the value of the capital it becomes today, net of the adjustment loss. The second is a benefit: investing more today makes tomorrow's expansion less hurried. The builder who starts in spring is not rushing at Christmas.
+
+The condition for capital is an asset pricing equation. An extra unit of capital earns the rental next period, incurs the utilisation cost, and what is left after depreciation is still worth $q_{t+1}$:
+%%
+\begin{equation}
+q_t=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\left[r^k_{t+1}u_{t+1}-a(u_{t+1})+(1-\delta)q_{t+1}\right].\label{eq:fr_q}
+\end{equation}
+%%zh
+最后是利用率，边际租金等于边际成本：$r^k_t=a'(u_t)=a_1\left[1+\frac{\psi}{1-\psi}(u_t-1)\right]$。
+
+\subsection{线性化后的投资方程}
+在稳态附近，$S=S'=0$，$S''=\kappa$。\eqref{eq:fr_x} 的一阶展开是
+%%en
+Utilisation, finally, equates marginal rental income and marginal cost: $r^k_t=a'(u_t)=a_1\left[1+\frac{\psi}{1-\psi}(u_t-1)\right]$.
+
+\subsection{The linearised investment equation}
+Around the steady state $S=S'=0$ and $S''=\kappa$. Expanding \eqref{eq:fr_x} to first order gives
+%%
+\begin{equation}
+\hat{x}_t=\frac{1}{1+\beta}\hat{x}_{t-1}+\frac{\beta}{1+\beta}\E_t\hat{x}_{t+1}+\frac{1}{\kappa(1+\beta)}\left(\hat{q}_t+\zeta_t\right).\label{eq:fr_xlin}
+\end{equation}
+%%zh
+这个方程说明了驼峰从哪里来。投资既看过去，也看将来：过去的投资拖住它，将来的投资拉动它，托宾 $q$ 提供动力。$\kappa$ 越大，同样的 $q$ 带来的投资越少。
+
+消费方面，$\hat{\lambda}_t=-\frac{\sigma}{1-h}(\hat{c}_t-h\hat{c}_{t-1})+z_t$。习惯在这里做了两件事。上期消费进入今天的边际效用，使消费惯性增强，这是由奢入俭之难；分母中的 $1-h$ 又使边际效用对消费更敏感，等于把有效的跨期替代弹性由 $1/\sigma$ 降到 $(1-h)/\sigma$。取 $h=0.7$、$\sigma=2$，有效弹性只有 0.15，利率要变动很多，才能请动家庭改变消费的步调。
+
+\section{经济含义}
+图 \ref{fig:f02_irf} 比较两章的模型在同一生产率冲击下的响应。
+%%en
+The equation shows where the hump comes from. Investment looks both back and ahead: past investment holds it, future investment pulls it, and Tobin's $q$ supplies the force. The larger is $\kappa$, the less investment a given $q$ brings.
+
+For consumption, $\hat{\lambda}_t=-\frac{\sigma}{1-h}(\hat{c}_t-h\hat{c}_{t-1})+z_t$. Habits do two things here. Last period's consumption enters today's marginal utility, which adds inertia: the scarlet gown is still hanging on the door. And the factor $1-h$ in the denominator makes marginal utility more sensitive to consumption, lowering the effective elasticity of intertemporal substitution from $1/\sigma$ to $(1-h)/\sigma$. With $h=0.7$ and $\sigma=2$ it is only 0.15, and the interest rate has to move a good deal before households change their pace.
+
+\section{Economic Interpretation}
+Figure~\ref{fig:f02_irf} compares the models of the two chapters after the same productivity shock.
+%%
+\fig{1}{f02_irf}{\zhen{生产率上升 0.7\% 后的响应：有无实际摩擦}{Responses to a 0.7\% rise in productivity, with and without real frictions}}
+%%zh
+最显眼的变化是形状。产出在冲击当期上升 0.36\%，第五个季度才达到峰值 0.71\%；投资的峰值由 2.6\% 降到 1.75\%，时间推迟到第七个季度。产出增长的一阶自相关系数由 $-0.02$ 升到 0.56，不但补上了欠缺的惯性，还补过了头，高过了数据的 0.32。
+
+更有意思的是工时。冲击当期工时下降 0.60\%，与第 1 章的方向相反。生产率提高了，而消费受习惯牵制，投资受调整成本牵制，谁也不能马上扩张，多出来的生产能力无处可去，只好变成闲暇。活干得快了，单子却没有多，大家自然早点下班。这与 \textcite{gali1999} 的经验发现同号。人们常把工时下降当作价格粘性的证据，本章的价格完全灵活，工时照样下降，可见单凭这一点判定不了价格有没有粘性。
+
+实际利率的方向也反了过来。家庭想增加消费却被习惯拖住，想增加投资又被调整成本拖住，钱花不出去，多余的储蓄压低了利率；而在 RBC 模型中，利率是上升的。同一个冲击，利率一升一降，提醒我们从利率的走势倒推冲击的来源时要格外小心。
+
+\subsection{投资效率冲击}
+图 \ref{fig:f02_invest} 是投资效率提高 1\% 后的响应。投资的峰值为 1.2\%，产出上升 0.23\%，托宾 $q$ 下降，因为资本更便宜了。消费先降后升：在价格灵活的经济里，资源是一块固定的饼，投资要多吃一口，消费就得少吃一口，不够的部分靠增加工时来补。现实中的繁荣却常常是厂房与商场一起热闹。消费与投资反向变动，是所有灵活价格模型面对需求类冲击时的共同困难，也是下一章引入名义刚性的理由之一。
+%%en
+The most visible change is the shape. Output rises by 0.36\% on impact and peaks only in the fifth quarter, at 0.71\%. The peak of investment falls from 2.6\% to 1.75\% and moves to the seventh quarter. The first-order autocorrelation of output growth goes from $-0.02$ to 0.56, which not only makes good the missing inertia but overshoots the 0.32 in the data.
+
+Hours are more interesting. On impact they drop by 0.60\%, the opposite of what happened in Chapter 1. Productivity is higher, but consumption is held back by habits and investment by adjustment costs. Neither can expand at once, and the spare capacity has nowhere to go but into leisure. The work gets done faster, no new orders have come in, and everybody goes home early. The sign matches the empirical finding of \textcite{gali1999}. A fall in hours is often taken as evidence of sticky prices, yet prices in this chapter are fully flexible and hours fall all the same, so the sign alone cannot settle the matter.
+
+The real interest rate changes direction too. Households want to consume more but are held back by habits, and want to invest more but are held back by adjustment costs. The money cannot be spent, and the extra saving pushes the interest rate down, where in the RBC model it rose. One shock, two opposite movements of the interest rate: a warning to anyone who hopes to read the source of a shock off the bond market.
+
+\subsection{Investment efficiency shocks}
+Figure~\ref{fig:f02_invest} shows the responses to a 1\% rise in investment efficiency. Investment peaks at 1.2\%, output rises by 0.23\%, and Tobin's $q$ falls because capital has become cheaper. Consumption falls first and rises later. With flexible prices resources are a cake of given size; if investment takes a larger slice, consumption must take a smaller one, and longer hours supply the rest. Actual booms tend to fill the building sites and the shops together. This opposite movement of consumption and investment is a difficulty shared by all flexible-price models when they face demand-type shocks, and one of the reasons for the nominal rigidities of the next chapter.
+%%
+\fig{1}{f02_invest}{\zhen{投资效率提高 1\% 后的响应}{Responses to a 1\% rise in investment efficiency}}
+%%zh
+\begin{insight}
+三种摩擦分工不同。习惯决定消费的形状，调整成本决定投资的形状，利用率则让产出在资本存量不变时也能快速反应。前两种是刹车，后一种是油门。去掉利用率，需求类冲击的产出响应会明显变小。
+\end{insight}
+
+\section{完整模型}
+表 \ref{tab:fr_eq} 列出本章的全部十六方程。与第 1 章的十一方程相比，资本的欧拉方程让位给投资需求与资本价值两方程，再添上利用率、利用成本和两种新冲击；另有六方程改了写法，其余四方程原封不动。标有 \new 的就是新加或改动的，它们在代码中的名称也带着同样的记号 \file{(*)}。新增参数见表 \ref{tab:fr_par}，其余参数沿用第 1 章。稳态与第 1 章几乎相同：$q=u=1$，$a(u)=0$，$S=0$，只有边际效用变成 $\lambda=[(1-h)c]^{-\sigma}$，从而影响反推出的 $\chi$。摩擦都写成“动起来才有成本”的形式，经济停在原地时，它们就不露面。
+%%en
+\begin{insight}
+The three frictions divide the work. Habits shape consumption, adjustment costs shape investment, and utilisation lets output respond quickly while the capital stock is given. The first two are brakes and the third is an accelerator. Without utilisation, the output response to demand-type shocks is noticeably smaller.
+\end{insight}
+
+\section{The Complete Model}
+Table~\ref{tab:fr_eq} lists all sixteen equations of this chapter. Compared with the eleven of Chapter 1, the Euler equation for capital gives way to two equations, investment demand and the value of capital, and utilisation, its cost and two new shocks are added. Six equations are rewritten and four are left alone. The new and rewritten ones are marked \new, and their names in the code carry the same sign, \file{(*)}. The new parameters are in Table~\ref{tab:fr_par}; the others are those of Chapter 1. The steady state is almost the same as in Chapter 1: $q=u=1$, $a(u)=0$ and $S=0$. Only marginal utility changes, to $\lambda=[(1-h)c]^{-\sigma}$, and with it the value of $\chi$ that we back out. All the frictions are written as costs of moving, and an economy that stands still never meets them.
+%%
+\begin{eqtable}{\zhen{第 2 章的完整模型}{The complete model of Chapter 2}}{tab:fr_eq}
+\eqgroup{\zhen{家庭}{Households}}
+ & \zhen{边际效用}{Marginal utility}\new & $\lambda_t=e^{z_t}(c_t-hc_{t-1})^{-\sigma}$\\*
+ & \zhen{劳动供给}{Labour supply}\new & $\chi e^{z_t}n_t^{\varphi}=\lambda_tw_t$\\*
+ & \zhen{投资需求}{Investment demand}\new & $1=q_te^{\zeta_t}\left[1-S_t-S'_t\frac{x_t}{x_{t-1}}\right]+\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}q_{t+1}e^{\zeta_{t+1}}S'_{t+1}\left(\frac{x_{t+1}}{x_t}\right)^2$\\
+ & \zhen{资本价值}{Value of capital}\new & $q_t=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\left[r^k_{t+1}u_{t+1}-a(u_{t+1})+(1-\delta)q_{t+1}\right]$\\
+ & \zhen{利用率}{Utilisation}\new & $r^k_t=a_1\left[1+\frac{\psi}{1-\psi}(u_t-1)\right]$\\
+ & \zhen{利用成本}{Utilisation cost}\new & $a(u_t)=a_1\left[(u_t-1)+\frac{\psi}{1-\psi}\frac{(u_t-1)^2}{2}\right]$\\
+ & \zhen{实际利率}{Real interest rate} & $1=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}R^r_t$\\
+\eqgroup{\zhen{企业}{Firms}}
+ & \zhen{生产函数}{Production function}\new & $y_t=e^{a_t}(u_tk_{t-1})^{\alpha}n_t^{1-\alpha}$\\
+ & \zhen{劳动需求}{Labour demand} & $w_t=(1-\alpha)y_t/n_t$\\
+ & \zhen{资本需求}{Capital demand}\new & $r^k_t=\alpha y_t/(u_tk_{t-1})$\\
+\eqgroup{\zhen{资本积累与资源约束}{Capital accumulation and the resource constraint}}
+ & \zhen{资本积累}{Capital accumulation}\new & $k_t=(1-\delta)k_{t-1}+e^{\zeta_t}(1-S_t)x_t$\\
+ & \zhen{资源约束}{Resource constraint}\new & $y_t=c_t+x_t+g_t+a(u_t)k_{t-1}$\\
+\eqgroup{\zhen{外生过程}{Exogenous processes}}
+ & \zhen{生产率}{Productivity} & $a_t=\rho_aa_{t-1}+\varepsilon_{a,t}$\\
+ & \zhen{政府购买}{Government purchases} & $\log(g_t/g)=\rho_g\log(g_{t-1}/g)+\varepsilon_{g,t}$\\*
+ & \zhen{投资效率}{Investment efficiency}\new & $\zeta_t=\rho_{\zeta}\zeta_{t-1}+\varepsilon_{\zeta,t}$\\*
+ & \zhen{偏好}{Preference}\new & $z_t=\rho_zz_{t-1}+\varepsilon_{z,t}$\\
+\end{eqtable}
+\eqnote{\zhen{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$，$S'_t=\kappa(x_t/x_{t-1}-1)$，代码中直接展开写出。}{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$ and $S'_t=\kappa(x_t/x_{t-1}-1)$; the code writes them out in full.}}
+\begin{table}[htbp]\centering\small
+\caption{\zhen{第 2 章新增参数}{New parameters in Chapter 2}}\label{tab:fr_par}
+\begin{tabularx}{\textwidth}{@{}lr>{\raggedright\arraybackslash}X@{}}
+\toprule
+$h$ & 0.7 & \zhen{外部习惯，宏观估计的常见值}{external habits, a common macro estimate}\\
+$\kappa$ & 4 & \zhen{投资调整成本曲率 $S''(1)$，文献估计多在 2 至 6}{curvature $S''(1)$; estimates mostly lie between 2 and 6}\\
+$\psi$ & 0.5 & \zhen{利用成本曲率}{curvature of the utilisation cost}\\
+$\rho_{\zeta},\ \rho_z$ & 0.90, 0.90 & \zhen{投资效率与偏好的持久性}{persistence of investment efficiency and preferences}\\
+$\sigma_{\zeta},\ \sigma_z$ & 0.01, 0.01 & \zhen{冲击的标准差}{standard deviations of the shocks}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\codesection{\zhen{Dynare 代码}{Dynare Code}}
+\codefile{ch02_frictions.mod}
+
+%%zh
+\section{现实案例：中国 2009 年的投资扩张}
+\subsection{背景}
+2008 年秋，全球贸易骤降，沿海工厂的订单说没就没。11 月 5 日国务院常务会议决定出台扩大内需的十项措施，9 日公布，到 2010 年底计划投资约 4 万亿元，其中新增中央投资 1.18 万亿元。\textcite{bhs2016} 记录了其余资金的来源：地方政府通过融资平台举债，信贷大幅扩张。
+
+国家统计局公布的需求贡献显示了这次替换的规模（图 \ref{fig:f02_china} 左）。净出口对增长的拉动由 2008 年的 0.8 个百分点变成 2009 年的 $-3.6$ 个百分点，资本形成的拉动由 4.6 升到 8.4 个百分点，最终消费只由 4.2 升到 4.4。外需塌下去的坑，几乎全靠投资一铲一铲地填上。
+
+\subsection{映射到模型}
+模型是封闭经济，没有净出口。外需下滑使国内资源不再运往国外，对国内生产的需求减少，这与政府购买下降在资源约束中的位置相同，因此用 $\varepsilon_g<0$ 代表它。信贷扩张和项目审批提速降低了形成资本的代价，用 $\varepsilon_{\zeta}>0$ 代表它。两个冲击的大小由两个目标确定：第一年外需对产出的贡献下降 4.4 个百分点，投资的贡献上升 3.8 个百分点。消费和产出的变化不作目标，用来检验模型。
+%%en
+\section{Case Study: China's 2009 Investment Drive}
+\subsection{Background}
+In the autumn of 2008 world trade collapsed, and factories along the Chinese coast saw their order books empty within weeks. On 5 November the State Council decided on ten measures to expand domestic demand. They were announced on 9 November and envisaged about 4 trillion yuan of investment by the end of 2010, of which 1.18 trillion was new central government investment. \textcite{bhs2016} document where the rest came from: local governments borrowed through financing vehicles, and credit expanded sharply.
+
+The demand contributions published by the National Bureau of Statistics show the scale of the substitution (Figure~\ref{fig:f02_china}, left). The contribution of net exports to growth went from 0.8 percentage points in 2008 to $-3.6$ in 2009. That of capital formation rose from 4.6 to 8.4 points, while that of final consumption rose only from 4.2 to 4.4. The hole left by foreign demand was filled almost entirely with concrete.
+
+\subsection{Mapping to the model}
+The model is a closed economy without net exports. When foreign demand falls, less output is shipped abroad and demand for domestic production declines. In the resource constraint this has the same place as a fall in government purchases, so we represent it by $\varepsilon_g<0$. Credit expansion and faster project approval lowered the cost of forming capital, which we represent by $\varepsilon_{\zeta}>0$. Two targets determine the two shocks: in the first year external demand subtracts 4.4 percentage points from output and investment adds 3.8. The changes in consumption and output are not targeted and serve as a test.
+%%
+\fig{1}{f02_china}{\zhen{中国 2008 至 2010 年的需求贡献，以及模型实验。数据来源：《中国统计年鉴 2011》。}{Demand contributions in China, 2008--2010, and the model experiment. Source: \emph{China Statistical Yearbook 2011}.}}
+%%zh
+\subsection{结果}
+模型给出的国内生产总值变化为 $-0.3$ 个百分点，数据为 $-0.4$；消费贡献的变化为 0.3，数据为 0.2。去掉投资扩张、只保留外需下滑，产出会下降 2.5 个百分点。按这个计算，投资扩张在第一年支撑了约 2.2 个百分点的产出，代价是消费比没有扩张时低约 0.5 个百分点。
+
+\subsection{怎样看待这个回答}
+数字吻合得这样好，更要看清它们是怎样得来的。反推出的投资效率冲击达 13.5\%，远大于平时的波动。它是对行政动员和信贷支持的代称，不是技术进步：那一年中国的水泥没有变得更神奇，变的是找钱和批项目的速度。模型给消费的解释也带着灵活价格的印记。在这个模型里，外需下滑释放出国内资源，消费反而会上升 0.8 个百分点，好像订单没了的工人可以安心在家享用原本要出口的玩具。如果价格有粘性，外需下滑会减少收入和就业，两个数字都会变化，习题 2.4 请读者用下一章的模型重做。
+
+最后，这里只算了第一年的账。\textcite{bhs2016} 认为扩张的长期后果是资源流向低效率的项目和地方债务积累，这些成本不在模型中。通济渠的功过，唐朝人还在争论；这次扩张的总账，恐怕也要等许多年才能结清。
+
+\codefile{ch02_china.mod}
+
+\section{小结}
+三种实际摩擦使模型的内部传导变强，产出、消费和投资的响应变成驼峰形。它们在宏观上有用，在微观上则应理解为总量的概括。模型仍有两个缺口：需求类冲击使消费与投资反向变动，而且货币没有作用。两者都要靠名义刚性解决。
+
+\begin{exercises}
+\item 由 \eqref{eq:fr_x} 推导 \eqref{eq:fr_xlin}。若调整成本取决于 $x_t/k_{t-1}$ 而不是 $x_t/x_{t-1}$，投资方程会变成什么？为什么后者能产生驼峰而前者不能？
+\item 逐一关闭三种摩擦（$h=0$；$\kappa$ 取 0.01；$\psi$ 取 0.99），比较生产率冲击下产出增长的一阶自相关系数。哪一种摩擦贡献最大？
+\item 把外部习惯改为内部习惯，写出新的边际效用方程，并在代码中实现。
+\item 把 \file{ch02\_china.mod} 引用的模型改成 \file{ch03\_nk.mod}，重做案例。外需下滑单独造成的消费变化有什么不同？为什么？
+\item 投资效率冲击使托宾 $q$ 下降而投资上升。这与“$q$ 越高投资越多”矛盾吗？
+\end{exercises}
+
+\further
+\textcite{fuhrer2000} 是习惯进入货币模型的早期文献。\textcite{cee2005} 的第 2、3 节是理解三种摩擦的最佳起点。三种摩擦都有别的写法，见附录第 \ref{sec:x_hab}、\ref{sec:x_cap} 与 \ref{sec:x_uti} 节。
+%%en
+\subsection{Results}
+The model gives a change in GDP of $-0.3$ percentage points, against $-0.4$ in the data, and a change in the consumption contribution of 0.3, against 0.2. With the export slump but no investment drive, output would have fallen by 2.5 points. On this calculation the drive supported output by about 2.2 points in its first year, at the price of consumption about 0.5 points lower than it would otherwise have been.
+
+\subsection{How to read this answer}
+Numbers that fit this well deserve a second look at how they were obtained. The implied investment efficiency shock is 13.5\%, far larger than ordinary fluctuations. It stands for administrative mobilisation and credit support, not technical progress: Chinese cement did not become more miraculous that year, but money and permits came faster. The model's account of consumption also bears the mark of flexible prices. In this model the export slump frees domestic resources, and on its own it would raise consumption by 0.8 points, as though workers who had lost their orders could stay at home and play with the toys they no longer had to ship. With sticky prices the slump would lower income and employment, and both numbers would change; Exercise 2.4 asks readers to redo the case with the model of the next chapter.
+
+Finally, this is an account of the first year only. \textcite{bhs2016} argue that the long shadow of the expansion was a flow of resources into inefficient projects and an accumulation of local debt, and those costs are not in the model. The bill for haste arrives late, which is part of haste's appeal.
+
+\codefile{ch02_china.mod}
+
+\section{Summary}
+Three real frictions strengthen the internal propagation of the model and make the responses of output, consumption and investment hump-shaped. They are useful at the macro level; at the micro level they should be read as summaries of aggregate behaviour. Two gaps remain. Demand-type shocks move consumption and investment in opposite directions, and money has no role. Both call for nominal rigidities.
+
+\begin{exercises}
+\item Derive \eqref{eq:fr_xlin} from \eqref{eq:fr_x}. What would the investment equation be if the adjustment cost depended on $x_t/k_{t-1}$ instead of $x_t/x_{t-1}$? Why can the second specification produce a hump and the first not?
+\item Switch off the three frictions one at a time ($h=0$; $\kappa=0.01$; $\psi=0.99$) and compare the first-order autocorrelation of output growth under productivity shocks. Which friction contributes most?
+\item Replace external by internal habits. Write down the new marginal utility and implement it in the code.
+\item Make \file{ch02\_china.mod} include \file{ch03\_nk.mod} instead and redo the case. How does the change in consumption caused by the export slump alone differ, and why?
+\item An investment efficiency shock lowers Tobin's $q$ and raises investment. Does this contradict the idea that a higher $q$ means more investment?
+\end{exercises}
+
+\further
+\textcite{fuhrer2000} is an early paper on habits in monetary models. Sections 2 and 3 of \textcite{cee2005} are the best place to start with the three frictions. All three can be specified differently; see Sections~\ref{sec:x_hab}, \ref{sec:x_cap} and~\ref{sec:x_uti} in the appendices.
+%%
+\input{read02}

@@ -1,0 +1,412 @@
+%%zh
+\chapter{实际经济周期模型}\label{ch:rbc}
+\begin{block}
+本章的经济里只有两种决策者：家庭决定消费多少、工作多少、为将来积累多少资本；企业决定雇用多少劳动、租用多少资本。价格灵活，市场完全竞争，没有货币。波动只来自生产率和政府购买。后面各章的每一块积木都加在这个模型上。
+\end{block}
+
+经济为什么会波动？\textcite{kydland1982}和\textcite{longplosser1983}给出了一个出人意料的回答：即使没有任何市场失灵，生产率的随机变化也会让产出、投资和工时一起涨落，而且涨落的大小与战后美国数据相当。这个回答今天很少有人全盘接受，但它留下的方法成了现代宏观经济学的共同语言：用最优化描述行为，用市场出清定义均衡，用校准或估计确定参数，再把模型生成的数据与真实数据比较。
+
+\section{现实经济基础}
+\subsection{年成与账本}
+中国人很早就知道经济会波动，而且有人试图找出规律。《史记·货殖列传》记载，越王勾践兵败会稽，向计然请教富国之道，计然先讲了一套周期理论：“故岁在金，穰；水，毁；木，饥；火，旱……六岁穰，六岁旱，十二岁一大饥。”这里的“岁”是岁星，也就是木星，绕天一周大约十二年。木星管不管收成，今天的天文学家和农学家都不会赞成，但这套理论的骨架相当现代：冲击来自经济之外，它先打在生产上，再由生产传到价格和生计。
+
+更现代的是接下来的对策。计然说“旱则资舟，水则资车”，大旱时该造船，发水时该备车，因为眼下的年景会过去，决策要看将来的价格。《礼记·王制》则替整个国家算账：“三年耕，必有一年之食；九年耕，必有三年之食。以三十年之通，虽有凶旱水溢，民无菜色。”三年收成吃掉三份、存下一份，储蓄率是四分之一；开支的多少不看当年的丰歉，看三十年的通盘平均。两千多年以后，Milton Friedman 把这个想法称为永久收入假说 \parencite{friedman1957}。
+
+古人的回答留下一个缺口：丰年与灾年可以怪天，机器和工厂的时代怪谁？20 世纪的主流看法是怪需求、怪货币，也怪人们犯错。经济衰退被看作机器出了故障，经济学家的任务是修理它。到了 70 年代，石油涨价、生产率减速和通胀一起到来，修理手册忽然不灵了。\textcite{kydland1982} 于是换了一种问法：假如市场运转良好，人人都打算得清楚，唯一变化的是生产率，经济会波动多少？这个问题听上去近乎抬杠，却给所有后来的理论立了一把尺子。只有先知道一台没有毛病的机器自己会抖多大，才谈得上哪些抖动需要修理。
+
+\subsection{理论要过的三关}
+尺子要对着数据用。图~\ref{fig:f01_cycle}画出美国产出、消费、投资和工时的周期部分，趋势已用 \textcite{hp1997} 滤波除去；\textcite{stockwatson1999}有更完整的记录。任何周期理论都得在这张图前过三关。头一关是消费与投资的分工：消费的波动比产出小，投资的波动是产出的四到五倍。这正是“三十年之通”的写照，收入忽高忽低，家庭让投资去承受颠簸，自己的饭桌保持平稳。第二关是工时：它与产出几乎一样易变，并且同向，景气时大家都忙，不景气时大家都闲。第三关是工资：实际工资的波动较小，与产出的相关很弱。
+
+把后两关放在一起，麻烦就来了。假如工时大幅变动只是因为家庭沿着劳动供给曲线移动，忙的时候工资就该明显上涨，除非人们对工资极为敏感，稍加一点钱就愿意大量加班。微观研究没有找到这样的人：\textcite{chetty2011}综合各类证据后，建议宏观模型把劳动供给弹性取在 0.75 左右，本书取 1。所以本章的模型会顺利通过第一关，在后两关上跌跤。跌跤的地方正是后面各章的入口，这个矛盾要到第 \ref{ch:wages} 章引入工资刚性后才得到缓解。
+%%en
+\chapter{The Real Business Cycle Model}\label{ch:rbc}
+\begin{block}
+The economy of this chapter has two kinds of decision makers. Households choose how much to consume, how much to work and how much capital to accumulate for the future. Firms choose how much labour to hire and how much capital to rent. Prices are flexible, markets are competitive and there is no money. Fluctuations come only from productivity and government purchases. Every later block is added to this model.
+\end{block}
+
+Why do economies fluctuate? \textcite{kydland1982} and \textcite{longplosser1983} gave a surprising answer. Even with no market failure of any kind, random changes in productivity make output, investment and hours rise and fall together, by amounts comparable to those in postwar US data. Few economists accept that answer in full today, but the method it introduced has become the common language of modern macroeconomics: describe behaviour by optimisation, define equilibrium by market clearing, choose parameters by calibration or estimation, and compare the data the model generates with actual data.
+
+\section{Foundations in the Real Economy}
+\subsection{Fat cows, sunspots and lottery tickets}
+The first business-cycle forecast on record was made by a prisoner. In Genesis 41 Pharaoh dreams of seven fat cows eaten by seven lean ones, and Joseph, fetched from the dungeon, reads the dream as seven years of plenty followed by seven of famine. His policy advice is as good as his forecast: store a fifth of the harvest in the good years and live on it in the bad ones. The shock comes from outside the economy, it strikes production first, and a sensible household answers by saving. Apart from the source of the forecast, a modern macroeconomist would change very little.
+
+Later writers looked for a source that could be checked. W. Stanley Jevons, one of the founders of marginal analysis, noticed that commercial crises in Britain had come about every ten and a half years, which was also the length of the sunspot cycle as astronomers then measured it, and argued that the sun drove the harvests and the harvests drove trade \parencite{jevons1878}. He has been teased for it ever since. The harvests let him down, but the architecture of his argument did not: an impulse from outside, and an economy that turns the impulse into a cycle. Half a century later the Russian statistician Eugen Slutsky removed the need for the sun. He took the winning numbers of a government lottery, added them up in moving sums, and obtained waves that looked remarkably like an index of British trade \parencite{slutzky1937}. Nobody had planned the booms and nobody had caused the slumps. Purely random shocks, once accumulated, will do.
+
+For most of the twentieth century, however, a recession was regarded as a breakdown, caused by deficient demand, bad money or plain error, and economists were expected to mend it. Then came the 1970s, when oil prices jumped, productivity growth slowed and the repair manual stopped working. \textcite{kydland1982} asked the question the other way round. Suppose that markets work well, that everybody plans sensibly, and that the only thing that changes is productivity. How much would the economy fluctuate then? It sounds like a debating trick, but it gave every later theory a yardstick. We have to know how much a sound engine vibrates before we can say which vibrations need a mechanic.
+
+\subsection{Three tests for a theory}
+A yardstick has to be held against data. Figure~\ref{fig:f01_cycle} shows the cyclical components of US output, consumption, investment and hours, once the trend has been removed with the filter of \textcite{hp1997}; \textcite{stockwatson1999} give a fuller account. Any theory of the cycle has to pass three tests in front of this picture. The first is the division of labour between consumption and investment: consumption fluctuates less than output, and investment four to five times as much. This is Joseph's granary at work. Income jumps about, and households let investment take the jolts so that their dinner table stays level. The second test is hours, which are about as volatile as output and move with it: people are busy in good times and idle in bad ones. The third is wages. Real wages fluctuate little and are only weakly correlated with output.
+
+The last two are awkward company. If large movements in hours were movements along a labour supply curve, wages would have to rise clearly in good times, unless people were so sensitive to pay that a small raise brought them in for a great deal of overtime. Micro studies have not found such people: \textcite{chetty2011}, summarising the evidence, recommend a labour supply elasticity of about 0.75 for macro models. We use 1. The model of this chapter will therefore pass the first test comfortably and stumble over the other two. Where it stumbles is where the later chapters begin, and the tension is eased only in Chapter~\ref{ch:wages}, with wage rigidity.
+%%
+\fig{1}{f01_cycle}{\zhen{美国产出与各分项的周期部分，1960 至 2019 年。对数值经 HP 滤波，平滑参数 1600。数据来源：FRED。}{Cyclical components of US output and its companions, 1960--2019. Logs, HP filter with smoothing parameter 1600. Source: FRED.}}
+
+%%zh
+\section{微观经济基础}
+\subsection{跨期选择的一般规律}
+存粮还是吃掉，造船还是等水，说到底是同一个问题：怎样把资源安排在不同的时间上。Irving Fisher 早在 20 世纪初就给出了它的一般解法。把“今天的一担米”和“明年的一担米”看成两种商品，利率就是它们的相对价格，跨期选择于是变成普通的消费者选择，最优条件也是同一条：两种商品的边际替代率等于它们的相对价格。
+
+这个条件有一种不必写拉格朗日函数就能得到的说法，叫作变分论证。设想家庭已经处在最优计划上，这时让它今天少消费一点，存起来，明天连本带利花掉，其余安排照旧。既然原计划是最优的，这个小动作带来的损失与收益必须恰好抵消，否则计划就还可以改进。今天的边际效用等于明天的边际效用乘以毛回报、再按耐心折现，这就是欧拉方程。它不依赖家庭的寿命、财富或资产种类，只要求家庭在边际上能够自由存取。这最后一个条件看似平常，本书第四部分的全部故事都从它失效的地方开始。
+
+消费平滑则来自边际效用递减。效用函数是凹的，由 Jensen 不等式，两年各吃一担米胜过一年吃两担、一年挨饿。“以三十年之通”因此不只是美德，也是凹函数的性质。
+
+\subsection{一个代表，凭什么代表大家}
+本章的模型里只有一个家庭，它替全国人民上班、消费和储蓄。这位代表的资格需要审查。经济学提供了两种证明。\textcite{gorman1953} 指出，若每个人的消费随财富变化的斜率都相同，总需求就只取决于总财富，与财富怎样分配无关，社会的行为就像一个人。\textcite{constantinides1982} 走的是另一条路：即使偏好与财富各不相同，只要市场完全，人们可以为各种风险互相保险，各家消费的边际效用就始终保持固定比例，总量仍然可以由一个虚拟的代表来描述。两种证明各有代价，前者要求穷人和富人多得一百元时多花的一样多，后者要求失业、生病都能买到足额保险。现实显然没有这么周到。在第三部分结束之前，我们先让这位代表工作，把注意力集中在其他摩擦上；第四部分再请它下台。
+
+效用函数取
+\begin{equation}
+U_0=\E_0\sum_{t=0}^{\infty}\beta^t\left(\frac{c_t^{1-\sigma}}{1-\sigma}-\chi\frac{n_t^{1+\varphi}}{1+\varphi}\right).
+\end{equation}
+三个参数各管一件事。$\beta$ 是耐心程度，决定长期利率。$1/\sigma$ 是跨期替代弹性，决定消费对利率的反应：$\sigma$ 越大，边际效用递减得越快，家庭越看重平稳，越不愿意为了一点利息推迟消费。$1/\varphi$ 是 Frisch 弹性，即边际效用不变时劳动供给对工资的弹性，前面说的“加一点钱就愿意加班”的程度就由它衡量。
+
+\subsection{企业：分光吃净的定理}
+企业的技术是规模报酬不变的 Cobb--Douglas 函数。劳动和资本都按期租用，今天雇多少人不影响明天，所以企业每期只解一个静态问题：把每种要素用到边际产出等于价格为止。若某种要素的边际产出高于价格，多用一单位就能赚钱；低于价格，少用一单位就能省钱；两边都无利可图时才会停下。
+
+规模报酬不变有一个漂亮的推论。根据欧拉定理，一次齐次的生产函数满足 $y=F_nn+F_kk$，每种要素按边际产出取酬，产品恰好分光，不多也不少。所以竞争性企业的利润为零，它只是把劳动和资本凑到一起的一个地址，企业归谁所有、有多少家、规模多大，都不影响结果。这也说明了本章模型的局限：利润既然为零，就谈不上定价，谈不上谁有权不改价格。第 \ref{ch:nk} 章要让企业有事可做，第一步就是让它有利润。至于选用 Cobb--Douglas，理由是它使劳动与资本的收入份额成为常数，而这两个份额在许多国家的长期数据中大致稳定。
+
+\subsection{看不见的手与看得见的结论}
+把这些家庭和企业放进竞争性市场，福利经济学第一定理立即适用：没有外部性，没有垄断，市场完全，均衡就是帕累托最优的。这条定理在静态教科书里常常像一句祝词，放到这里却有了锋利的含义。模型中的衰退同繁荣一样，都是社会在给定技术下能做出的最好安排；生产率低的时候少干活、少投资，正如农人在雨天不下地。由此得出的政策建议是什么也不要做。许多人不喜欢这个结论，而不喜欢的正确方式，是指出它的哪一个前提不成立。本书后面十一章做的就是这件事。
+
+\section{建模}
+\subsection{家庭}
+家庭拥有资本并租给企业。每期预算约束与资本积累方程为
+%%en
+\section{Microeconomic Foundations}
+\subsection{The general law of choice over time}
+To fill the granary or to empty it is one instance of a general problem, that of allocating resources over time, and Irving Fisher gave its general solution early in the twentieth century. Treat a bushel of wheat today and a bushel next year as two different goods. The interest rate is then their relative price, choice over time is ordinary consumer choice, and the condition for an optimum is the ordinary one: the marginal rate of substitution between the two goods equals their relative price.
+
+The same condition can be reached without a Lagrangian, by a variational argument. Suppose the household is already following its best plan. Let it consume slightly less today, save the difference, spend it with interest tomorrow and leave everything else unchanged. Since the plan was optimal, the loss and the gain from this small detour must cancel exactly; otherwise the plan could have been improved. Marginal utility today equals marginal utility tomorrow times the gross return, discounted for impatience. That is the Euler equation. It does not depend on how long the household lives, how rich it is or what assets it holds. It requires only that the household can save or borrow freely at the margin. The requirement sounds harmless, and the whole of Part IV starts from the places where it fails.
+
+Consumption smoothing comes from diminishing marginal utility. The utility function is concave, so by Jensen's inequality a loaf in each of two years is better than two loaves in one year and none in the other. Joseph's advice was prudent, and it was also a property of concave functions.
+
+\subsection{By what right does one household represent us all?}
+The model contains a single household, which works, consumes and saves on behalf of the nation. Its credentials deserve an inspection, and economics offers two kinds. \textcite{gorman1953} showed that if everybody's consumption rises with wealth at the same rate, aggregate demand depends on aggregate wealth alone, however that wealth is distributed, and society behaves like one person. \textcite{constantinides1982} took another route. Even if tastes and fortunes differ, complete markets let people insure one another against every risk; their marginal utilities then stay in fixed proportion, and a fictitious representative still describes the totals. Each credential has its price. The first requires that rich and poor spend the same share of an extra hundred dollars, the second that one can buy full cover against losing a job or falling ill. The world is not so accommodating. Until the end of Part III we let the representative stay in office, so as to concentrate on other frictions. Part IV holds the election.
+
+Preferences are
+\begin{equation}
+U_0=\E_0\sum_{t=0}^{\infty}\beta^t\left(\frac{c_t^{1-\sigma}}{1-\sigma}-\chi\frac{n_t^{1+\varphi}}{1+\varphi}\right).
+\end{equation}
+Three parameters each do one job. Patience, $\beta$, determines the long-run interest rate. The elasticity of intertemporal substitution, $1/\sigma$, determines how consumption responds to the interest rate: the larger is $\sigma$, the faster marginal utility falls, the more the household values stability and the less it is tempted by interest to postpone consumption. The Frisch elasticity, $1/\varphi$, is the elasticity of labour supply to the wage holding marginal utility fixed. It measures the willingness, mentioned above, to do overtime for a small raise.
+
+\subsection{The firm, and a theorem about dividing the cake}
+Technology is a constant-returns Cobb--Douglas function. Labour and capital are both rented period by period, and hiring today has no bearing on tomorrow, so the firm solves a static problem every period: it uses each input until its marginal product equals its price. If the marginal product is above the price, one more unit makes money; if it is below, one unit less saves money. The firm stops when neither pays.
+
+Constant returns have a tidy implication. By Euler's theorem a production function that is homogeneous of degree one satisfies $y=F_nn+F_kk$: when each input is paid its marginal product, the cake is divided exactly, with no crumbs left and nobody short. A competitive firm therefore makes no profit. It is little more than an address at which labour and capital meet, and who owns it, how many of them there are and how large they are make no difference. This also marks a limit of the model. Without profit there is no pricing decision, and no one with the power to leave a price unchanged. When Chapter~\ref{ch:nk} wants firms to do something interesting, the first step will be to give them profits. As for the Cobb--Douglas form, its attraction is that the income shares of labour and capital are constant, and over long periods they are roughly stable in many countries.
+
+\subsection{The invisible hand and a very visible conclusion}
+Put these households and firms into competitive markets and the first welfare theorem applies at once: with no externalities, no monopoly and complete markets, the equilibrium is Pareto optimal. In static textbooks the theorem can sound like a toast. Here it has teeth. In this model a recession, like a boom, is the best that society can do with the technology it has; working and investing less when productivity is low is what a farmer does when it rains. The policy advice that follows is to do nothing. Many people dislike this conclusion, and the right way to dislike it is to say which of its premises is false. The next eleven chapters do exactly that.
+
+\section{Setting Up the Model}
+\subsection{Households}
+Households own the capital stock and rent it to firms. The budget constraint and the accumulation equation are
+%%
+\begin{align}
+c_t+x_t+t_t&=w_tn_t+r^k_tk_{t-1},\\
+k_t&=(1-\delta)k_{t-1}+x_t,\label{eq:rbc_k}
+\end{align}
+%%zh
+其中 $x_t$ 是投资，$r^k_t$ 是资本租金，$t_t$ 是用来支付政府购买的一次性税。家庭选择 $\{c_t,n_t,x_t,k_t\}$ 使 $U_0$ 最大。
+
+\subsection{企业}
+%%en
+where $x_t$ is investment, $r^k_t$ the rental rate and $t_t$ a lump-sum tax that pays for government purchases. The household chooses $\{c_t,n_t,x_t,k_t\}$ to maximise $U_0$.
+
+\subsection{Firms}
+%%
+\begin{equation}
+\max_{n_t,k_{t-1}}\; y_t-w_tn_t-r^k_tk_{t-1},\qquad y_t=e^{a_t}k_{t-1}^{\alpha}n_t^{1-\alpha}.
+\end{equation}
+%%zh
+\subsection{外生过程}
+生产率与政府购买都服从一阶自回归，且向各自的稳态回归：
+%%en
+\subsection{Exogenous processes}
+Productivity and government purchases follow first-order autoregressions around their steady states:
+%%
+\begin{equation}
+a_t=\rho_aa_{t-1}+\varepsilon_{a,t},\qquad \log(g_t/g)=\rho_g\log(g_{t-1}/g)+\varepsilon_{g,t}.
+\end{equation}
+%%zh
+\subsection{均衡}
+均衡是一组数量与价格，它同时做到三件事：给定价格，家庭和企业都作了最优选择；在这些选择之下，劳动与资本市场出清；商品市场也出清，$y_t=c_t+x_t+g_t$。没有谁指挥谁，价格是唯一的信使。
+
+\section{推导}
+\subsection{家庭的一阶条件}
+把 \eqref{eq:rbc_k} 代入预算约束，设乘子为 $\beta^t\lambda_t$，拉格朗日函数为
+%%en
+\subsection{Equilibrium}
+An equilibrium is a set of quantities and prices that does three things at once. Given prices, households and firms choose optimally; given those choices, the markets for labour and capital clear; and the goods market clears as well, $y_t=c_t+x_t+g_t$. Nobody gives orders, and prices are the only messengers.
+
+\section{Derivation}
+\subsection{First-order conditions of the household}
+Substitute \eqref{eq:rbc_k} into the budget constraint and let the multiplier be $\beta^t\lambda_t$. The Lagrangian is
+%%
+\begin{equation*}
+\mathcal{L}=\E_0\sum_{t}\beta^t\left\{\frac{c_t^{1-\sigma}}{1-\sigma}-\chi\frac{n_t^{1+\varphi}}{1+\varphi}+\lambda_t\left[w_tn_t+(r^k_t+1-\delta)k_{t-1}-t_t-c_t-k_t\right]\right\}.
+\end{equation*}
+%%zh
+乘子 $\lambda_t$ 是一单位收入在 $t$ 期的边际价值。分别对 $c_t$、$n_t$、$k_t$ 求导。注意 $k_t$ 出现两次，一次在 $t$ 期的支出中，一次在 $t+1$ 期的收入中，跨期选择的全部内容就藏在这两次露面里：
+%%en
+The multiplier $\lambda_t$ is the marginal value of a unit of income at date $t$. Differentiate with respect to $c_t$, $n_t$ and $k_t$. Note that $k_t$ appears twice, once as spending at $t$ and once as income at $t+1$; everything about choice over time is contained in these two appearances:
+%%
+\begin{align}
+\lambda_t&=c_t^{-\sigma},\label{eq:rbc_lam}\\
+\chi n_t^{\varphi}&=\lambda_tw_t,\label{eq:rbc_n}\\
+\lambda_t&=\beta\,\E_t\,\lambda_{t+1}\left(r^k_{t+1}+1-\delta\right).\label{eq:rbc_euler}
+\end{align}
+%%zh
+第一式说，钱的价值就是它能买到的最后一口消费的价值。第二式说，多工作一小时的辛苦等于这小时工资的价值。第三式就是前面用变分论证得到的欧拉方程，回报由租金和折旧后剩下的资本两部分组成。
+
+最优还要求横截性条件 $\lim_{t\to\infty}\beta^t\E_0\lambda_tk_t=0$，它排除了永远积累而从不消费的路径。这个条件专治守财奴：临终时床下的银子若还有价值，说明早该花掉一些。用扰动法求解时，只取平稳解就自动满足这一条件。
+
+再定义实际无风险利率 $R^r_t$，它是一张下期支付一单位消费品的债券的毛回报，满足 $1=\beta\E_t(\lambda_{t+1}/\lambda_t)R^r_t$。
+
+\subsection{企业的一阶条件}
+%%en
+The first says that money is worth the last morsel of consumption it buys. The second says that the toil of one more hour equals the value of that hour's wage. The third is the Euler equation reached above by the variational argument, with a return made up of the rental income and the capital that is left after depreciation.
+
+Optimality also requires the transversality condition $\lim_{t\to\infty}\beta^t\E_0\lambda_tk_t=0$, which rules out accumulating for ever without consuming. It is the condition Ebenezer Scrooge violated until Christmas morning: if the strongbox is still worth something at the end, some of it should have been spent earlier. With perturbation methods, choosing the stationary solution takes care of it.
+
+We also define the real risk-free rate $R^r_t$, the gross return on a bond that pays one unit of consumption next period. It satisfies $1=\beta\E_t(\lambda_{t+1}/\lambda_t)R^r_t$.
+
+\subsection{First-order conditions of the firm}
+%%
+\begin{equation}
+w_t=(1-\alpha)\frac{y_t}{n_t},\qquad r^k_t=\alpha\frac{y_t}{k_{t-1}}.\label{eq:rbc_firm}
+\end{equation}
+%%zh
+\subsection{稳态}\label{sec:rbc_ss}
+在稳态中所有变量不变。由 \eqref{eq:rbc_euler}，$r^k=1/\beta-1+\delta$：长期利率由耐心程度决定，与技术无关。再先进的技术也不能让利率长期高于人们的不耐烦，因为利率一高，家庭就会继续积累，直到资本多得把回报压回来。知道了 $r^k$，由 \eqref{eq:rbc_firm} 得到资本产出比 $k/y=\alpha/r^k$。其余各量依次为
+%%en
+\subsection{Steady state}\label{sec:rbc_ss}
+In steady state nothing changes. From \eqref{eq:rbc_euler}, $r^k=1/\beta-1+\delta$: the long-run interest rate is set by patience and does not depend on technology. However good the technology, it cannot keep the interest rate above people's impatience for long, because a high rate makes households go on accumulating until there is so much capital that the return has fallen back. Given $r^k$, \eqref{eq:rbc_firm} yields the capital--output ratio $k/y=\alpha/r^k$. The rest follows in order:
+%%
+\begin{equation}
+k=n\left(\frac{\alpha}{r^k}\right)^{\frac{1}{1-\alpha}},\quad y=k^{\alpha}n^{1-\alpha},\quad x=\delta k,\quad c=y-x-g,\quad w=(1-\alpha)\frac{y}{n}.
+\end{equation}
+%%zh
+实际操作时，常常先规定稳态工时 $n=0.3$，再由 \eqref{eq:rbc_n} 反推 $\chi$。这样做不损失什么：$\chi$ 本来就没有直接的经验对应物，没有人能说清自己讨厌上班的系数是多少，而人们大约把可支配时间的三成用于工作是可以观察到的。
+
+\subsection{对数线性化}
+在稳态附近，把每个方程取对数后作一阶展开。以欧拉方程为例，
+%%en
+In practice we fix steady-state hours at $n=0.3$ and back out $\chi$ from \eqref{eq:rbc_n}. Nothing is lost. $\chi$ has no direct empirical counterpart, since few people can state the coefficient of their dislike of Mondays, whereas the share of time spent working, about three tenths, can be observed.
+
+\subsection{Log-linearisation}
+Take logs of each equation and expand to first order around the steady state. The Euler equation becomes
+%%
+\begin{equation}
+\hat{c}_t=\E_t\hat{c}_{t+1}-\frac{1}{\sigma}\E_t\hat{r}_{t+1},\qquad \hat{r}_{t+1}=\beta\,r^k\,\hat{r}^k_{t+1}.\label{eq:rbc_loglin}
+\end{equation}
+%%zh
+向前迭代得到 $\hat{c}_t=-\frac{1}{\sigma}\E_t\sum_{j\ge1}\hat{r}_{t+j}$：今天的消费取决于未来全部实际利率之和，而且明年的利率与二十年后的利率分量一样重。家庭看得这样远，是代表性家庭模型的标志，也是它后来惹上麻烦的原因。这一性质贯穿全书，第 \ref{ch:thank} 章会看到它在收入风险下怎样改变。
+
+线性化以后，模型是一个含期望的线性差分方程组。只有一个状态变量由过去决定，即资本；消费可以自由跳动。解的存在与唯一就取决于这两类变量的较量：每一个大于一的特征根都会把经济推向爆炸，需要一个能自由跳动的变量及时跳到平稳路径上去化解它。\textcite{bk1980} 的条件因此要求大于一的特征根个数恰好等于可跳动变量的个数。根多了，变量不够用，平稳解不存在；根少了，变量有得选，解不唯一。Dynare 的 \file{check} 命令报告这一结果。附录 A 给出推导。
+
+\section{经济含义}
+\subsection{生产率上升以后发生了什么}
+图~\ref{fig:f01_irf}是生产率上升 0.7\% 后的响应。产出立即上升 0.77\%，其中 0.7 个百分点来自生产率本身，其余来自工时。消费只上升 0.28\%，此后继续上升，约三年后达到 0.34\% 的峰值。投资上升 2.6\%。
+%%en
+Iterating forward gives $\hat{c}_t=-\frac{1}{\sigma}\E_t\sum_{j\ge1}\hat{r}_{t+j}$: consumption today depends on the sum of all future real interest rates, and the rate twenty years from now weighs as much as next year's. Such far-sightedness is the hallmark of the representative household and the source of its later troubles. The property runs through the whole book, and Chapter~\ref{ch:thank} shows how income risk changes it.
+
+After linearisation the model is a system of linear difference equations with expectations. One variable, capital, is given by the past; consumption is free to jump. Whether a solution exists, and whether there is only one, depends on how these two kinds of variable are matched. Every eigenvalue larger than one pushes the economy towards an explosion, and a variable that can jump is needed to defuse it by landing on the stationary path. The condition of \textcite{bk1980} is therefore that the number of eigenvalues larger than one equals the number of jumping variables. With too many such eigenvalues there are not enough variables to go round and no stationary solution exists; with too few, the variables have a choice and the solution is not unique. Dynare's \file{check} command reports the result, and Appendix A gives the derivation.
+
+\section{Economic Interpretation}
+\subsection{What happens after productivity rises}
+Figure~\ref{fig:f01_irf} shows the responses to a 0.7\% rise in productivity. Output rises at once by 0.77\%, of which 0.7 points is productivity itself and the rest is hours. Consumption rises by only 0.28\% and then keeps rising, to a peak of 0.34\% after about three years. Investment rises by 2.6\%.
+%%
+\fig{1}{f01_irf}{\zhen{RBC 模型：生产率上升一个标准差（0.7\%）后的响应}{RBC model: responses to a one-standard-deviation (0.7\%) rise in productivity}}
+%%zh
+读这张图，不妨把家庭想成遇上丰年的农户。它知道好年景会过去，于是把增加的收入大部分存起来，这就是\keyterm{消费平滑}。在封闭经济里，存粮只能变成资本，所以投资成了收入波动的蓄水池，涨落远大于消费。与此同时，生产率提高使资本的边际产出上升，利率随之上升，等于市场出价请家庭晚一点消费。这是\keyterm{跨期替代}，它使消费不是一步到顶，而是先低后高，慢慢爬上去。
+
+工时的变化则是两股力量拔河的结果。工资上升使闲暇变贵，家庭想趁价钱好多干一点，这是替代效应；收入增加又使家庭觉得不必那么拼命，这是收入效应。冲击刚发生时，好工资摆在眼前，财富还没有积累起来，替代效应占优，工时上升。几个季度后，资本增加、消费升高，家庭渐渐有了底气，收入效应占优，工时降到稳态以下。丰年抢收、收完歇冬，说的也是这个道理。
+
+\begin{insight}
+资本存量在冲击当期几乎不动，却决定了响应的形状。产出的持久性主要来自生产率本身，不是来自模型内部的传导。换句话说，这台机器不大会自己摇晃，外面怎样推，它就怎样动。模型的内部传导很弱，这是 RBC 模型受到的主要批评之一，也是第 \ref{ch:frictions} 章的出发点。
+\end{insight}
+
+\subsection{模型与数据的比较}
+现在请模型去过前面的三关。表~\ref{tab:rbc}比较模型与美国数据的二阶矩。模型产出的标准差约为数据的七成。第一关顺利通过：投资比产出易变，消费比产出平稳，排序完全正确。后两关如预料的那样失守：工时的相对波动只有 0.20，而数据为 1.26；工资与产出几乎完全相关，而数据中的相关系数只有 0.17。模型里的工人对工资不够敏感，工资只好代替工时去承担全部调整。
+%%en
+It helps to picture the household as a farmer in a good year. The farmer knows that good years pass and saves most of the extra income, which is \keyterm{consumption smoothing}. In a closed economy the full barn can only take the form of capital, so investment becomes the reservoir for swings in income and moves far more than consumption. At the same time higher productivity raises the marginal product of capital and with it the interest rate, as if the market were offering the household a premium for eating later. This is \keyterm{intertemporal substitution}, and it is why consumption does not jump straight to its peak but starts low and climbs.
+
+Hours are the outcome of a tug of war. Higher wages make leisure more expensive, and the household wants to work while the pay is good: the substitution effect. Higher income makes it feel that it need not work so hard: the income effect. On impact the good wage is there while the extra wealth has yet to accumulate, so the substitution effect wins and hours rise. A few quarters later capital and consumption are higher, the household has something to fall back on, the income effect wins and hours drop below their steady state. Farmers will recognise the pattern. They make hay while the sun shines and mend fences afterwards.
+
+\begin{insight}
+The capital stock hardly moves on impact, yet it shapes the whole response. The persistence of output comes mostly from productivity itself and not from propagation inside the model. The machine has little sway of its own; it moves as it is pushed. Weak internal propagation is one of the main criticisms of the RBC model, and it is where Chapter~\ref{ch:frictions} starts.
+\end{insight}
+
+\subsection{The model and the data}
+Now let the model sit its three tests. Table~\ref{tab:rbc} compares second moments in the model and in US data. The standard deviation of output in the model is about 70\% of that in the data. The first test is passed: investment is more volatile than output and consumption is smoother, exactly in the right order. The other two are failed, as expected. The relative volatility of hours is only 0.20, against 1.26 in the data, and wages are almost perfectly correlated with output, against a correlation of 0.17. Workers in the model are not very sensitive to pay, so wages have to do the adjusting that hours do in the world.
+%%
+\begin{table}[htbp]\centering\small
+\caption{\zhen{周期波动的二阶矩：数据与模型}{Business-cycle moments: data and model}}\label{tab:rbc}
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{\zhen{相对产出的标准差}{Std.\ dev.\ relative to output}} & \multicolumn{2}{c}{\zhen{与产出的相关系数}{Correlation with output}}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+& \zhen{数据}{Data} & \zhen{模型}{Model} & \zhen{数据}{Data} & \zhen{模型}{Model}\\
+\midrule
+\zhen{产出（标准差，\%）}{Output (std.\ dev., \%)} & 1.43 & 1.01 & 1 & 1\\
+\zhen{消费}{Consumption} & 0.81 & 0.39 & 0.87 & 0.93\\
+\zhen{投资}{Investment} & 4.51 & 3.43 & 0.90 & 0.97\\
+\zhen{工时}{Hours} & 1.26 & 0.20 & 0.86 & 0.69\\
+\zhen{实际工资}{Real wage} & 0.67 & 0.87 & 0.17 & 0.99\\
+\bottomrule
+\end{tabular}
+\figsource{\zhen{数据为美国 1960 至 2019 年季度序列，模型含生产率与政府购买冲击；两者都经 HP 滤波（1600）。}{US quarterly data, 1960--2019; the model has productivity and government purchase shocks. Both HP filtered (1600).}}
+\end{table}
+%%zh
+补救的办法有几种。\textcite{hansen1985} 让人们只能在“上全班”和“不上班”之间选择，个人的弹性再小，总工时也能大起大落。\textcite{gali1999} 的质疑则更根本：在他的估计中，正的技术冲击之后工时是下降的，方向就与本章相反。第 \ref{ch:nk} 章的粘性价格模型恰好给出这种响应。
+
+\subsection{政府购买的作用}
+模型中的政府购买由一次性税支付，对家庭来说是纯粹的收入损失。家庭变穷了，于是减少消费、增加工作。产出上升，但上升的幅度小于政府购买的增加，乘数为 0.29。这里的政府开支之所以能增加产出，竟是因为它让大家觉得日子紧了，不得不多干活。这种通过劳动供给起作用的机制与凯恩斯式的需求机制完全不同，第 \ref{ch:fiscal} 章会再作比较。
+
+\section{完整模型}
+十一个内生变量 $\{y,c,x,n,k,w,r^k,R^r,\lambda,a,g\}$ 对应表~\ref{tab:rbc_eq}中的十一方程，未知数与方程一样多，模型才解得出来。这张表就是后面各章的地基：每加一块积木，就是改动其中几行，再添上几行。为了让书与代码对得上，以后每一章都把全部方程重新列一遍，旧的也不省略。表的次序就是代码中 \file{model} 块的次序，行首的编号就是代码里那个方程后面注释的编号。一手拿表，一手拿代码，逐行对过去，这是读懂一个模型最笨也最可靠的办法。
+%%en
+There are several remedies. In \textcite{hansen1985} people can only work a full shift or not at all, so total hours swing widely however small each person's elasticity. The objection of \textcite{gali1999} goes deeper: in his estimates hours \emph{fall} after a positive technology shock, the opposite of what happens here. The sticky-price model of Chapter~\ref{ch:nk} delivers exactly that response.
+
+\subsection{Government purchases}
+Government purchases are paid for by lump-sum taxes, so to households they are simply lost income. Households are poorer, consume less and work more. Output rises, but by less than purchases do: the multiplier is 0.29. Public spending raises output here because it makes everybody feel the pinch and work harder, which is not how its advocates usually put it. The mechanism works through labour supply and is quite different from a Keynesian demand mechanism. Chapter~\ref{ch:fiscal} returns to the comparison.
+
+\section{The Complete Model}
+The eleven endogenous variables $\{y,c,x,n,k,w,r^k,R^r,\lambda,a,g\}$ match the eleven equations in Table~\ref{tab:rbc_eq}; a model can be solved only when it has as many equations as unknowns. The table is the foundation for everything that follows: adding a block means changing a few of its rows and appending a few more. So that the book and the code can be laid side by side, every later chapter prints all of its equations again, the old ones included. The order of the table is the order of the \file{model} block, and the number at the start of each row is the number in the comment beside that equation in the code. Going down the two together, row by row, is the dullest way of understanding a model and the most reliable.
+%%
+\begin{eqtable}{\zhen{第 1 章的完整模型}{The complete model of Chapter 1}}{tab:rbc_eq}
+\eqgroup{\zhen{家庭}{Households}}
+ & \zhen{边际效用}{Marginal utility} & $\lambda_t=c_t^{-\sigma}$\\*
+ & \zhen{劳动供给}{Labour supply} & $\chi n_t^{\varphi}=\lambda_tw_t$\\*
+ & \zhen{资本的欧拉方程}{Euler equation for capital} & $\lambda_t=\beta\E_t\lambda_{t+1}(r^k_{t+1}+1-\delta)$\\
+ & \zhen{实际利率}{Real interest rate} & $1=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}R^r_t$\\
+\eqgroup{\zhen{企业}{Firms}}
+ & \zhen{生产函数}{Production function} & $y_t=e^{a_t}k_{t-1}^{\alpha}n_t^{1-\alpha}$\\
+ & \zhen{劳动需求}{Labour demand} & $w_t=(1-\alpha)y_t/n_t$\\
+ & \zhen{资本需求}{Capital demand} & $r^k_t=\alpha y_t/k_{t-1}$\\
+\eqgroup{\zhen{资本积累与资源约束}{Capital accumulation and the resource constraint}}
+ & \zhen{资本积累}{Capital accumulation} & $k_t=(1-\delta)k_{t-1}+x_t$\\
+ & \zhen{资源约束}{Resource constraint} & $y_t=c_t+x_t+g_t$\\*
+\eqgroup{\zhen{外生过程}{Exogenous processes}}
+ & \zhen{生产率}{Productivity} & $a_t=\rho_aa_{t-1}+\varepsilon_{a,t}$\\*
+ & \zhen{政府购买}{Government purchases} & $\log(g_t/g)=\rho_g\log(g_{t-1}/g)+\varepsilon_{g,t}$\\
+\end{eqtable}
+\eqnote{\zhen{$\E_t$ 是根据第 $t$ 期所知形成的预期。代码不写这个符号，凡带 \file{(+1)} 的项，Dynare 自动取期望。}{$\E_t$ is the expectation formed with what is known in period $t$. The code has no symbol for it: Dynare takes the expectation of any term with \file{(+1)}.}}
+\begin{table}[htbp]\centering\small
+\caption{\zhen{第 1 章的参数}{Parameters of Chapter 1}}\label{tab:rbc_par}
+\begin{tabularx}{\textwidth}{@{}lr>{\raggedright\arraybackslash}X@{}}
+\toprule
+$\beta$ & 0.99 & \zhen{年实际利率约 4\%}{annual real interest rate of about 4\%}\\
+$\sigma$ & 2 & \zhen{跨期替代弹性 0.5}{elasticity of intertemporal substitution of 0.5}\\
+$\varphi$ & 1 & \zhen{Frisch 弹性 1}{Frisch elasticity of 1}\\
+$\alpha$ & 0.33 & \zhen{资本收入份额}{capital share of income}\\
+$\delta$ & 0.025 & \zhen{年折旧率约 10\%}{annual depreciation of about 10\%}\\
+$n$ & 0.3 & \zhen{工作时间占可支配时间的比重}{share of time spent working}\\
+$g/y$ & 0.2 & \zhen{政府购买占产出的比重}{government purchases over output}\\
+$\rho_a,\ \rho_g$ & 0.95, 0.90 & \zhen{冲击的持久性}{persistence of the shocks}\\
+$\sigma_a,\ \sigma_g$ & 0.007, 0.01 & \zhen{冲击的标准差}{standard deviations of the shocks}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%%zh
+\codesection{Dynare 代码}
+Dynare 的 \file{model} 块几乎照抄表~\ref{tab:rbc_eq}：\file{(+1)} 表示下一期，\file{(-1)} 表示上一期。每个方程上方的 \file{name} 是它的名称，后面注释中的编号与表中相同。Dynare 内部也这样编号：在 \file{steady} 之前加一行 \file{resid}，它就逐个列出各方程的残差，稳态错在哪一行，一看便知。\file{steady\_state\_model} 块按第 \ref{sec:rbc_ss} 节的次序写出稳态。末尾的 \file{@\#ifndef CASE} 让案例文件可以引用本文件而不重复求解。代码中的注释形式 \file{lam} 对应 $\lambda_t$，\file{rr} 对应 $R^r_t$；全书变量名的对照见附录 \ref{app:notation}。
+%%en
+\codesection{Dynare Code}
+Dynare's \file{model} block is almost a copy of Table~\ref{tab:rbc_eq}: \file{(+1)} is the value of the next period and \file{(-1)} last period's value. The \file{name} above each equation says what it is, and the number in the comment is its number in the table. Dynare counts in the same way: put the line \file{resid} before \file{steady} and it lists the residual of every equation by number, so that a mistake in the steady state can be traced to its row. The \file{steady\_state\_model} block writes the steady state in the order of Section~\ref{sec:rbc_ss}. The \file{@\#ifndef CASE} at the end lets the case files include this file without solving it again. In the code \file{lam} is $\lambda_t$ and \file{rr} is $R^r_t$; Appendix~\ref{app:notation} has the names of all variables.
+%%
+\codefile{ch01_rbc.mod}
+
+%%zh
+\section{现实案例：日本“失去的十年”}
+\subsection{背景}
+1991 年资产价格泡沫破裂后，日本经历了长期停滞。1983 至 1991 年，劳动年龄人口的人均产出每年增长 3.7\%；1991 至 2000 年降到每年 1.1\%。常见的解释是银行坏账使企业得不到贷款，听上去顺理成章：泡沫是银行吹大的，后果自然也该由银行负责。\textcite{hayashi2002} 提出另一种解释：停滞主要来自生产率增速的下降和法定工时的缩短，一个没有金融摩擦的增长模型就能说明大部分事实。这是检验本章模型的好题目，因为模型里既没有银行，也没有泡沫。
+%%en
+\section{Case Study: Japan's Lost Decade}
+\subsection{Background}
+After the asset price bubble burst in 1991, Japan went through a long stagnation. Output per working-age person grew by 3.7\% a year in 1983--1991 and by 1.1\% a year in 1991--2000. A common explanation is that bad loans left banks unable to lend, and it sounds natural enough: the banks had inflated the bubble, so the banks should take the blame. \textcite{hayashi2002} proposed another: the stagnation came mainly from slower productivity growth and a shorter legal working week, and a growth model without financial frictions can account for most of the facts. That makes it a good examination question for this chapter, whose model has neither banks nor bubbles.
+%%
+
+%%zh
+\subsection{增长核算}
+把生产函数改写成 $y_t/N_t=z_t\,(k_t/y_t)^{\alpha/(1-\alpha)}\,h_t$，其中 $z_t=A_t^{1/(1-\alpha)}$，$h_t$ 是人均工时。取 $\alpha=0.36$，用佩恩表（\cite{pwt2015}）的产出、资本、就业与工时，以及世界银行的 15 至 64 岁人口，得到表~\ref{tab:japan}。生产率增速由 4.4\% 降到 0.8\%，是人均产出减速的主要来源。资本产出比在九十年代上升，说明投资没有随生产率一起停下来，这与“企业借不到钱”的说法不大一致。
+%%en
+\subsection{Growth accounting}
+Rewrite the production function as $y_t/N_t=z_t\,(k_t/y_t)^{\alpha/(1-\alpha)}\,h_t$, where $z_t=A_t^{1/(1-\alpha)}$ and $h_t$ is hours per working-age person. With $\alpha=0.36$, output, capital, employment and hours from the Penn World Table (\cite{pwt2015}) and the population aged 15--64 from the World Bank give Table~\ref{tab:japan}. Productivity growth fell from 4.4\% to 0.8\% and accounts for most of the slowdown. The capital--output ratio rose in the 1990s: investment did not stop when productivity did, which sits uneasily with the view that firms could not borrow.
+%%
+\begin{table}[htbp]\centering\small
+\caption{\zhen{日本人均产出的增长核算（年均，\%）}{Growth accounting for Japan (annual averages, \%)}}\label{tab:japan}
+\begin{tabular}{lcccc}
+\toprule
+& \zhen{人均产出}{Output per adult} & \zhen{生产率 $z$}{Productivity $z$} & \zhen{资本产出比}{Capital--output ratio} & \zhen{人均工时}{Hours per adult}\\
+\midrule
+1983--1991 & 3.66 & 4.36 & 0.14 & $-0.83$\\
+1991--2000 & 1.06 & 0.75 & 1.24 & $-0.93$\\
+\bottomrule
+\end{tabular}
+\figsource{\zhen{数据来源：佩恩表（FRED）与世界银行，作者计算。}{Sources: Penn World Table (via FRED) and World Bank; author's calculations.}}
+\end{table}
+%%zh
+\subsection{模型实验}
+案例使用年度模型，效用取对数形式，参数沿用 \textcite{hayashi2002}：$\alpha=0.36$，$\beta=0.976$，$\delta=0.089$。各变量除以劳动年龄人口和 $z_t$ 以后，模型是平稳的，资本积累方程变成
+%%en
+\subsection{The experiment}
+The case uses an annual model with log utility and the parameters of \textcite{hayashi2002}: $\alpha=0.36$, $\beta=0.976$ and $\delta=0.089$. Divided by working-age population and $z_t$, the model is stationary, and the accumulation equation becomes
+%%
+\begin{equation}
+\tilde{k}_t=\frac{(1-\delta)\,\tilde{k}_{t-1}}{\gamma_{z,t}\gamma_{N,t}}+\tilde{x}_t,
+\end{equation}
+%%zh
+其中 $\gamma_{z,t}$ 与 $\gamma_{N,t}$ 是效率与人口的增长因子。经济在 1991 年处于八十年代增速对应的平衡增长路径上。1992 年起，家庭得知今后各年的实际增速；2000 年以后假定效率每年增长 1.2\%，人口每年减少 0.7\%。求解时假定完美预见：除 1992 年的意外外，此后不再有意外。
+
+第二个方案再加入每人工时的缩短。1988 年施行的修订劳动基准法逐步把法定周工时由 48 小时降到 40 小时，每个就业者的年工时在 1991 至 2000 年间下降 7.8\%。模型把每人工时作为外生变量，由家庭选择就业。
+\fig{1}{f01_japan}{日本 1991 至 2000 年：数据与模型。数据来源：佩恩表（FRED）与世界银行。}
+\subsection{结果}
+只有生产率减速时，模型预测 2000 年的人均产出为 1991 年的 113.8\%，数据为 110.0\%；资本产出比上升到 119，数据为 122。模型没有任何金融摩擦，却给出了停滞和资本产出比上升的组合。不过它低估了工时的下降，只有 3.6\%，而数据为 8.0\%。加入工时缩短以后，模型的产出为 106.1\%，工时下降 11.7\%，又过了头。数据落在两个方案之间，前一个方案的日本人太勤快，后一个又太清闲。
+
+\subsection{怎样看待这个回答}
+这个案例说明了 RBC 模型的用途，也说明了它的边界。它把问题从“为什么停滞”变成“生产率为什么减速”，后一个问题模型本身不能回答。这不算逃避，医生把“浑身难受”缩小为“肝有问题”，也是进展。沿着新问题追下去，银行可能又会回来：坏账使僵尸企业继续占用资源，正可能是生产率减速的原因之一，那样的话金融因素仍然重要，只是作用渠道不是投资不足。\textcite{ckm2007} 把这种用模型缺口归因的方法系统化，先问偏差出在哪个方程，再问什么摩擦会造成那样的偏差。读结果时还要记得完美预见的分量：它意味着家庭在 1992 年就知道整个九十年代的生产率，而当时的日本并没有人把那十年叫作“失去的十年”。这个假定显然过强，习题 1.5 要求放松它。
+
+\codefile{ch01_japan.mod}
+
+\section{小结}
+RBC 模型由两个最优化问题和市场出清组成。它说明，消费平滑与跨期替代足以产生投资大、消费小的波动排序；计然和《王制》的作者若看到图~\ref{fig:f01_irf}，大概不会惊讶。它的毛病也同样清楚：内部传导弱，工时波动过小，工资过于顺周期，而且货币政策在其中没有位置。下一章先处理传导问题。
+
+\begin{exercises}
+\item 设 $\sigma=1$、$\delta=1$、$g=0$。猜测 $k_t=sy_t$，证明 $s=\alpha\beta$，且工时为常数。这个特例为什么没有工时波动？
+\item 把 $\varphi$ 改为 0.25 和 4，比较工时与工资的相对标准差。要使工时的相对标准差达到 1，需要多大的 Frisch 弹性？它与微观证据相容吗？
+\item 把 $\rho_a$ 由 0.95 改为 0.99 和 0.5，画出消费与投资在冲击当期的响应。用永久收入的观点解释差别。
+\item 计算政府购买乘数在 $\rho_g=0.5$、0.9、0.99 时的值，说明为什么乘数随持久性上升。
+\item 修改 \file{ch01\_japan.mod}，让家庭在 1992 年以为增速只降低一年，1995 年才认识到减速是长期的。这会怎样改变投资与资本产出比的路径？（提示：使用 Dynare 的 \file{perfect\_foresight\_with\_expectation\_errors\_setup}。）
+\end{exercises}
+
+\further
+\textcite{kpr1988} 系统推导了与平衡增长相容的偏好与线性化方法。\textcite{solow1957} 是增长核算的起点。\textcite{lucas1976} 说明了为什么政策分析需要建立在偏好和技术之上。附录第 \ref{sec:x_gro} 节说明怎样给模型加上增长趋势。
+%%en
+where $\gamma_{z,t}$ and $\gamma_{N,t}$ are the growth factors of efficiency and population. In 1991 the economy is on the balanced growth path implied by the growth rates of the 1980s. In 1992 households learn the actual growth rates of all later years; after 2000 efficiency is assumed to grow by 1.2\% a year and population to fall by 0.7\% a year. We solve under perfect foresight: apart from the surprise in 1992 there are no others.
+
+The second experiment adds shorter hours per worker. The revised Labour Standards Act, in force from 1988, gradually lowered the legal working week from 48 to 40 hours, and annual hours per worker fell by 7.8\% between 1991 and 2000. The model takes hours per worker as exogenous and lets households choose employment.
+\fig{1}{f01_japan}{Japan, 1991--2000: data and model. Sources: Penn World Table (via FRED) and World Bank.}
+\subsection{Results}
+With slower productivity growth alone, the model predicts output per adult in 2000 at 113.8\% of its 1991 level; the figure in the data is 110.0\%. The capital--output ratio rises to 119, against 122 in the data. A model with no financial friction thus delivers both stagnation and a rising capital--output ratio. It understates the fall in hours, however: 3.6\% against 8.0\% in the data. With shorter hours the model puts output at 106.1\% and the fall in hours at 11.7\%, which is too much. The data lie between the two experiments. The Japanese of the first work too hard, and those of the second not hard enough.
+
+\subsection{How to read this answer}
+The case shows what the RBC model is good for and where it stops. It turns the question ``why did Japan stagnate?'' into ``why did productivity slow down?'', and the second question it cannot answer. That is not an evasion. A doctor who narrows ``I feel dreadful'' down to ``it is your liver'' has made progress. Follow the new question and the banks may well come back in, since bad loans that kept unviable firms alive are one possible reason why productivity slowed. In that case finance still matters, only not through too little investment. \textcite{ckm2007} turn this way of attributing gaps between model and data into a systematic method: ask first in which equation the discrepancy lies, and then which friction would produce it. The weight of perfect foresight should also be kept in mind. It means that in 1992 households know productivity for the whole decade, although nobody in the Japan of 1992 was calling the coming decade lost. The assumption is plainly too strong, and Exercise 1.5 relaxes it.
+
+\codefile{ch01_japan.mod}
+
+\section{Summary}
+The RBC model consists of two optimisation problems and market clearing. It shows that consumption smoothing and intertemporal substitution are enough to make investment volatile and consumption smooth; Joseph would not have been surprised by Figure~\ref{fig:f01_irf}. Its faults are equally plain. Internal propagation is weak, hours move too little, wages are too procyclical, and monetary policy has no place in it. The next chapter takes up propagation.
+
+\begin{exercises}
+\item Let $\sigma=1$, $\delta=1$ and $g=0$. Guess $k_t=sy_t$ and show that $s=\alpha\beta$ and that hours are constant. Why do hours not fluctuate in this special case?
+\item Set $\varphi$ to 0.25 and to 4 and compare the relative standard deviations of hours and wages. What Frisch elasticity is needed for a relative standard deviation of hours of 1? Is it consistent with the micro evidence?
+\item Change $\rho_a$ from 0.95 to 0.99 and to 0.5 and plot the impact responses of consumption and investment. Explain the difference in terms of permanent income.
+\item Compute the government purchase multiplier for $\rho_g=0.5$, 0.9 and 0.99 and explain why it rises with persistence.
+\item Modify \file{ch01\_japan.mod} so that in 1992 households believe growth is low for one year only, and learn in 1995 that the slowdown is lasting. How does this change the paths of investment and the capital--output ratio? (Hint: use Dynare's \file{perfect\_foresight\_with\_expectation\_errors\_setup}.)
+\end{exercises}
+
+\further
+\textcite{kpr1988} derive preferences consistent with balanced growth and the linearisation method systematically. \textcite{solow1957} is the starting point of growth accounting. \textcite{lucas1976} explains why policy analysis needs to rest on preferences and technology. Section~\ref{sec:x_gro} in the appendices shows how to add a growth trend.
+%%
+\input{read01}

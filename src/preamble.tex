@@ -1,0 +1,110 @@
+\usepackage[paperwidth=18.5cm,paperheight=26cm,top=2.4cm,bottom=2.2cm,inner=2.3cm,outer=2.1cm,headsep=0.6cm]{geometry}
+\usepackage{amsmath,mathtools}
+\usepackage[mono=false]{libertinus-otf}
+\setmonofont{Menlo}[Scale=0.82]
+%%zh
+\newcommand{\zhen}[2]{#1}
+\setCJKmainfont{Songti SC}[BoldFont={Heiti SC Medium},ItalicFont={Kaiti SC}]
+\setCJKsansfont{Heiti SC}[BoldFont={Heiti SC Medium}]
+\setCJKmonofont{Heiti SC}[Scale=0.88]
+\ctexset{
+  chapter/number=\arabic{chapter}, chapter/name={第~,~章},
+  chapter/format=\raggedright\color{accent}\bfseries\Large, chapter/nameformat=\normalsize\color{soft}, chapter/titleformat=\LARGE,
+  chapter/aftername=\par\vspace{4pt}, chapter/beforeskip=8pt, chapter/afterskip=18pt,
+  section/format=\raggedright\color{accent}\large\bfseries, subsection/format=\raggedright\normalsize\bfseries,
+  section/beforeskip=16pt plus 3pt, section/afterskip=7pt, subsection/beforeskip=9pt plus 2pt, subsection/afterskip=4pt,
+}
+%%en
+\newcommand{\zhen}[2]{#2}
+\usepackage{titlesec}
+\linespread{1.08}
+\setlength{\parindent}{1.4em}
+\titleformat{\chapter}[display]{\raggedright\color{accent}\bfseries}{\normalsize\color{soft}\mdseries\chaptertitlename\ \thechapter}{4pt}{\LARGE}
+\titlespacing*{\chapter}{0pt}{8pt}{18pt}
+\titleformat{\section}{\raggedright\color{accent}\large\bfseries}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\raggedright\normalsize\bfseries}{\thesubsection}{0.7em}{}
+\titlespacing*{\section}{0pt}{16pt plus 3pt}{7pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 2pt}{4pt}
+%%
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{0F4A96}
+\definecolor{soft}{HTML}{666666}
+\definecolor{pale}{HTML}{F3F7FC}
+\definecolor{note}{HTML}{3B7A57}
+\usepackage{booktabs,tabularx,longtable,array,graphicx,enumitem,caption,fancyhdr}
+\usepackage{fvextra}
+\usepackage[most]{tcolorbox}
+\usepackage[backend=biber,style=authoryear,maxcitenames=2,maxbibnames=6,uniquelist=false,uniquename=false,doi=true,url=false,isbn=false,eprint=false]{biblatex}
+\addbibresource{refs.bib}
+\DeclareDelimFormat{nameyeardelim}{\addspace}
+\setlength{\bibitemsep}{3pt}
+\renewcommand*{\bibfont}{\small}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{pdfauthor={\zhen{许文立}{Wenli Xu}},pdftitle={\zhen{从 RBC 到 HANK：用搭积木的方法学习动态随机一般均衡模型}{From RBC to HANK: Building DSGE Models Block by Block}}}
+\graphicspath{{../../../replication/figures/\zhen{zh}{en}/}}
+\captionsetup{font=small,labelfont=bf,labelsep=quad}
+\setlist{itemsep=2pt,topsep=4pt,parsep=0pt,leftmargin=1.6em}
+\allowdisplaybreaks
+\raggedbottom
+\let\cleardoublepage\clearpage
+\makeatletter\setlength{\@fptop}{0pt}\setlength{\@fpsep}{20pt}\makeatother
+\usepackage{needspace}
+\usepackage{placeins}
+\newcommand{\codesection}[1]{\FloatBarrier\Needspace{16\baselineskip}\section{#1}}
+\numberwithin{equation}{chapter}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2em}
+% 代码
+\newcommand{\HK}[1]{\textcolor{accent}{#1}}
+\newcommand{\HC}[1]{\textcolor{note}{#1}}
+\newcommand{\HS}[1]{\textcolor[HTML]{9A4A12}{#1}}
+\newcommand{\HM}[1]{\textcolor[HTML]{6A4CE2}{#1}}
+\fvset{fontsize=\fontsize{7.4}{9.6}\selectfont,breaklines=true,breakindent=1.5em,breaksymbolleft={},numbers=left,numbersep=6pt,xleftmargin=1.6em,frame=lines,framerule=0.3pt,rulecolor=\color{soft},framesep=5pt}
+\renewcommand{\theFancyVerbLine}{\textcolor{soft}{\tiny\arabic{FancyVerbLine}}}
+\makeatletter
+\newcommand{\codefile}[1]{\par\if@nobreak\else\Needspace{9\baselineskip}\fi\medskip\noindent{\small\bfseries\texttt{\detokenize{#1}}}\par\nopagebreak\inputcode{#1}}
+\newcommand{\inputcode}[1]{\filename@parse{#1}\input{code/\filename@base}}
+\makeatother
+% 提示框
+\newtcolorbox{block}[1][]{enhanced,breakable,colback=pale,colframe=accent,boxrule=0pt,leftrule=2.5pt,arc=0pt,left=8pt,right=8pt,top=6pt,bottom=6pt,fonttitle=\bfseries\small,coltitle=accent,attach title to upper={\par\smallskip},title={\zhen{本章的积木}{The block in this chapter}},#1}
+\newtcolorbox{insight}[1][]{enhanced,colback=white,colframe=soft!45,boxrule=0.5pt,arc=1.5pt,left=8pt,right=8pt,top=6pt,bottom=6pt,fonttitle=\bfseries\small,coltitle=accent,attach title to upper={\par\smallskip},title={\zhen{直觉}{Intuition}},#1}
+\newcommand{\keyterm}[1]{\textbf{#1}}
+\newcommand{\fig}[3]{\begin{figure}[htbp]\centering\includegraphics[width=#1\textwidth]{#2}\caption{#3}\label{fig:#2}\end{figure}}
+\newcommand{\figsource}[1]{\par\vspace{2pt}{\footnotesize\color{soft}#1}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\new}{\textsuperscript{\textcolor{accent}{$\ast$}}}
+% 表从页中开始时，longtable 没有计入末行的深度（至多 \maxdepth），差这几点就会在没有表头的地方断开，故预先留出
+\makeatletter
+\patchcmd{\LT@start}{\advance\dimen@-\ht\LT@foot\pagegoal\dimen@}{\advance\dimen@-\ht\LT@foot\advance\dimen@-\maxdepth\pagegoal\dimen@}{}{\PackageError{book}{longtable patch}{}}
+\patchcmd{\LT@start}{\advance\dimen@-\pagegoal}{\advance\dimen@-\pagegoal\advance\dimen@\maxdepth}{}{\PackageError{book}{longtable patch}{}}
+\makeatother
+% 完整模型的方程表：编号、名称、方程。编号自动递增，与代码中方程的次序相同；页末放不下标题与前三行就换页
+\newcounter{eqrow}
+\newcommand{\eqgroup}[1]{\noalign{\vskip4pt}\multicolumn{3}{@{}l}{\textbf{#1}}\\*}
+\newcommand{\eqfrom}[1]{\noalign{\setcounter{eqrow}{#1}\addtocounter{eqrow}{-1}}} % 下一行从这个编号数起
+\newenvironment{eqtable}[2]{\par\Needspace{120pt}\setcounter{eqrow}{0}\small\renewcommand{\arraystretch}{\zhen{1.08}{1.26}}\setlength{\LTcapwidth}{\textwidth}\setlength{\LTpost}{3pt}\setlength{\tabcolsep}{4.5pt}%
+  \begin{longtable}{@{}>{\color{soft}\footnotesize\stepcounter{eqrow}\arabic{eqrow}}r>{\raggedright\arraybackslash}p{\zhen{4.1cm}{4.85cm}}l@{}}
+  \caption{#1}\label{#2}\\\toprule\endfirsthead
+  \multicolumn{3}{@{}l}{\zhen{表 \ref{#2}（续）}{Table \ref{#2} (continued)}}\\\toprule\endhead
+  \bottomrule\endfoot}{\end{longtable}}
+\newcommand{\eqnote}[1]{\par\noindent{\footnotesize\color{soft}#1\par}\medskip}
+\DeclareRobustCommand{\file}[1]{{\def\_{\textunderscore\allowbreak}\texttt{#1}}}
+% 进一步阅读：小节标题与各段的主题
+\newcommand{\further}{\section*{\zhen{进一步阅读}{Further Reading}}\addcontentsline{toc}{section}{\zhen{进一步阅读}{Further Reading}}}
+\newcommand{\theme}[1]{\par\smallskip\textbf{\color{accent}#1}\quad\ignorespaces}
+\newcounter{exercise}[chapter]
+\newenvironment{exercises}{\section*{\zhen{习题}{Exercises}}\addcontentsline{toc}{section}{\zhen{习题}{Exercises}}\begin{enumerate}[label=\thechapter.\arabic*,leftmargin=2.4em]}{\end{enumerate}}
+% 页眉
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\color{soft}\thepage\quad\leftmark}
+\fancyhead[RO]{\small\color{soft}\rightmark\quad\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\color{soft}\thepage}\renewcommand{\headrulewidth}{0pt}}
+%%en
+\renewcommand{\chaptermark}[1]{\markboth{\ifnum\value{chapter}>0 \thechapter\quad\fi #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\quad #1}}
+%%zh
+\AtBeginDocument{\renewcommand{\sectionmark}[1]{\markright{\thesection\quad #1}}} % ctex 会改成大写
+%%

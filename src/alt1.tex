@@ -1,0 +1,314 @@
+%%zh
+\chapter{价格与工资的其他设定}\label{app:price}
+正文的每块积木只讲一种设定，那是为了讲清楚，不是因为只有一种。苏轼看庐山，“横看成岭侧成峰，远近高低各不同”。价格粘性也是这样一座山，有人看见企业偶尔大改一次价格，有人看见企业时时小改；从远处（一阶近似）望去，两人画的却是同一条轮廓。读文献时会遇到许多这样的侧面：价格粘性用调整成本表示，商品不用固定替代弹性加总，资本调整成本换一种形式，经济沿着趋势增长，世界上不止两个国家。附录 \ref{app:price} 至附录 \ref{app:policy} 把这些设定补齐。每一节都从正文的某一章出发，写出改动的方程和推导，说明结论怎样变化，并给出代码。
+
+\section{怎样使用这四个附录}
+表 \ref{tab:alt_list} 是全部替换设定的清单。除另有说明外，它们都以第 4 章的中等规模模型为出发点，参数不变，图中也以第 4 章为对照。
+%%en
+\chapter{Alternative Price and Wage Setting}\label{app:price}
+Wallace Stevens found thirteen ways of looking at a blackbird. Economists have found nearly as many of looking at a sticky price. Some see firms that change their prices rarely and by a lot, others see firms that change them all the time and by a little, and from a distance, which is to say to first order, both have drawn the same bird. For each block the main text presents one specification, for the sake of clarity and not because there is only one. In the literature you will meet others: price stickiness from adjustment costs, aggregators without a constant elasticity of substitution, different capital adjustment costs, economies that grow along a trend, worlds with more than two countries. Appendices~\ref{app:price} to~\ref{app:policy} fill these gaps. Each section starts from a chapter of the main text, writes down the equations that change and their derivation, explains how the conclusions change, and gives the code.
+
+\section{How to Use These Four Appendices}
+Table~\ref{tab:alt_list} lists all the alternatives. Unless stated otherwise they start from the medium-scale model of Chapter 4 with unchanged parameters, and Chapter 4 is the benchmark in the figures.
+%%
+\begin{table}[htbp]\centering\small
+\caption{\zhen{附录中的替换设定}{Alternatives presented in the appendices}}\label{tab:alt_list}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}Xl@{}}
+\toprule
+\zhen{节}{Section} & \zhen{替换设定}{Alternative} & \zhen{正文的设定}{In the main text} & \zhen{文件}{File}\\
+\midrule
+\ref{sec:x_rot} & \zhen{Rotemberg 调价成本}{Rotemberg adjustment costs} & \zhen{Calvo 合约}{Calvo contracts} & \file{alt\_rotemberg}\\
+\ref{sec:x_kim} & \zhen{Kimball 聚合}{Kimball aggregation} & \zhen{固定替代弹性}{constant elasticity} & \file{alt\_kimball}\\
+\ref{sec:x_ind} & \zhen{部分指数化}{partial indexation} & \zhen{没有指数化}{none} & \file{alt\_indexation}\\
+\ref{sec:x_gap} & \zhen{产出缺口}{output gap} & \zhen{产出对稳态的偏离}{output relative to steady state} & \file{alt\_gap}\\
+\midrule
+\ref{sec:x_hab} & \zhen{内部习惯、固定参照}{internal habits, fixed reference} & \zhen{外部习惯}{external habits} & \file{alt\_habits}\\
+\ref{sec:x_pub} & \zhen{公共服务进入效用}{public services in utility} & \zhen{政府购买不影响效用}{purchases yield no utility} & \file{alt\_publicgood}\\
+\ref{sec:x_cap} & \zhen{资本调整成本}{capital adjustment costs} & \zhen{投资调整成本}{investment adjustment costs} & \file{alt\_capital}\\
+\ref{sec:x_uti} & \zhen{利用率加快折旧}{utilisation speeds up depreciation} & \zhen{利用率消耗资源}{utilisation uses resources} & \file{alt\_utilisation}\\
+\ref{sec:x_mat} & \zhen{中间投入品、固定成本}{intermediate inputs, fixed costs} & \zhen{只有劳动与资本}{labour and capital only} & \file{alt\_materials}\\
+\ref{sec:x_mon} & \zhen{货币需求、货币数量规则}{money demand, money-growth rule} & \zhen{无现金，利率规则}{cashless, interest-rate rule} & \file{alt\_money}\\
+\midrule
+\ref{sec:x_gro} & \zhen{共同增长趋势}{common growth trend} & \zhen{没有增长}{no growth} & \file{alt\_growth}\\
+\ref{sec:x_wor} & \zhen{多国模型与计价货币}{many countries, invoicing currency} & \zhen{两国，生产者货币定价}{two countries, producer currency} & \file{alt\_world}\\
+\ref{sec:x_tra} & \zhen{其他贸易成本与汇率冲击}{other trade costs, exchange-rate shocks} & \zhen{只有关税}{tariffs only} & \file{alt\_trade}\\
+\ref{sec:x_cba} & \zhen{两国碳价与碳边境调节}{two carbon prices, border adjustment} & \zhen{一国碳价}{one country} & \file{alt\_cbam}\\
+\midrule
+\ref{sec:x_mac} & \zhen{宏观审慎费率}{macroprudential levy} & \zhen{央行信贷政策}{central bank credit} & \file{alt\_macropru}\\
+\ref{sec:x_car} & \zhen{总量控制与强度目标}{cap and intensity target} & \zhen{碳税}{carbon tax} & \file{alt\_carbon}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%%zh
+\subsection{替换文件的写法}
+这些模型大多不重抄全部方程，而是先调用正文的文件，再用 Dynare 的 \file{model\_replace} 换掉需要改的几个。各个文件的次序相同。最先写出的是新参数及其取值，因为被调用的文件一读完就会求稳态，新参数须先有值。接着用 \file{@\#define CASE = 1} 告诉被调用的文件不要自己求解，再用 \file{@\#include} 调用它。旧模型就位以后，声明新变量，用 \file{model\_replace('...')} 换掉旧方程；引号内是方程的名称，也就是正文代码中 \file{[name='...']} 里的文字，星号也要照写。一个旧方程可以换成几个，新方程数应等于旧方程数加新变量数。方程换过，稳态也要跟着换，所以下一步是在新的 \file{steady\_state\_model} 块中补上新变量，并重算受影响的变量，后写的赋值覆盖先写的。最后写出冲击并求解，五种共用的冲击放在 \file{alt\_shocks.mod} 中。
+
+这种写法的好处是改动一目了然。读者可以照样子写自己的设定，也可以把几个替换文件的内容合并到一个文件里，但要留意它们是否改动同一个方程。被换掉的变量若仍出现在正文的稳态块中，预处理器会报错；这时最好写成完整的文件，下一节的 Rotemberg 模型就是这样。
+%%en
+\subsection{How a replacement file is written}
+Most of these models do not repeat all the equations. They call a file from the main text and use Dynare's \file{model\_replace} to change the few equations that differ. Every file follows the same order. It begins with the new parameters and their values, because the file that is called computes a steady state as soon as it is read, and by then the parameters must have values. The line \file{@\#define CASE = 1} tells the called file not to solve the model itself, and \file{@\#include} reads it. With the old model in place, the new variables are declared and old equations are replaced with \file{model\_replace('name')}, where the name is the text in \file{[name='...']} in the original code, asterisk included. One old equation can be replaced by several new ones; the number of new equations must equal the number replaced plus the number of new variables. When equations change the steady state changes with them, so a new \file{steady\_state\_model} block adds the new variables and recomputes those that are affected, later assignments overriding earlier ones. The shocks come last, followed by the solution. The five common shocks are in \file{alt\_shocks.mod}.
+
+The advantage is that the change is visible at a glance. You can write your own specification in the same way or merge several replacement files into one, provided that they do not change the same equation. If a variable that is replaced still appears in the steady-state block of the original file, the preprocessor reports an error, and it is better to write a complete file, as we do for the Rotemberg model in the next section.
+%%
+\codefile{alt_shocks.mod}
+
+%%zh
+\section{Rotemberg 调价成本}\label{sec:x_rot}
+\subsection{设定}
+在第 3 章的 Calvo 模型中，每期少数企业大改价格，多数企业不动。\textcite{rotemberg1982} 换了一种假定：所有企业每期都可以改价，改得越多，代价越大。印刷新价目表的费用只占小头，更重要的代价来自顾客，他们不喜欢价格忽高忽低。企业 $j$ 付出的成本是
+%%en
+\section{Rotemberg Adjustment Costs}\label{sec:x_rot}
+\subsection{Setup}
+In the Calvo model of Chapter 3 a few firms change their prices by a lot each period while most do nothing. \textcite{rotemberg1982} assumes instead that every firm can change its price in every period, at a cost that rises with the size of the change. Printing new price lists is the smaller part of it. The larger part comes from customers, who dislike erratic prices. Firm $j$ pays
+%%
+\begin{equation*}
+\frac{\phi_p}{2}\left(\frac{P_t(j)}{P_{t-1}(j)}-1\right)^2y_t,
+\end{equation*}
+%%zh
+并选择价格路径使利润的现值最大，需求曲线仍是 $y_t(j)=(P_t(j)/P_t)^{-\varepsilon}y_t$。
+
+\subsection{推导}
+对 $P_t(j)$ 求导。今天的价格出现在两处调整成本中：它是今天的终点，也是明天的起点。所有企业面对同样的问题，因此定价相同，$P_t(j)=P_t$。一阶条件化简为
+%%en
+and chooses a path of prices that maximises the present value of profits, with the same demand curve $y_t(j)=(P_t(j)/P_t)^{-\varepsilon}y_t$ as before.
+
+\subsection{Derivation}
+Differentiate with respect to $P_t(j)$. Today's price appears in two adjustment costs: it is where today's change ends and where tomorrow's begins. All firms face the same problem and set the same price, $P_t(j)=P_t$. The first-order condition simplifies to
+%%
+\begin{equation}
+\pi_t(\pi_t-1)=\frac{\varepsilon-1}{\phi_p}\left(\frac{\varepsilon}{\varepsilon-1}mc_t-1\right)+\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\frac{y_{t+1}}{y_t}\pi_{t+1}(\pi_{t+1}-1).\label{eq:x_rotp}
+\end{equation}
+%%zh
+边际成本高于稳态时，利润率被压低，企业愿意付出代价涨价；预期明天还要涨价时，今天先涨一部分可以减轻明天的负担。工资同理。家庭改变名义工资的成本为工资总额的 $\frac{\phi_w}{2}(\pi^w_t-1)^2$，于是
+%%en
+When marginal cost is above its steady-state value margins are squeezed and firms are willing to pay for a price increase. If they expect to raise prices again tomorrow, raising them a little today lightens tomorrow's burden. Wages work in the same way. Changing the nominal wage costs the household a fraction $\frac{\phi_w}{2}(\pi^w_t-1)^2$ of the wage bill, so that
+%%
+\begin{equation}
+\pi^w_t(\pi^w_t-1)=\frac{\varepsilon_w-1}{\phi_w}\left(\frac{\varepsilon_w}{\varepsilon_w-1}\frac{mrs_t}{w_t}-1\right)+\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\frac{w_{t+1}n_{t+1}}{w_tn_t}\pi^w_{t+1}(\pi^w_{t+1}-1),
+\end{equation}
+%%zh
+其中 $mrs_t=\chi e^{z_t}n_t^{\varphi}/\lambda_t$。价格没有离散，$\Delta_t=\Delta^w_t=1$；调价成本要用掉资源，资源约束变为
+%%en
+where $mrs_t=\chi e^{z_t}n_t^{\varphi}/\lambda_t$. There is no dispersion, $\Delta_t=\Delta^w_t=1$, but changing prices uses up resources, and the resource constraint becomes
+%%
+\begin{equation}
+y_t=c_t+x_t+g_t+a(u_t)k_{t-1}+\frac{\phi_p}{2}(\pi_t-1)^2y_t.
+\end{equation}
+%%zh
+工资的调整成本看作家庭之间的付费，收付相抵，不进入资源约束。
+
+\subsection{与 Calvo 的换算}
+在零通胀稳态附近线性化，\eqref{eq:x_rotp} 成为 $\hat{\pi}_t=\beta\E_t\hat{\pi}_{t+1}+\frac{\varepsilon-1}{\phi_p}\widehat{mc}_t$，形式与 \eqref{eq:nkpc} 相同。令两条曲线的斜率相等，得到
+%%en
+The cost of changing wages is treated as a payment between households, which nets out and does not enter the resource constraint.
+
+\subsection{Conversion to Calvo}
+Linearised around a steady state with zero inflation, \eqref{eq:x_rotp} becomes $\hat{\pi}_t=\beta\E_t\hat{\pi}_{t+1}+\frac{\varepsilon-1}{\phi_p}\widehat{mc}_t$, the same form as \eqref{eq:nkpc}. Equating the slopes gives
+%%
+\begin{equation}
+\phi_p=\frac{(\varepsilon-1)\theta}{(1-\theta)(1-\beta\theta)},\qquad \phi_w=\frac{(\varepsilon_w-1)\theta_w(1+\varepsilon_w\varphi)}{(1-\theta_w)(1-\beta\theta_w)}.\label{eq:x_map}
+\end{equation}
+%%zh
+取 $\theta=\theta_w=0.75$，$\phi_p=58.3$，$\phi_w=407.8$。这样换算后，两个模型的一阶响应逐点相同。文献中调整成本的基数有几种写法：产出、企业自己的收入、稳态产出，或者不乘任何规模。只要稳态通胀为零，它们的一阶近似都一样。工资的换算要小心：\textcite{bornpfeifer2020} 发现，家庭之间怎样保险、有没有劳动税，可以使换算出的 $\phi_w$ 相差一个数量级。
+
+\subsection{什么时候两者不同}
+%%en
+With $\theta=\theta_w=0.75$ we get $\phi_p=58.3$ and $\phi_w=407.8$, and the first-order responses of the two models are then identical point by point. The literature scales the cost in several ways: by output, by the firm's own revenue, by steady-state output, or not at all. As long as steady-state inflation is zero they are all the same to first order. Converting wages needs care. \textcite{bornpfeifer2020} find that the way households insure each other and the presence of labour taxes can change the implied $\phi_w$ by an order of magnitude.
+
+\subsection{When the two differ}
+%%
+\fig{1}{f20_rotemberg}{\zhen{左：不同稳态通胀下的产出损失。中、右：名义利率一次性偏离规则 8 个百分点（年化）后的完全预见路径，向上的曲线为降息，向下的为加息}{Left: output loss at different rates of steady-state inflation. Centre and right: perfect-foresight paths after a one-off deviation of 8 points (annualised) from the interest-rate rule; upper curves are rate cuts, lower curves rate rises}}
+%%zh
+就单个企业而言，两者从来就不同。Calvo 模型中价格长期不动，偶尔大变，与第 3 章引用的微观证据一致。Rotemberg 模型中每个企业每期都按同样的幅度小改，天下的店主像听着同一个节拍器过日子，这与数据不符。它只是总量的一种近似写法。
+
+就总量而言，差别要等稳态通胀不为零时才显出来。Calvo 模型的损失来自价格离散，通胀越高，没有调价的企业落得越远，损失加速上升。图 \ref{fig:f20_rotemberg} 左侧显示，年通胀为 4\% 时两者损失 0.46\% 和 0.28\% 的产出，10\% 时为 4.4\% 和 1.7\%；年通胀接近 21\% 时 Calvo 模型不再有稳态。\textcite{ascarirossi2012} 证明，长期中通胀与产出的关系在两个模型里符号相反。
+
+那么遇到大冲击时呢？图的中、右两幅让利率一次性偏离规则 8 个百分点（年化），结果出人意料，两个模型的差别很小：降息时通胀在 Calvo 模型中上升 1.2 个百分点，在 Rotemberg 模型中上升 1.3 个百分点；加息时下降 1.3 与 1.2 个百分点。原因是通胀本身只变动一个多百分点，二次项不起多大作用。
+
+怎样选择，于是取决于问题。要讨论价格分布或通胀的福利代价，用 Calvo。要做非线性求解，例如名义利率碰到零下限，用 Rotemberg 比较方便，因为它少了价格离散这个状态变量。只作一阶近似时，两者没有区别。
+%%en
+For the single firm the two have never been the same. Under Calvo prices stay put for long stretches and then change by a lot, in line with the micro evidence cited in Chapter 3. Under Rotemberg every firm changes its price in every period by the same small amount, as if all shopkeepers lived by one metronome, which is at odds with the data. It is only a way of writing down an approximation to the aggregate.
+
+For the aggregate the difference shows once steady-state inflation is not zero. In the Calvo model losses come from price dispersion. The higher inflation is, the further behind are the firms that have not adjusted, and losses accelerate. The left panel of Figure~\ref{fig:f20_rotemberg} shows that at 4\% annual inflation the two models lose 0.46\% and 0.28\% of output, and at 10\% they lose 4.4\% and 1.7\%. As annual inflation approaches 21\% the Calvo model no longer has a steady state. \textcite{ascarirossi2012} show that the long-run relation between inflation and output has opposite signs in the two models.
+
+One might expect large shocks to separate them as well. In the other two panels the interest rate deviates from the rule once by 8 percentage points (annualised), and the models hardly differ. After the rate cut inflation rises by 1.2 points under Calvo and 1.3 under Rotemberg; after the rate rise it falls by 1.3 and 1.2 points. Inflation itself moves by little more than one point, so quadratic terms do not matter much.
+
+Which one to use depends therefore on the question. To discuss the distribution of prices or the welfare cost of inflation, use Calvo. For non-linear solutions, for instance when the nominal rate hits the zero lower bound, Rotemberg is more convenient because price dispersion is no longer a state variable. To first order there is no difference.
+%%
+\codefile{alt_rotemberg.mod}
+\codefile{alt_largeshock.mod}
+
+%%zh
+\section{Kimball 聚合：弹性随价格变化的需求}\label{sec:x_kim}
+\subsection{为什么需要它}
+第 3 章的菲利普斯曲线斜率由调价频率决定，$\theta=0.75$ 时为 0.086。用总量数据估计，斜率往往更小。若只用调价频率来解释，价格就得一两年以上才动一次，与微观数据矛盾。另一种解释是企业每次调价的幅度小：别的企业没有涨价时，自己涨得太多会丢掉大量顾客。\textcite{kimball1995} 的聚合方式把这一点写进需求函数。\textcite{sw2007} 在商品和劳动市场都用了它。
+
+\subsection{设定}
+固定替代弹性的需求曲线在任何价格上弹性都是 $\varepsilon$。\textcite{dotseyking2005} 给出一种便于计算的 Kimball 形式，记相对价格为 $p_t(j)=P_t(j)/P_t$，
+%%en
+\section{Kimball Aggregation: Demand with a Varying Elasticity}\label{sec:x_kim}
+\subsection{Why we need it}
+In Chapter 3 the slope of the Phillips curve is determined by how often prices change; it is 0.086 for $\theta=0.75$. Estimates from aggregate data are often smaller. If the frequency of price changes were the only explanation, prices would have to stay fixed for well over a year, which contradicts the micro data. Another explanation is that firms change prices by small amounts: when others have not raised theirs, a firm that raises its price a lot loses many customers. The aggregator of \textcite{kimball1995} builds this into the demand function. \textcite{sw2007} use it for both goods and labour.
+
+\subsection{Setup}
+With a constant elasticity of substitution the demand curve has elasticity $\varepsilon$ at every price. \textcite{dotseyking2005} give a convenient form of the Kimball aggregator. With the relative price $p_t(j)=P_t(j)/P_t$,
+%%
+\begin{equation}
+\frac{y_t(j)}{y_t}=\frac{1}{1+\nu_p}\left[\left(\frac{p_t(j)}{\Gamma_t}\right)^{-\varepsilon_k}+\nu_p\right],\qquad \varepsilon_k=\varepsilon(1+\nu_p),\label{eq:x_kdem}
+\end{equation}
+%%zh
+其中 $\Gamma_t$ 是对价格指数的修正，稳态为 1。需求弹性是
+%%en
+where $\Gamma_t$ is a correction to the price index, equal to one in steady state. The elasticity of demand is
+%%
+\begin{equation}
+-\frac{\partial\log y_t(j)}{\partial\log p_t(j)}=\frac{\varepsilon_k}{1+\nu_p\,(p_t(j)/\Gamma_t)^{\varepsilon_k}}.
+\end{equation}
+%%zh
+在稳态，弹性等于 $\varepsilon$。$\nu_p<0$ 时，相对价格越高，弹性越大；价格每高出 1\%，弹性约上升 $-\nu_p\varepsilon$\%。取 $\nu_p=-0.5$，这个数是 3。$\nu_p=0$ 回到固定弹性。
+
+\subsection{推导}
+全部支出等于全部收入，$\int p_t(j)y_t(j)\dd j=y_t$，加上聚合函数的要求 $\Gamma_t^{1-\varepsilon_k}=\int p_t(j)^{1-\varepsilon_k}\dd j$，得到
+%%en
+In steady state it equals $\varepsilon$. With $\nu_p<0$ the elasticity rises with the relative price, by about $-\nu_p\varepsilon$\% for each 1\%. For $\nu_p=-0.5$ this number is 3. With $\nu_p=0$ the elasticity is constant again.
+
+\subsection{Derivation}
+Total spending equals total revenue, $\int p_t(j)y_t(j)\dd j=y_t$. Together with the requirement $\Gamma_t^{1-\varepsilon_k}=\int p_t(j)^{1-\varepsilon_k}\dd j$ of the aggregator this gives
+%%
+\begin{equation}
+\Gamma_t=1+\nu_p-\nu_p\int p_t(j)\dd j.
+\end{equation}
+%%zh
+重设价格的企业最大化 $\E_t\sum_s(\beta\theta)^s\lambda_{t+s}(p-mc_{t+s})y_{t+s}(j)$，其中 $p=p^*_t P_t/P_{t+s}$。把 \eqref{eq:x_kdem} 代入并求导，
+%%en
+A firm that resets its price maximises $\E_t\sum_s(\beta\theta)^s\lambda_{t+s}(p-mc_{t+s})y_{t+s}(j)$ with $p=p^*_tP_t/P_{t+s}$. Substituting \eqref{eq:x_kdem} and differentiating,
+%%
+\begin{equation}
+(\varepsilon_k-1)\,p^*_tf_{1,t}=\varepsilon_kf_{2,t}+\nu_p(p^*_t)^{1+\varepsilon_k}f_{3,t},\label{eq:x_kreset}
+\end{equation}
+\begin{align}
+f_{1,t}&=\lambda_ty_t\Gamma_t^{\varepsilon_k}+\beta\theta\E_t\pi_{t+1}^{\varepsilon_k-1}f_{1,t+1},\\
+f_{2,t}&=\lambda_tmc_ty_t\Gamma_t^{\varepsilon_k}+\beta\theta\E_t\pi_{t+1}^{\varepsilon_k}f_{2,t+1},\\
+f_{3,t}&=\lambda_ty_t+\beta\theta\E_t\pi_{t+1}^{-1}f_{3,t+1}.
+\end{align}
+%%zh
+$f_1$、$f_2$ 与第 3 章相同，只是换了弹性并乘上 $\Gamma_t$；$f_3$ 来自需求中的常数项 $\nu_p$。线性化后，
+%%en
+$f_1$ and $f_2$ are those of Chapter 3 with a different elasticity and the factor $\Gamma_t$; $f_3$ comes from the constant $\nu_p$ in demand. Linearising,
+%%
+\begin{equation}
+\hat{\pi}_t=\beta\E_t\hat{\pi}_{t+1}+\frac{\kappa_p}{1-\nu_p\frac{\varepsilon}{\varepsilon-1}}\,\widehat{mc}_t.
+\end{equation}
+%%zh
+分母从哪里来？企业把价格抬高 1\%，弹性上升，合意的加成率随之下降 $-\nu_p\frac{\varepsilon}{\varepsilon-1}$\%。边际成本上升 1\% 时，它只愿意把价格提高不到 1\%。取 $\nu_p=-0.5$，分母为 1.6，斜率由 0.086 降到 0.054。工资方面做法相同，$\kappa_w$ 分母中的 $1+\varepsilon_w\varphi$ 变为 $1+\varepsilon_w\varphi-\nu_w\frac{\varepsilon_w}{\varepsilon_w-1}$，由 7 变为 7.6，影响小得多，因为家庭本来就不愿意偏离别人太远。代码的工资部分用到了 $\varphi=1$，改变这个参数时要重新推导。
+%%en
+Where does the denominator come from? When a firm raises its price by 1\%, demand becomes more elastic and the desired markup falls by $-\nu_p\frac{\varepsilon}{\varepsilon-1}$\%. If marginal cost rises by 1\%, the firm therefore raises its price by less than 1\%. With $\nu_p=-0.5$ the denominator is 1.6 and the slope falls from 0.086 to 0.054. Wages are treated in the same way: the term $1+\varepsilon_w\varphi$ in the denominator of $\kappa_w$ becomes $1+\varepsilon_w\varphi-\nu_w\frac{\varepsilon_w}{\varepsilon_w-1}$, which goes from 7 to 7.6. The effect is much smaller because households are reluctant to stray from the others anyway. The wage block of the code relies on $\varphi=1$ and has to be derived again if you change that parameter.
+%%
+\fig{1}{f21_prices}{\zhen{货币政策放松 1 个百分点（年化）后的响应：第 4 章、Kimball 聚合与部分指数化}{Responses to a monetary easing of 1 percentage point (annualised): Chapter 4, Kimball aggregation and partial indexation}}
+%%zh
+\subsection{经济含义}
+图 \ref{fig:f21_prices} 中，Kimball 聚合使通胀的首季反应由 0.16 个百分点降到 0.12 个百分点，产出的峰值由 0.30\% 升到 0.32\%。调价频率没有变，变的是每次调多少。经济学家把前一种粘性称为名义刚性，把后一种称为\keyterm{实际刚性}。两者相乘，才是总量的粘性。
+
+$\nu_p$ 取多大有争议。\textcite{klenowwillis2016} 用美国消费者价格的微观数据检验 Kimball 需求，发现曲率大到足以解释总量时，企业必须面对非常大的个别冲击，否则无法解释微观数据中价格变动的幅度。第 \ref{sec:x_mat} 节的中间投入品是实际刚性的另一个来源，没有这个问题。
+%%en
+\subsection{Economic interpretation}
+In Figure~\ref{fig:f21_prices} Kimball aggregation lowers the impact response of inflation from 0.16 to 0.12 percentage points and raises the peak of output from 0.30\% to 0.32\%. Prices change as often as before, but by less each time. The first kind of stickiness is called nominal rigidity and the second \keyterm{real rigidity}. Aggregate stickiness is the product of the two.
+
+The size of $\nu_p$ is disputed. \textcite{klenowwillis2016} confront Kimball demand with micro data on US consumer prices. If the curvature is large enough to matter for aggregates, firms must face very large idiosyncratic shocks, or the model cannot reproduce the size of price changes in the data. The intermediate inputs of Section~\ref{sec:x_mat} are another source of real rigidity and do not have this problem.
+%%
+\codefile{alt_kimball.mod}
+
+%%zh
+\section{部分指数化}\label{sec:x_ind}
+\subsection{设定}
+第 3 章的通胀完全向前看，因此政策一变它就跳动。估计中常常发现，上期通胀对本期也有影响。\textcite{galigertler1999} 假定一部分企业按经验定价；\textcite{cee2005} 假定不能重新定价的企业按上期通胀自动调整。后一种写法叫指数化，用得更多。设调整的比例为 $\iota_p$：
+%%en
+\section{Partial Indexation}\label{sec:x_ind}
+\subsection{Setup}
+In Chapter 3 inflation is purely forward-looking and jumps as soon as policy changes. Estimates often find that past inflation matters too. \textcite{galigertler1999} assume that some firms follow a rule of thumb; \textcite{cee2005} assume that firms which cannot reset adjust automatically by last period's inflation. The second device, called indexation, is more widely used. Let the share passed on be $\iota_p$:
+%%
+\begin{equation}
+P_t(j)=P_{t-1}(j)\,\pi_{t-1}^{\iota_p}\qquad\text{\zhen{（未能重新定价的企业）}{(firms that cannot reset)}}
+\end{equation}
+%%zh
+工资合约同样按价格通胀的 $\iota_w$ 比例调整。
+
+\subsection{推导}
+合约的相对价格每期变动 $\pi_{t-1}^{\iota_p}/\pi_t$，不再是 $1/\pi_t$。只需把第 3 章各式中的 $\pi_{t+1}$ 换成 $\pi_{t+1}/\pi_t^{\iota_p}$，例如
+%%en
+Wage contracts are likewise adjusted by a share $\iota_w$ of price inflation.
+
+\subsection{Derivation}
+The relative price of an unchanged contract now moves by $\pi_{t-1}^{\iota_p}/\pi_t$ each period and no longer by $1/\pi_t$. It is enough to replace $\pi_{t+1}$ by $\pi_{t+1}/\pi_t^{\iota_p}$ in the equations of Chapter 3, for example
+%%
+\begin{equation}
+f_{2,t}=\lambda_tmc_ty_t+\beta\theta\E_t\left(\frac{\pi_{t+1}}{\pi_t^{\iota_p}}\right)^{\varepsilon}f_{2,t+1},\qquad
+1=\theta\left(\frac{\pi_t}{\pi_{t-1}^{\iota_p}}\right)^{\varepsilon-1}+(1-\theta)(p^*_t)^{1-\varepsilon}.
+\end{equation}
+%%zh
+线性化后，菲利普斯曲线约束的是 $\hat{\pi}_t-\iota_p\hat{\pi}_{t-1}$：
+%%en
+After linearisation the Phillips curve applies to $\hat{\pi}_t-\iota_p\hat{\pi}_{t-1}$:
+%%
+\begin{equation}
+\hat{\pi}_t=\frac{\iota_p}{1+\beta\iota_p}\hat{\pi}_{t-1}+\frac{\beta}{1+\beta\iota_p}\E_t\hat{\pi}_{t+1}+\frac{\kappa_p}{1+\beta\iota_p}\widehat{mc}_t.
+\end{equation}
+%%zh
+取 $\iota_p=0.5$，上期通胀的系数为 0.33，预期通胀的系数为 0.66。工资的曲线变为 $\hat{\pi}^w_t-\iota_w\hat{\pi}_{t-1}=\beta\E_t(\hat{\pi}^w_{t+1}-\iota_w\hat{\pi}_t)+\kappa_w(\widehat{mrs}_t-\hat{w}_t)$。
+
+\subsection{经济含义}
+图 \ref{fig:f21_prices} 中，放松货币后通胀首季只上升 0.13 个百分点，到第三个季度升到 0.18 个百分点才回落。没有指数化时，峰值就在首季。产出反应略小，因为通胀上升更多，利率回升更快。
+
+这种写法使模型更接近数据，微观基础却很弱。价格数据中看不到企业每个季度都按上期通胀机械调价的现象。\textcite{cogleysbordone2008} 允许趋势通胀随时间变动后，发现不再需要向后看的一项：1970 年代通胀持久，是因为中央银行的目标在变，与价格合约的形式无关。用这个设定作政策分析时要记住，如果通胀惯性来自政策，它会随政策改变。
+%%en
+With $\iota_p=0.5$ the coefficient on past inflation is 0.33 and that on expected inflation 0.66. The wage curve becomes $\hat{\pi}^w_t-\iota_w\hat{\pi}_{t-1}=\beta\E_t(\hat{\pi}^w_{t+1}-\iota_w\hat{\pi}_t)+\kappa_w(\widehat{mrs}_t-\hat{w}_t)$.
+
+\subsection{Economic interpretation}
+In Figure~\ref{fig:f21_prices} inflation rises by only 0.13 points on impact after the easing and climbs to 0.18 points in the third quarter before it falls. Without indexation the peak is in the first quarter. Output responds a little less, because higher inflation brings the interest rate back sooner.
+
+Indexation brings the model closer to the data, but its micro foundations are weak. Price data show no sign of firms adjusting mechanically to last period's inflation every quarter. Once \textcite{cogleysbordone2008} let trend inflation vary over time, the backward-looking term is no longer needed: inflation was persistent in the 1970s because the central bank's target was moving, and the form of price contracts had nothing to do with it. Bear in mind when using this specification for policy analysis that if the inertia of inflation comes from policy, it will change with policy.
+%%
+\codefile{alt_indexation.mod}
+
+%%zh
+\section{灵活价格对照与产出缺口}\label{sec:x_gap}
+\subsection{设定}
+正文的利率规则对产出偏离稳态的幅度反应。更常见的说法是对\keyterm{产出缺口}反应，即实际产出与自然产出之差。自然产出是价格与工资都灵活时的产出，它随生产率、偏好和政府购买变动，不等于稳态。要在模型中得到它，只能把灵活价格的经济并排再解一遍。
+
+\subsection{做法}
+自然经济有自己的消费、投资、资本和利率，受到同样的实际冲击，没有货币政策冲击。方程就是第 2 章的模型加上两个不变的加成率：
+%%en
+\section{The Flexible-Price Counterpart and the Output Gap}\label{sec:x_gap}
+\subsection{Setup}
+The interest-rate rule in the main text responds to output relative to steady state. More often one reads that central banks respond to the \keyterm{output gap}, the difference between actual and natural output. Natural output is what would be produced if prices and wages were flexible. It moves with productivity, preferences and government purchases and is not the steady state. The only way to obtain it in a model is to solve the flexible-price economy alongside.
+
+\subsection{Implementation}
+The natural economy has its own consumption, investment, capital and interest rate. It is hit by the same real shocks but not by monetary policy shocks. Its equations are those of Chapter 2 with two constant markups:
+%%
+\begin{equation}
+\frac{\varepsilon_w}{\varepsilon_w-1}\chi e^{z_t}(n^f_t)^{\varphi}=\lambda^f_tw^f_t,\qquad w^f_t=(1-\alpha)\frac{\varepsilon-1}{\varepsilon}\frac{y^f_t}{n^f_t},\qquad 1=\beta\E_t\frac{\lambda^f_{t+1}}{\lambda^f_t}r^f_t.
+\end{equation}
+%%zh
+$r^f_t$ 是\keyterm{自然利率}。产出缺口为 $\log(y_t/y^f_t)$，利率规则改为
+%%en
+$r^f_t$ is the \keyterm{natural rate of interest}. The output gap is $\log(y_t/y^f_t)$, and the rule becomes
+%%
+\begin{equation}
+\frac{R_t}{R}=\left(\frac{R_{t-1}}{R}\right)^{\rho_R}\left[\pi_t^{\phi_\pi}\left(\frac{y_t}{y^f_t}\right)^{\phi_y}\right]^{1-\rho_R}e^{\varepsilon_{r,t}}.
+\end{equation}
+\fig{1}{f22_gap}{\zhen{生产率上升一个标准差后的响应：两种利率规则与自然产出}{Responses to a one-standard-deviation rise in productivity: two interest-rate rules and natural output}}
+%%zh
+\subsection{经济含义}
+图 \ref{fig:f22_gap} 是生产率上升的例子。自然产出当季上升 0.33\%。价格和工资都有粘性时，需求跟不上，实际产出在正文的规则下只升 0.06\%，缺口为 $-0.27$\%，通胀下降 1.0 个百分点。产出高于稳态，正文的规则因此主张加息；缺口却是负的，规则改为对缺口反应后主张降息。于是产出当季上升 0.14\%，缺口缩小到 $-0.19$\%，通胀下降 0.7 个百分点。
+
+其他冲击的结果取决于自然产出是否变动。货币政策冲击不影响自然产出，两种规则完全相同。偏好冲击使产出上升，却使自然产出下降，面对同样的产出和通胀，对缺口反应的规则主张更高的利率，首季通胀的升幅因此由 0.13 个百分点减为 0.06 个百分点。困难在于自然产出无法观测。\textcite{orphanides2001} 指出，决策者当时掌握的数据与事后修订的数据算出的利率建议相差很大。正文因此使用较简单的规则，本书的案例也不依赖对缺口的估计。
+%%en
+\subsection{Economic interpretation}
+Figure~\ref{fig:f22_gap} takes the example of higher productivity. Natural output rises by 0.33\% on impact. With sticky prices and wages demand does not keep up. Under the rule of the main text output rises by only 0.06\%, the gap is $-0.27$\%, and inflation falls by 1.0 percentage point. Output is above its steady state, so that rule calls for a higher rate; the gap is negative, so a rule that responds to the gap calls for a lower one. With the second rule output rises by 0.14\% on impact, the gap narrows to $-0.19$\% and inflation falls by 0.7 points.
+
+For other shocks the result depends on whether natural output moves. A monetary policy shock leaves it unchanged, and the two rules are identical. A preference shock raises output but lowers natural output, so for the same output and inflation the rule that responds to the gap calls for a higher rate. As a result inflation rises by 0.06 points on impact instead of 0.13. The difficulty is that natural output cannot be observed. \textcite{orphanides2001} shows that interest-rate recommendations based on the data available to policymakers at the time differ greatly from those based on data revised later. This is why the main text uses the simpler rule and why none of the case studies depends on an estimate of the gap.
+%%
+\codefile{alt_gap.mod}
+
+\input{readC}

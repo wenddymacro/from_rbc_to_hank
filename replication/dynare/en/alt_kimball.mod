@@ -1,0 +1,89 @@
+// ============================================================================
+// Code for "From RBC to HANK: Building DSGE Models Block by Block"
+// Appendix C. Kimball aggregation (Dotsey-King form)
+// Description: the elasticity of demand rises with the relative price, so firms are reluctant to move away from others; used for goods and labour
+// Run: dynare alt_kimball
+// Needs in the same folder: ch04_wages.mod and alt_shocks.mod
+// Results: impulse responses in oo_.irfs, steady state in oo_.steady_state
+// Author: Wenli Xu, Faculty of Finance, City University of Macau, wlxu@cityu.edu.mo
+// Version: December 2026, run with Dynare 7.1 under MATLAB R2021a and GNU Octave 11
+// ============================================================================
+@#define CASE = 1
+parameters nup nuw epsk epswk;
+nup   = -0.5;             // curvature of goods demand; 0 gives back Chapter 4
+nuw   = -0.5;             // curvature of labour demand
+epsk  = 6*(1+nup);        // keeps the steady-state elasticity of demand at 6
+epswk = 6*(1+nuw);
+
+@#include "ch04_wages.mod"
+var f3 vp m1p m2p         // value of the demand shift, index correction, mean relative price, dispersion moment
+    h3 h2b vw m1w m2w;    // the same for wages
+
+// goods prices
+model_replace('present value of revenue');
+  [name='present value of revenue']
+  f1 = lam*y*vp^epsk+beta*theta*infl(+1)^(epsk-1)*f1(+1);
+  [name='present value of the demand shift']
+  f3 = lam*y+beta*theta/infl(+1)*f3(+1);
+end;
+model_replace('present value of cost');
+  [name='present value of cost']
+  f2 = lam*mc*y*vp^epsk+beta*theta*infl(+1)^epsk*f2(+1);
+end;
+model_replace('optimal reset price');
+  [name='optimal reset price']
+  (epsk-1)*pstar*f1 = epsk*f2+nup*pstar^(1+epsk)*f3;
+end;
+model_replace('price index');
+  [name='price index']
+  vp^(1-epsk) = (1-theta)*pstar^(1-epsk)+theta*infl^(epsk-1)*vp(-1)^(1-epsk);
+  [name='mean relative price']
+  m1p = (1-theta)*pstar+theta*m1p(-1)/infl;
+  [name='index correction']
+  vp = 1+nup-nup*m1p;
+end;
+model_replace('price dispersion');
+  [name='dispersion moment']
+  m2p = (1-theta)*pstar^(-epsk)+theta*infl^epsk*m2p(-1);
+  [name='price dispersion']
+  dp = (vp^epsk*m2p+nup)/(1+nup);
+end;
+
+// wages, for phi = 1
+model_replace('present value of labour income (*)');
+  [name='present value of labour income']
+  h1 = lam*w*nd*vw^epswk+beta*thetaw*piw(+1)^(epswk-1)*h1(+1);
+  [name='present value of the labour demand shift']
+  h3 = lam*w*nd+beta*thetaw/piw(+1)*h3(+1);
+end;
+model_replace('present value of labour disutility (*)');
+  [name='present value of labour disutility']
+  h2 = chi*exp(z)*nd^2*vw^(2*epswk)+beta*thetaw*piw(+1)^(2*epswk)*h2(+1);
+  [name='present value of labour disutility, second part']
+  h2b = chi*exp(z)*nd^2*vw^epswk+beta*thetaw*piw(+1)^epswk*h2b(+1);
+end;
+model_replace('optimal reset wage (*)');
+  [name='optimal reset wage']
+  (epswk-1)*wstar*h1 = epswk*(wstar^(-epswk)*h2+nuw*h2b)/(1+nuw)+nuw*wstar^(1+epswk)*h3;
+end;
+model_replace('wage index (*)');
+  [name='wage index']
+  vw^(1-epswk) = (1-thetaw)*wstar^(1-epswk)+thetaw*piw^(epswk-1)*vw(-1)^(1-epswk);
+  [name='mean relative wage']
+  m1w = (1-thetaw)*wstar+thetaw*m1w(-1)/piw;
+  [name='wage index correction']
+  vw = 1+nuw-nuw*m1w;
+end;
+model_replace('wage dispersion (*)');
+  [name='wage dispersion moment']
+  m2w = (1-thetaw)*wstar^(-epswk)+thetaw*piw^epswk*m2w(-1);
+  [name='wage dispersion']
+  dw = (vw^epswk*m2w+nuw)/(1+nuw);
+end;
+
+steady_state_model;       // only the new variables are needed; the rest is as in Chapter 4
+  vp = 1; m1p = 1; m2p = 1; vw = 1; m1w = 1; m2w = 1;
+  f3 = f1; h3 = h1; h2b = h2;
+end;
+
+@#include "alt_shocks.mod"

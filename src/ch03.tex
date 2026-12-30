@@ -1,0 +1,355 @@
+%%zh
+\chapter{粘性价格与货币政策}\label{ch:nk}
+\begin{block}
+企业不再是价格接受者。每个企业生产一种有差别的商品，自己定价，但每期只有一部分企业能改价。中央银行按规则调整名义利率。到这一章，模型第一次有了通胀，货币政策也第一次有了实际作用。
+\end{block}
+
+如果所有价格都能随时调整，名义利率的变化只会改变通胀，不会改变产出。货币政策要有实际作用，就要有名义变量调整不到位。本章采用 \textcite{calvo1983} 的定价模型，它把“价格不是天天变”这一事实变成一个关于通胀的方程。
+
+\section{现实经济基础}
+\subsection{韩康的药与计然的价}
+《后汉书·逸民列传》记载，京兆人韩康常到名山采药，拿到长安市上去卖，“口不二价，三十余年”。有位女子来买药，讲了半天价，韩康不松口，女子生气地说：你难道是韩伯休吗，竟然不二价？韩康听了长叹，说自己本想避名，如今连小女子都知道有我，还卖什么药，于是逃进霸陵山中。史家记下这件事，是表彰他的品行。经济学家读到这里，会先注意到另一件事：有一种商品的价格三十多年没有变过，而且正因为罕见，才值得写进正史。
+
+价格的另一极也有古人描述。上一章没有提到，计然谈经商时说过“贵出如粪土，贱取如珠玉”：涨了就赶紧抛，跌了就赶紧收，绝不恋战。在计然的世界里，价格时刻反映供求，前两章的模型写的就是这个世界。真实的市场介于计然与韩康之间。粮食和股票接近计然，理发、午餐、报纸和水电更接近韩康。街边面馆的菜单上，旧价钱常常用一小块白胶布盖住，重新写上新价；胶布之所以隔很久才贴一次，是因为换菜单、挨老主顾埋怨，都是成本。
+
+\subsection{一个数字怎样让人失业}
+面馆的胶布与宏观经济有什么关系？关系在于货币政策。中央银行能直接决定的，不过是一个名义利率，说到底是纸面上的数字。如果所有价格都像计然说的那样随时调整，名义利率高一点，只会让物价走势变一变，工厂照样开工，工人照样上班，货币只是罩在实体经济上的一层面纱。可是 20 世纪 80 年代初，美联储为了制服通胀大幅加息，代价是战后最严重的失业之一。一个数字怎么会让几百万人丢掉工作？这是本章模型要解决的问题。
+
+线索在于名义与实际之别。中国的读者对此有一段切身的记忆。1988 年夏天，价格改革“闯关”的消息传出，人们预期物价要涨，纷纷取出存款抢购，商店里的电器、布匹乃至食盐被搬空。那时存款利率并没有下降，下降的是减去预期涨价以后的实际利率。当年 9 月，银行开办三年期以上的保值储蓄，按物价涨幅给予贴补，存款才慢慢回来。左右人们行为的是实际利率。中央银行只能决定名义利率，若物价立刻作出反应，它对实际利率就无能为力；只有当一部分价格像韩康的药价那样暂时不动，名义利率的变动才会成为实际利率的变动。价格粘性是中央银行手里那根杠杆的支点。
+
+\subsection{支点在数据中有多结实}
+先看价格多久变一次。\textcite{bilsklenow2004} 用美国消费者价格指数的底层数据发现，价格的中位持续时间只有约四个月；\textcite{ns2008} 剔除临时促销后，这个数字延长到七至十一个月。商场天天在打折，原价却很少改动，算不算变价，全看你问的是哪一个价。本书取 $\theta=0.75$，即平均四个季度变动一次，处在微观证据偏长的一端，也是宏观估计的常见值。
+
+再看货币政策是否真的影响产出。这比听上去难回答，因为中央银行加息往往正是因为经济过热；看到加息之后经济降温就归功于加息，如同看到带伞的日子常下雨，就以为伞会招雨。\textcite{rs2004} 用美联储内部预测剔除这种内生反应，\textcite{ns2018} 用议息会议前后短时间内的利率变动。两类研究都发现紧缩使产出下降，而价格的反应较慢、较小。支点是有的，剩下的问题是怎样把它写成方程。
+
+\section{微观经济基础}
+\subsection{定价权：物之不齐}
+战国时有位许行，主张天下货物按尺寸重量统一定价，布匹长短相同就卖一样的钱，鞋子大小相同也卖一样的钱。孟子反驳说：“夫物之不齐，物之情也。”如果做工精良的鞋与粗制的鞋一个价，谁还肯做好鞋？两千年后，\textcite{dixitstiglitz1977} 把“物之不齐”写成了数学：有许多种商品，家庭喜欢多样化，商品之间可以替代，但不能完全替代。
+
+商品有差别，企业就有了定价权。每个企业面对向下倾斜的需求曲线，最优定价服从一条普遍的规律：加价的幅度由需求弹性决定，弹性越小，加价越高。在替代弹性不变的需求下，价格等于边际成本乘以 $\varepsilon/(\varepsilon-1)$。第 1 章的企业没有利润，因此无所谓价格定得对不对；本章的企业有了加成，便有了两个新性质。加成使产出低于有效水平，经济从一开始就偏小；加成也使企业在价格不变时愿意满足增加的需求，因为只要价格仍高于边际成本，多卖一件就多赚一点。没有第二个性质，价格粘住以后企业会拒绝多卖，需求的变化就到不了产出。
+
+\subsection{小小菜单，大大波动}
+改价的成本都不大：印制价目表、收集信息、与客户重新谈判、担心惹恼老主顾。这么小的成本，怎么撑得起整个宏观经济的波动？\textcite{mankiw1985} 与 \textcite{akerlofyellen1985} 的回答用到了包络定理。企业原本处在最优价格上，利润函数在那里是平的，成本稍有变化时不去改价，损失只是二阶小量，几乎感觉不到。对社会却不是这样：由于加成的存在，产出本来就偏低，再少一点，损失是一阶的。每家企业省下一点贴胶布的麻烦，合起来可以是一场衰退。私人的小惰性与社会的大代价不成比例，这个道理适用于任何存在扭曲的经济，不限于价格。
+
+\subsection{谁来决定改价的时机}
+最忠实的写法是让企业自己权衡：价格偏离最优值足够远，才付出成本改一次。这样的模型很难加总，因为必须记住每家企业的价格离最优有多远。\textcite{calvo1983} 走了捷径，假定每个企业每期以概率 $1-\theta$ 得到改价机会，与它上次改价的时间和当前价格无关。学生们常说有一位“Calvo 仙女”每个季度抽签，点到谁，谁就能改价。仙女当然不存在，她的好处是使没有改价的企业成为全体企业的一个随机样本，于是整个价格分布只需要一两个变量就能概括。
+
+捷径要付过路费。\textcite{golosovlucas2007} 指出，如果改价时机由企业选择，最先改价的正是价格偏离最远的企业，总价格水平因此比 Calvo 模型灵活得多。由此看来，$\theta$ 应当理解为总价格水平的粘性，它包含了促销、协调困难等各种因素的净效果，不能当作某家面馆换胶布的频率。
+
+不论谁决定时机，企业都知道这次定的价可能要用好几个季度，所以要向前看：它定的是未来各期边际成本的加权平均，再加上加成。未来就这样进入了今天的价格，这也是预期管理能够影响通胀的微观根源。
+
+\section{建模}
+\subsection{最终品与需求}
+最终品由连续统 $j\in[0,1]$ 的中间品合成，$y_t=\left(\int y_t(j)^{\frac{\varepsilon-1}{\varepsilon}}\dd j\right)^{\frac{\varepsilon}{\varepsilon-1}}$。成本最小化给出需求与价格指数
+%%en
+\chapter{Sticky Prices and Monetary Policy}\label{ch:nk}
+\begin{block}
+Firms are no longer price takers. Each produces a differentiated good and sets its own price, but only some of them can change it in any period. A central bank adjusts the nominal interest rate according to a rule. The model now has inflation for the first time, and for the first time monetary policy has real effects.
+\end{block}
+
+If every price could adjust at any moment, a change in the nominal interest rate would change inflation and leave output alone. For monetary policy to matter for output, some nominal variable has to be slow. We use the pricing model of \textcite{calvo1983}, which turns the fact that prices do not change every day into an equation for inflation.
+
+\section{Foundations in the Real Economy}
+\subsection{Seventy years at a nickel}
+From 1886 to 1959 a bottle of Coca-Cola cost five cents in the United States. The price survived two world wars, the Great Depression, wild swings in the price of sugar and a rise in the general price level by a factor of more than three. \textcite{levyyoung2004} have reconstructed why. The company had signed its bottlers to a contract at a fixed price, had painted ``5¢'' on walls all over the country, and sold through vending machines that took a single coin. The next coin up was the dime, and nobody wanted to double the price. In the 1950s the company went so far as to sound out Washington about minting a coin of seven and a half cents. Changing the currency of the United States seemed, for a moment, easier than changing the price of a soft drink.
+
+Nickel Coke is an extreme case, but only of a common condition. Wheat and shares are repriced by the second; haircuts, newspapers, rents and restaurant meals are not. The models of the last two chapters describe the wheat pit. This chapter describes the restaurant, where the menu has already been printed.
+
+\subsection{How can a number put people out of work?}
+What has the price of a soft drink to do with macroeconomics? The link is monetary policy. All that a central bank directly controls is a nominal interest rate, which is to say a number. If all prices behaved like wheat, a higher number would change the path of prices and nothing else; factories would hum, workers would clock in, and money would be a veil. Yet when the Federal Reserve raised rates to break inflation at the start of the 1980s, unemployment went to its highest level since the 1930s, and home builders posted lengths of unused timber to the chairman, Paul Volcker, by way of comment. How can a number do that?
+
+David Hume had seen the answer in 1752. New money, he wrote in ``Of Money'', raises all prices in the end and does no lasting good; but it is only in the ``interval or intermediate situation, between the acquisition of money and rise of prices'', that it is favourable to industry. The whole of this chapter takes place in Hume's interval. What governs spending is the real interest rate, the nominal rate less expected inflation. If prices reacted at once the central bank would have no power over it. Only while some prices, like that of the nickel Coke, stay where they are does a change in the nominal rate become a change in the real one. Sticky prices are the fulcrum of the central bank's lever.
+
+\subsection{How solid is the fulcrum?}
+Take first the question of how often prices change. Using the micro data behind the US consumer price index, \textcite{bilsklenow2004} found a median duration of prices of only about four months. Leaving out temporary sales, \textcite{ns2008} obtain seven to eleven months. Shops hold sales all the time and rarely touch the regular price, so the answer depends on which of the two one asks about. We set $\theta=0.75$, one change every four quarters on average. That is at the long end of the micro evidence and a common value in macro estimates.
+
+Does monetary policy really affect output? This is harder than it sounds, because central banks tend to raise rates precisely when the economy is overheating. To credit the rate rise with everything that follows is to conclude, from the frequency of umbrellas on wet days, that umbrellas bring rain. \textcite{rs2004} use the Federal Reserve's internal forecasts to strip out this endogenous response, and \textcite{ns2018} use interest rate movements in a narrow window around policy meetings. Both find that a tightening lowers output, while prices respond more slowly and by less. The fulcrum is there. It remains to turn it into equations.
+
+\section{Microeconomic Foundations}
+\subsection{Pricing power}
+To talk about price setting we need somebody who sets prices, and the auctioneer of Chapter 1 has to go. Following \textcite{dixitstiglitz1977}, there are many goods, households like variety, and goods are imperfect substitutes: a customer who wants a Coke will accept something else, but not at any price.
+
+Differences between goods give firms pricing power. Each faces a downward-sloping demand curve, and its best price obeys a general law known to every student since Abba Lerner: the margin over marginal cost is governed by the elasticity of demand, and the less elastic the demand, the higher the margin. With a constant elasticity of substitution the price is marginal cost times $\varepsilon/(\varepsilon-1)$. The firm of Chapter 1 made no profit, so there was no question of its price being right or wrong. The firm of this chapter has a markup, and two new properties with it. The markup keeps output below its efficient level, so the economy starts out too small. It also makes the firm willing to meet extra demand at an unchanged price, for as long as the price exceeds marginal cost, one more sale is one more profit. Without this second property, firms stuck with old prices would turn customers away, and changes in demand would never reach output.
+
+\subsection{Small menus, large recessions}
+The costs of changing a price are modest. Lists have to be printed, information gathered, contracts renegotiated, and old customers may be annoyed. How could anything so small carry the weight of a business cycle? The answer of \textcite{mankiw1985} and \textcite{akerlofyellen1985} rests on the envelope theorem. A firm that starts from its best price stands on the flat top of its profit function. If costs change a little and it does nothing, its loss is of second order and it hardly notices. Society does notice. Because of the markup, output was too low to begin with, and the loss from a further fall is of first order. Each firm saves itself the bother of reprinting a menu, and together they may produce a recession. This disproportion between small private inertia and large social cost is quite general. It arises in any economy that is already distorted, and not only over prices.
+
+\subsection{Who decides when?}
+The faithful way to write this down is to let the firm decide: when its price has drifted far enough from the best one, it pays the cost and changes it. Such models are hard to aggregate, because one must keep track of how far every firm's price is from where it should be. \textcite{calvo1983} took a short cut and assumed that each firm is allowed to change its price with probability $1-\theta$ per period, regardless of when it last did so and what its current price is. Graduate students speak of the Calvo fairy, who flies round every quarter and touches a fraction of firms with her wand. She does not exist, but she is extremely useful. Firms she has not touched are a random sample of all firms, and one or two variables are enough to summarise the entire distribution of prices.
+
+The short cut has a toll. \textcite{golosovlucas2007} pointed out that if firms choose when to adjust, the first to do so are those whose prices are furthest from where they should be, and the aggregate price level is much more flexible than in the Calvo model. $\theta$ is therefore best read as the stickiness of the aggregate price level, net of sales, coordination problems and other influences, and not as the frequency with which some particular restaurant prints a menu.
+
+Whoever decides, a firm knows that the price it sets now may stay for several quarters, so it looks ahead. It charges a markup over a weighted average of future marginal costs. In this way the future enters today's prices, and that is the microeconomic reason why managing expectations can affect inflation.
+
+\section{Setting Up the Model}
+\subsection{Final goods and demand}
+The final good is assembled from a continuum of intermediate goods $j\in[0,1]$: $y_t=\left(\int y_t(j)^{\frac{\varepsilon-1}{\varepsilon}}\dd j\right)^{\frac{\varepsilon}{\varepsilon-1}}$. Cost minimisation gives demand and the price index,
+%%
+\begin{equation}
+y_t(j)=\left(\frac{P_t(j)}{P_t}\right)^{-\varepsilon}y_t,\qquad P_t=\left(\int P_t(j)^{1-\varepsilon}\dd j\right)^{\frac{1}{1-\varepsilon}}.
+\end{equation}
+%%zh
+\subsection{中间品企业}
+所有企业用同样的技术，在竞争性市场上租用要素。成本最小化使它们的实际边际成本相同，记为 $mc_t$，要素需求变成
+%%en
+\subsection{Intermediate goods firms}
+All firms use the same technology and rent inputs in competitive markets. Cost minimisation gives them all the same real marginal cost $mc_t$, and factor demands become
+%%
+\begin{equation}
+w_t=(1-\alpha)\,mc_t\,\frac{y_t\Delta_t}{n_t},\qquad r^k_t=\alpha\, mc_t\,\frac{y_t\Delta_t}{u_tk_{t-1}},\label{eq:nk_factor}
+\end{equation}
+%%zh
+其中 $\Delta_t=\int(P_t(j)/P_t)^{-\varepsilon}\dd j$ 是价格离散度，下文再解释。与第 2 章比较，要素报酬乘上了 $mc_t<1$：差额就是企业的利润，归家庭所有。
+
+\subsection{中央银行}
+%%en
+where $\Delta_t=\int(P_t(j)/P_t)^{-\varepsilon}\dd j$ is price dispersion, explained below. Compared with Chapter 2, factor payments are multiplied by $mc_t<1$. The difference is the firms' profit, which goes to households.
+
+\subsection{The central bank}
+%%
+\begin{equation}
+\frac{R_t}{R}=\left(\frac{R_{t-1}}{R}\right)^{\rho_R}\left[\pi_t^{\phi_\pi}\left(\frac{y_t}{y}\right)^{\phi_y}\right]^{1-\rho_R}e^{\varepsilon_{r,t}}.\label{eq:nk_rule}
+\end{equation}
+%%zh
+这是 \textcite{taylor1993} 规则的平滑形式。通胀高了、经济热了就加息，反之降息，听上去像常识，它的价值恰恰在于把常识写成了系数。$\rho_R$ 反映中央银行小步调整的习惯，$\varepsilon_{r,t}$ 是规则不能解释的部分，即货币政策冲击。
+
+名义债券把名义利率与家庭的跨期选择连起来：$1=\beta\E_t\dfrac{\lambda_{t+1}}{\lambda_t}\dfrac{R_t}{\pi_{t+1}}$。家庭关心的始终是 $R_t/\pi_{t+1}$，1988 年排队取款的人懂得这个方程。
+
+\section{推导}
+\subsection{最优重定价格}
+在 $t$ 期得到改价机会的企业选择 $P^*_t$，它将以概率 $\theta^s$ 一直用到 $t+s$ 期。企业最大化
+%%en
+This is a smoothed version of the \textcite{taylor1993} rule. Raise the rate when inflation is high and the economy is hot, lower it otherwise: it sounds like common sense, and its merit is to have put coefficients on common sense. $\rho_R$ reflects the habit of central banks of moving in small steps, and $\varepsilon_{r,t}$ is what the rule does not explain: the monetary policy shock.
+
+Nominal bonds link the nominal rate to household choices over time: $1=\beta\E_t\dfrac{\lambda_{t+1}}{\lambda_t}\dfrac{R_t}{\pi_{t+1}}$. What the household cares about is $R_t/\pi_{t+1}$, the interest it will be able to spend.
+
+\section{Derivation}
+\subsection{The optimal reset price}
+A firm that can adjust at $t$ chooses $P^*_t$, which will still be in force at $t+s$ with probability $\theta^s$. It maximises
+%%
+\begin{equation*}
+\E_t\sum_{s=0}^{\infty}(\beta\theta)^s\frac{\lambda_{t+s}}{\lambda_t}\left[\left(\frac{P^*_t}{P_{t+s}}\right)^{1-\varepsilon}-mc_{t+s}\left(\frac{P^*_t}{P_{t+s}}\right)^{-\varepsilon}\right]y_{t+s}.
+\end{equation*}
+%%zh
+对 $P^*_t$ 求导并整理，记 $p^*_t=P^*_t/P_t$，得
+%%en
+Differentiating with respect to $P^*_t$ and rearranging, with $p^*_t=P^*_t/P_t$,
+%%
+\begin{equation}
+p^*_t=\frac{\varepsilon}{\varepsilon-1}\,\frac{\E_t\sum_s(\beta\theta)^s\lambda_{t+s}\,mc_{t+s}\,(P_{t+s}/P_t)^{\varepsilon}y_{t+s}}{\E_t\sum_s(\beta\theta)^s\lambda_{t+s}\,(P_{t+s}/P_t)^{\varepsilon-1}y_{t+s}}\equiv\frac{\varepsilon}{\varepsilon-1}\frac{f_{2,t}}{f_{1,t}}.\label{eq:nk_reset}
+\end{equation}
+%%zh
+分子是成本的现值，分母是收入的现值，企业定价就是给一段长短不定的未来开出一个折中的数。价格灵活时（$\theta=0$）它退化为 $p^*_t=\frac{\varepsilon}{\varepsilon-1}mc_t$，即加成定价。
+
+无穷和不能直接放进计算机。把第一项与其余各项分开，可以写成递推形式：
+%%en
+The numerator is the present value of costs and the denominator that of revenues: the firm names one compromise figure for a future of unknown length. With flexible prices ($\theta=0$) the expression collapses to $p^*_t=\frac{\varepsilon}{\varepsilon-1}mc_t$, a markup over marginal cost.
+
+A computer cannot take infinite sums as they stand. Separating the first term from the rest gives a recursive form:
+%%
+\begin{align}
+f_{1,t}&=\lambda_ty_t+\beta\theta\,\E_t\,\pi_{t+1}^{\varepsilon-1}f_{1,t+1},\\
+f_{2,t}&=\lambda_t\,mc_t\,y_t+\beta\theta\,\E_t\,\pi_{t+1}^{\varepsilon}f_{2,t+1}.
+\end{align}
+%%zh
+\subsection{价格指数与价格离散度}
+每期有 $\theta$ 比例的企业保持旧价，其分布与上期全体企业相同，所以
+%%en
+\subsection{The price index and price dispersion}
+Each period a fraction $\theta$ of firms keep their old prices, and those prices are distributed like last period's prices of all firms. Hence
+%%
+\begin{equation}
+1=\theta\pi_t^{\varepsilon-1}+(1-\theta)(p^*_t)^{1-\varepsilon},\qquad \Delta_t=(1-\theta)(p^*_t)^{-\varepsilon}+\theta\pi_t^{\varepsilon}\Delta_{t-1}.
+\end{equation}
+%%zh
+把各企业的生产函数加总得到 $y_t\Delta_t=e^{a_t}(u_tk_{t-1})^{\alpha}n_t^{1-\alpha}$。$\Delta_t\ge1$：成本相同的商品价格不同，需求就从高价企业流向低价企业，同样的投入得到的最终品变少。价格本来是传递稀缺程度的信号，这里的差价传递的只是谁的菜单更旧。这是通胀的一种实际成本。它是二阶小量，在一阶近似下不影响动态，但对福利计算很重要。
+
+\subsection{新凯恩斯菲利普斯曲线}
+在零通胀稳态附近把以上方程线性化，消去 $\hat{p}^*_t$、$\hat{f}_{1,t}$、$\hat{f}_{2,t}$，得到
+%%en
+Aggregating production functions across firms gives $y_t\Delta_t=e^{a_t}(u_tk_{t-1})^{\alpha}n_t^{1-\alpha}$. We have $\Delta_t\ge1$: when goods that cost the same to make carry different prices, demand flows from expensive to cheap firms, and the same inputs yield less of the final good. Prices are supposed to signal scarcity. These differences signal only whose menu is older. This is one real cost of inflation. It is of second order and does not affect the dynamics in a first-order approximation, but it matters for welfare.
+
+\subsection{The New Keynesian Phillips curve}
+Linearising these equations around a zero-inflation steady state and eliminating $\hat{p}^*_t$, $\hat{f}_{1,t}$ and $\hat{f}_{2,t}$ gives
+%%
+\begin{equation}
+\hat{\pi}_t=\beta\E_t\hat{\pi}_{t+1}+\kappa_p\,\widehat{mc}_t,\qquad \kappa_p=\frac{(1-\theta)(1-\beta\theta)}{\theta}.\label{eq:nkpc}
+\end{equation}
+%%zh
+本书的参数给出 $\kappa_p=0.086$：边际成本上升 1\%，当季通胀上升约 0.09 个百分点。向前迭代得 $\hat{\pi}_t=\kappa_p\E_t\sum_{s\ge0}\beta^s\widehat{mc}_{t+s}$：通胀是未来边际成本的现值，它的脾气更像股价，而不像水温。它没有自身的惯性，如果边际成本立刻恢复，通胀也立刻恢复。这一点与数据有出入，也是后来许多修补工作的起点。\textcite{rotemberg1982} 的二次调价成本在一阶近似下给出同样形式的方程。
+
+\subsection{泰勒原则}
+均衡要唯一，名义利率对通胀的长期反应必须大于一对一。设想通胀预期无故上升，而名义利率跟得不够，实际利率就会下降，需求随之扩张，物价真的上涨，预期便自我实现。1988 年的抢购就有这种味道：人们担心涨价，抢购又推动了涨价。中央银行的职责是让这种担心无利可图，通胀每升一点，利率要升得更多。条件大致是 $\phi_\pi>1$，$\phi_y>0$ 使它略为放宽。读者可以把 \file{phipi} 改成 0.9，\file{check} 会报告条件不满足。
+
+\section{经济含义}
+\subsection{加息}
+图 \ref{fig:f03_irf} 是货币政策冲击为年化 1 个百分点时的响应。名义利率实际只上升 0.76 个百分点，因为产出和通胀的下降使规则部分抵消了冲击。通胀下降 0.66 个百分点，实际利率因此上升 1.2 个百分点。
+%%en
+Our parameters give $\kappa_p=0.086$: a 1\% rise in marginal cost raises inflation in the quarter by about 0.09 percentage points. Iterating forward, $\hat{\pi}_t=\kappa_p\E_t\sum_{s\ge0}\beta^s\widehat{mc}_{t+s}$: inflation is the present value of future marginal costs, and in temperament it is closer to a share price than to the temperature of a bath. It has no inertia of its own; if marginal cost returns to normal at once, so does inflation. The data disagree on this point, and much later work began by trying to repair it. The quadratic adjustment cost of \textcite{rotemberg1982} gives an equation of the same form to first order.
+
+\subsection{The Taylor principle}
+For equilibrium to be unique, the nominal rate must respond more than one for one to inflation in the long run. Suppose expected inflation rises for no reason and the nominal rate does not keep up. The real rate falls, demand expands, prices do rise and the expectation has fulfilled itself. The central bank's job is to make such expectations unprofitable: for every point of inflation the rate has to go up by more than a point. The condition is roughly $\phi_\pi>1$; $\phi_y>0$ relaxes it a little. Set \file{phipi} to 0.9 and \file{check} will report that the condition fails.
+
+\section{Economic Interpretation}
+\subsection{A rate rise}
+Figure~\ref{fig:f03_irf} shows the responses to a monetary policy shock of 1 percentage point at an annual rate. The nominal rate actually rises by only 0.76 points, because lower output and inflation make the rule undo part of the shock. Inflation falls by 0.66 points, so the real rate rises by 1.2 points.
+%%
+\fig{1}{f03_irf}{\zhen{粘性价格模型：货币政策收紧 1 个百分点（年化）后的响应}{Sticky-price model: responses to a monetary tightening of 1 percentage point (annualised)}}
+%%zh
+这组曲线可以连成一个故事。起点是价格不能马上全部调整，名义利率上升于是成了实际利率上升。存钱变得划算，借钱变得昂贵，家庭推迟消费，企业推迟投资：消费最多下降 0.12\%，投资最多下降 0.36\%。东西卖得少了，企业并不能靠立刻降价把货清掉，只好减少产量和用工，产出最多下降 0.24\%，前面那个“数字怎样让人失业”的问题在这里有了答案。用工减少又使工资和边际成本松动，后者下降 0.67\%；轮到改价的企业看到成本低了，便把价格调低，通胀随之下降。从利率到通胀，中间必须经过产出与就业，这就是为什么压低通胀很少是免费的。
+
+\begin{insight}
+价格粘性的作用不是让价格“不动”，而是让一部分价格不动。能改价的企业考虑到竞争对手还没改价，自己也不敢降太多。市场上只要有几位韩康，计然也得放慢脚步。
+\end{insight}
+
+\subsection{生产率冲击与工时}
+图 \ref{fig:f03_compare} 说明名义刚性怎样改变生产率冲击的作用。需求由消费和投资决定，短期内跟不上生产率，企业用更少的工人就能满足订单，工时下降 0.79\%，比弹性价格下的 0.60\% 更多。产出当期几乎不动。技术进步的第一个后果竟是活儿变少，担心机器抢饭碗的人在短期里并没有全错；要等价格降下来、需求跟上去，他们的担心才会落空。这个响应与 \textcite{gali1999} 的估计相符。
+%%en
+The curves can be read as one story. It starts from the fact that not all prices can adjust at once, so that a higher nominal rate is a higher real rate. Saving now pays and borrowing hurts. Households postpone consumption and firms postpone investment: consumption falls by at most 0.12\% and investment by at most 0.36\%. Firms sell less, and since they cannot all clear their shelves by cutting prices, they cut production and employment instead. Output falls by at most 0.24\%, which answers the question of how a number can put people out of work. With fewer hours worked, wages and marginal cost ease, the latter by 0.67\%; firms whose turn has come to change their price see lower costs and lower it, and inflation falls. The road from the interest rate to inflation runs through output and employment, which is why disinflation is seldom free.
+
+\begin{insight}
+Price stickiness does not mean that prices stand still; it means that some of them do. Firms that can adjust know that their competitors have not yet done so, and hesitate to cut very far. A few nickel Cokes are enough to slow down the whole counter.
+\end{insight}
+
+\subsection{Productivity shocks and hours}
+Figure~\ref{fig:f03_compare} shows how nominal rigidity changes the effect of a productivity shock. Demand is set by consumption and investment and cannot keep up with productivity in the short run. Firms fill their orders with fewer workers, and hours fall by 0.79\%, more than the 0.60\% under flexible prices. Output hardly moves on impact. The first effect of technical progress is less work, and in the short run the Luddites were not entirely wrong; it takes lower prices and higher demand to prove them so. The response agrees with the estimates of \textcite{gali1999}.
+%%
+\fig{1}{f03_compare}{\zhen{生产率上升 0.7\% 后的响应：弹性价格与粘性价格}{Responses to a 0.7\% rise in productivity: flexible and sticky prices}}
+%%zh
+\section{完整模型}
+表 \ref{tab:nk_eq} 列出本章的全部二十三方程。家庭一组几乎原样搬来，只多了名义债券的欧拉方程，实际利率从此由名义利率与预期通胀得出。生产一组的三方程因边际成本与价格离散而改写，定价一组的五方程和货币政策规则是新的，其余十二方程与第 2 章相同。稳态中 $\pi=p^*=\Delta=1$，$mc=(\varepsilon-1)/\varepsilon$，资本为 $k=n(\alpha\,mc/r^k)^{1/(1-\alpha)}$：加成使稳态资本和产出低于第 1 章。
+%%en
+\section{The Complete Model}
+Table~\ref{tab:nk_eq} lists all twenty-three equations of this chapter. The households move in almost unchanged. The only newcomer among their equations is the Euler equation for nominal bonds, and the real interest rate now follows from the nominal rate and expected inflation. The three equations of production are rewritten because of marginal cost and price dispersion, the five of price setting and the monetary policy rule are new, and the other twelve are those of Chapter 2. In steady state $\pi=p^*=\Delta=1$, $mc=(\varepsilon-1)/\varepsilon$ and $k=n(\alpha\,mc/r^k)^{1/(1-\alpha)}$: the markup keeps steady-state capital and output below those of Chapter 1.
+%%
+\begin{eqtable}{\zhen{第 3 章的完整模型}{The complete model of Chapter 3}}{tab:nk_eq}
+\eqgroup{\zhen{家庭}{Households}}
+ & \zhen{边际效用}{Marginal utility} & $\lambda_t=e^{z_t}(c_t-hc_{t-1})^{-\sigma}$\\*
+ & \zhen{劳动供给}{Labour supply} & $\chi e^{z_t}n_t^{\varphi}=\lambda_tw_t$\\*
+ & \zhen{投资需求}{Investment demand} & $1=q_te^{\zeta_t}\left[1-S_t-S'_t\frac{x_t}{x_{t-1}}\right]+\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}q_{t+1}e^{\zeta_{t+1}}S'_{t+1}\left(\frac{x_{t+1}}{x_t}\right)^2$\\
+ & \zhen{资本价值}{Value of capital} & $q_t=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\left[r^k_{t+1}u_{t+1}-a(u_{t+1})+(1-\delta)q_{t+1}\right]$\\
+ & \zhen{利用率}{Utilisation} & $r^k_t=a_1\left[1+\frac{\psi}{1-\psi}(u_t-1)\right]$\\
+ & \zhen{利用成本}{Utilisation cost} & $a(u_t)=a_1\left[(u_t-1)+\frac{\psi}{1-\psi}\frac{(u_t-1)^2}{2}\right]$\\
+ & \zhen{名义债券的欧拉方程}{Nominal bond Euler equation}\new & $1=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\frac{R_t}{\pi_{t+1}}$\\
+ & \zhen{实际利率}{Real interest rate}\new & $R^r_t=\E_tR_t/\pi_{t+1}$\\
+\eqgroup{\zhen{生产}{Production}}
+ & \zhen{生产函数}{Production function}\new & $y_t\Delta_t=e^{a_t}(u_tk_{t-1})^{\alpha}n_t^{1-\alpha}$\\
+ & \zhen{劳动需求}{Labour demand}\new & $w_t=(1-\alpha)mc_ty_t\Delta_t/n_t$\\
+ & \zhen{资本需求}{Capital demand}\new & $r^k_t=\alpha mc_ty_t\Delta_t/(u_tk_{t-1})$\\
+\eqgroup{\zhen{定价}{Price setting}}
+ & \zhen{收入的现值}{Present value of revenue}\new & $f_{1,t}=\lambda_ty_t+\beta\theta\E_t\pi_{t+1}^{\varepsilon-1}f_{1,t+1}$\\
+ & \zhen{成本的现值}{Present value of cost}\new & $f_{2,t}=\lambda_tmc_ty_t+\beta\theta\E_t\pi_{t+1}^{\varepsilon}f_{2,t+1}$\\
+ & \zhen{最优重定价格}{Optimal reset price}\new & $p^*_t=\frac{\varepsilon}{\varepsilon-1}f_{2,t}/f_{1,t}$\\
+ & \zhen{价格指数}{Price index}\new & $1=\theta\pi_t^{\varepsilon-1}+(1-\theta)(p^*_t)^{1-\varepsilon}$\\
+ & \zhen{价格离散度}{Price dispersion}\new & $\Delta_t=(1-\theta)(p^*_t)^{-\varepsilon}+\theta\pi_t^{\varepsilon}\Delta_{t-1}$\\
+\eqgroup{\zhen{资本积累与资源约束}{Capital accumulation and the resource constraint}}
+ & \zhen{资本积累}{Capital accumulation} & $k_t=(1-\delta)k_{t-1}+e^{\zeta_t}(1-S_t)x_t$\\
+ & \zhen{资源约束}{Resource constraint} & $y_t=c_t+x_t+g_t+a(u_t)k_{t-1}$\\
+\eqgroup{\zhen{货币政策与外生过程}{Monetary policy and exogenous processes}}
+ & \zhen{货币政策规则}{Monetary policy rule}\new & $\frac{R_t}{R}=\left(\frac{R_{t-1}}{R}\right)^{\rho_R}\left[\pi_t^{\phi_\pi}\left(\frac{y_t}{y}\right)^{\phi_y}\right]^{1-\rho_R}e^{\varepsilon_{r,t}}$\\
+ & \zhen{生产率}{Productivity} & $a_t=\rho_aa_{t-1}+\varepsilon_{a,t}$\\
+ & \zhen{政府购买}{Government purchases} & $\log(g_t/g)=\rho_g\log(g_{t-1}/g)+\varepsilon_{g,t}$\\*
+ & \zhen{投资效率}{Investment efficiency} & $\zeta_t=\rho_{\zeta}\zeta_{t-1}+\varepsilon_{\zeta,t}$\\*
+ & \zhen{偏好}{Preference} & $z_t=\rho_zz_{t-1}+\varepsilon_{z,t}$\\
+\end{eqtable}
+\eqnote{\zhen{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$，$S'_t=\kappa(x_t/x_{t-1}-1)$，代码中直接展开写出。}{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$ and $S'_t=\kappa(x_t/x_{t-1}-1)$; the code writes them out in full.}}
+\begin{table}[htbp]\centering\small
+\caption{\zhen{第 3 章新增参数}{New parameters in Chapter 3}}\label{tab:nk_par}
+\begin{tabularx}{\textwidth}{@{}lr>{\raggedright\arraybackslash}X@{}}
+\toprule
+$\varepsilon$ & 6 & \zhen{商品替代弹性，稳态加成 20\%}{elasticity of substitution between goods; steady-state markup of 20\%}\\
+$\theta$ & 0.75 & \zhen{价格不变的概率，平均持续四个季度}{probability of no price change; average duration of four quarters}\\
+$\rho_R$ & 0.8 & \zhen{利率平滑}{interest rate smoothing}\\
+$\phi_\pi$ & 1.7 & \zhen{对通胀的长期反应}{long-run response to inflation}\\
+$\phi_y$ & 0.125 & \zhen{对产出的反应；换成年化利率为 0.5}{response to output; 0.5 for an annualised rate}\\
+$\sigma_r$ & 0.0025 & \zhen{货币政策冲击的标准差，年化 1 个百分点}{standard deviation of the policy shock, 1 point annualised}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+\codesection{\zhen{Dynare 代码}{Dynare Code}}
+\codefile{ch03_nk.mod}
+
+%%zh
+\section{现实案例：美联储 2021 至 2023 年的政策}
+\subsection{问题}
+2021 年春季起，美国核心通胀迅速上升，而联邦基金利率直到 2022 年 3 月都停在零附近，此后一年半内升到 5.3\%。美联储是否行动过晚？如果它一直按泰勒规则行事，通胀会低多少？事后诸葛亮人人会当，模型的用处是迫使诸葛亮写清楚自己的假定。
+
+\subsection{度量政策偏离}
+把规则 \eqref{eq:nk_rule} 应用到数据。用年化百分点表示，
+%%en
+\section{Case Study: The Federal Reserve in 2021--2023}
+\subsection{The question}
+From the spring of 2021 US core inflation rose quickly, while the federal funds rate stayed near zero until March 2022 and then climbed to 5.3\% within a year and a half. Did the Federal Reserve act too late? How much lower would inflation have been had it followed a Taylor rule throughout? Monday-morning quarterbacks are never in short supply. The use of a model is to make them write down their assumptions.
+
+\subsection{Measuring the deviation}
+Apply the rule \eqref{eq:nk_rule} to the data. In annualised percentage points,
+%%
+\begin{equation}
+e_{r,t}=(i_t-r^*-\pi^*)-0.8\,(i_{t-1}-r^*-\pi^*)-0.2\left[1.7\,(\pi_t-\pi^*)+0.5\,\text{gap}_t\right].
+\end{equation}
+%%zh
+$i_t$ 是联邦基金利率的季度均值，$\pi_t$ 是核心 PCE 价格的季度环比年率，$\text{gap}_t$ 是用国会预算办公室潜在产出算出的产出缺口，$\pi^*=2$，$r^*=0.5$。图 \ref{fig:f03_data} 右边画出结果：2021 年一季度到 2022 年三季度，利率每个季度都比规则低，偏离最大时为 1.9 个百分点；2022 年四季度以后略高于规则。
+\fig{1}{f03_data}{联邦基金利率、核心通胀与规则偏离。数据来源：FRED。}
+\subsection{模型实验}
+把每个季度的偏离当作一次新的货币政策冲击，用模型的脉冲响应叠加，得到政策偏离对各变量的累计贡献。图 \ref{fig:f03_fed} 给出两个模型的结果：本章的粘性价格模型，以及第 \ref{ch:wages} 章再加入粘性工资的模型。
+%%en
+Here $i_t$ is the quarterly average federal funds rate, $\pi_t$ the annualised quarterly change in core PCE prices and $\text{gap}_t$ the output gap based on the Congressional Budget Office's potential output, with $\pi^*=2$ and $r^*=0.5$. The right panel of Figure~\ref{fig:f03_data} shows the result. From 2021Q1 to 2022Q3 the rate was below the rule in every quarter, by up to 1.9 points; from 2022Q4 it was slightly above.
+\fig{1}{f03_data}{Federal funds rate, core inflation and deviations from the rule. Source: FRED.}
+\subsection{The experiment}
+We treat each quarter's deviation as a new monetary policy shock and add up the model's impulse responses, which gives the cumulative contribution of the deviations to each variable. Figure~\ref{fig:f03_fed} reports two models: the sticky-price model of this chapter and the model of Chapter~\ref{ch:wages}, which adds sticky wages.
+%%
+\fig{1}{f03_fed}{\zhen{规则偏离对通胀、产出和利率的贡献，2021 年一季度至 2023 年四季度}{Contribution of the deviations to inflation, output and the policy rate, 2021Q1--2023Q4}}
+%%zh
+\subsection{结果}
+在本章的模型里，政策偏离在 2022 年一季度使通胀高 2.8 个百分点，使产出高 1.6\%。当季核心通胀年率为 5.9\%，比目标高 3.9 个百分点，政策偏离可以解释其中大部分。
+
+加入粘性工资以后，答案大不相同：通胀的贡献最多只有 0.9 个百分点，产出的贡献却升到 2.3\%。工资不能马上上涨，边际成本就跟不上需求，扩张更多表现为产量。两个模型用的是同样的政策偏离，结论相差三倍。
+
+\subsection{怎样看待这个回答}
+三倍的差距来自哪里？来自菲利普斯曲线的斜率：同样的过热，曲线陡就变成通胀，曲线平就变成产出。而这个斜率正是争议所在，多数估计更接近第二个模型。\textcite{bernankeblanchard2025} 用另一种方法得到相近的看法：早期的通胀主要来自能源、食品和部门性短缺，劳动力市场过热的作用较小但更持久。所以案例给出的与其说是一个答案，不如说是一条线索：想知道美联储该负多大责任，先去弄清物价对成本有多敏感。
+
+即使斜率没有争议，规则偏离也不等于政策失误。2020 年美联储采用了平均通胀目标，承诺让通胀暂时超过 2\%，这部分偏离是公开宣布过的，履行诺言不应算作犯错。公开宣布还带来另一个问题：我们把每个季度的偏离都当作意外，若公众早已预见到低利率会持续，前期的作用会更大。规则是一把尺子，它量得出距离，量不出对错。
+
+\codefile{ch03_fed.mod}
+
+\section{小结}
+垄断竞争给了企业定价权，Calvo 假定让价格不同步调整，两者合起来得到新凯恩斯菲利普斯曲线。名义利率由此影响实际利率和产出，休谟和计然都说对了一半：长期看，货币只改变价格；短期看，价格来不及改变，改变的就是产出。模型的一个缺点已经显现：通胀和实际工资对需求反应过快。加息 1 个百分点，实际工资下降 0.78\%，而数据中的实际工资几乎不动。下一章处理工资。
+
+\begin{exercises}
+\item 从 \eqref{eq:nk_reset} 出发推导 \eqref{eq:nkpc}。在哪一步用到了稳态通胀为零？
+\item 令 $\theta=0.01$，验证货币政策冲击不再影响产出。通胀和名义利率怎样变化？
+\item 把 $\phi_\pi$ 从 0.9 逐步提高到 1.1，记录 \file{check} 的结果。$\phi_y=0.5$ 时临界值怎样变化？
+\item 用二阶近似（\file{order=2}）求解，比较平均价格离散度在通胀波动大和小时的差别。
+\item 案例中取 $r^*=0.5$。若取 1 或 0，规则偏离与通胀贡献怎样变化？
+\end{exercises}
+
+\further
+\textcite{cgg1999} 是理解新凯恩斯货币政策分析的经典综述。附录 \ref{app:price} 给出 Rotemberg 调价成本、Kimball 聚合、指数化和产出缺口，第 \ref{sec:x_mat} 与 \ref{sec:x_mon} 节给出中间投入品与货币。
+%%en
+\subsection{Results}
+In the model of this chapter the deviations raised inflation by 2.8 points and output by 1.6\% in 2022Q1. Core inflation in that quarter was 5.9\% at an annual rate, 3.9 points above target, so the deviations account for most of the excess.
+
+With sticky wages the answer is very different. The contribution to inflation is at most 0.9 points, while that to output rises to 2.3\%. When wages cannot rise at once, marginal cost does not keep up with demand and the expansion shows up in quantities. The two models are fed the same deviations, and their conclusions differ by a factor of three.
+
+\subsection{How to read this answer}
+Where does the factor of three come from? From the slope of the Phillips curve. The same overheating becomes inflation if the curve is steep and output if it is flat, and the slope is precisely what is in dispute. Most estimates are closer to the second model. \textcite{bernankeblanchard2025} reach a similar view by another route: the early inflation came mainly from energy, food and sectoral shortages, while the overheated labour market contributed less but more persistently. What the case delivers is therefore less a verdict than a lead. Those who want to know how much the Federal Reserve is to blame should first find out how sensitive prices are to costs.
+
+Even if the slope were agreed, a deviation from a rule is not the same as a mistake. In 2020 the Federal Reserve adopted average inflation targeting and undertook to let inflation run above 2\% for a time, so part of the deviation had been announced, and keeping a promise should not be booked as an error. The announcement raises another difficulty. We treat every quarter's deviation as a surprise; if the public had foreseen that rates would stay low, the early effects would have been larger. A rule is a ruler. It measures distance, and it has nothing to say about right and wrong.
+
+\codefile{ch03_fed.mod}
+
+\section{Summary}
+Monopolistic competition gives firms pricing power, and the Calvo assumption keeps prices from adjusting together. The two combine into the New Keynesian Phillips curve, through which the nominal interest rate affects the real rate and output. Hume had the outline: in the long run money changes only prices, and in the interval, while prices are still on their way, it changes output. One weakness of the model is already visible: inflation and real wages respond too fast to demand. After a rate rise of 1 point the real wage falls by 0.78\%, whereas in the data real wages hardly move. The next chapter turns to wages.
+
+\begin{exercises}
+\item Derive \eqref{eq:nkpc} from \eqref{eq:nk_reset}. At which step do you use zero steady-state inflation?
+\item Set $\theta=0.01$ and verify that monetary policy shocks no longer affect output. What happens to inflation and the nominal rate?
+\item Raise $\phi_\pi$ from 0.9 to 1.1 in small steps and record what \file{check} reports. How does the threshold change with $\phi_y=0.5$?
+\item Solve the model to second order (\file{order=2}) and compare average price dispersion when inflation is volatile and when it is not.
+\item The case uses $r^*=0.5$. How do the deviations and the contribution to inflation change with 1 or 0?
+\end{exercises}
+
+\further
+\textcite{cgg1999} is the classic survey of monetary policy analysis in the New Keynesian model. Appendix~\ref{app:price} covers Rotemberg adjustment costs, Kimball aggregation, indexation and the output gap, and Sections~\ref{sec:x_mat} and~\ref{sec:x_mon} cover intermediate inputs and money.
+%%
+\input{read03}

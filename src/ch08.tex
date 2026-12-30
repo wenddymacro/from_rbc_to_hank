@@ -1,0 +1,335 @@
+%%zh
+\chapter{气候与碳定价}\label{ch:climate}
+\begin{block}
+在第 4 章的模型上加三样东西：生产产生碳排放，排放积累成碳存量并损害生产率，企业可以花钱减排。政府给每单位排放定一个价格，收入退还家庭。
+\end{block}
+
+气候政策常被看作几十年的长期问题，但它的宏观后果从碳价开始上升的那一年就出现：成本增加、通胀变化、投资调整。把碳排放放进中等规模模型，可以同时看短期与长期。
+
+\section{现实经济基础}
+\subsection{卖炭翁的愿望}
+白居易写过一位在终南山伐薪烧炭的老人：“可怜身上衣正单，心忧炭贱愿天寒。”衣裳单薄的人盼着天冷，因为天冷了炭才卖得起价。这两句诗历来被当作民生疾苦来读，它同时也是一段准确的经济学：人对价格的反应，可以强过对寒冷的反应。老人不会因为终南山的林子渐渐稀疏而少砍一棵树，也没有哪位买炭的长安人会想到烟飘到哪里去了。炭价里有工钱，有脚力钱，偏偏没有林子和烟的钱。
+
+把老人换成一座火电厂，把终南山换成全球大气，问题没有变，只是放大了许多倍。一吨二氧化碳从烟囱里出去，损害由全世界分担，要过几十年才慢慢显现，电价里没有它。没有价格的东西，市场就当它不存在。
+
+\subsection{竭泽而渔的算术}
+古人不是没有想过对策。城濮之战前，雍季劝晋文公说：“竭泽而渔，岂不获得？而明年无鱼。”孟子对梁惠王讲得更具体：“数罟不入洿池，鱼鳖不可胜食也；斧斤以时入山林，材木不可胜用也。”密网不许下池，砍树要按时节，用今天的话说，这是数量管制。它对付一口鱼塘很有效，因为塘主看得见塘里的鱼，也得到明年的鱼。大气没有塘主。各国都知道该少撒几网，又都希望别人先收网。
+
+于是有两个问题要回答。长期的问题是，少排放值多少钱？\textcite{nordhaus2017} 一类的模型把气候系统接在经济增长模型上，计算一吨排放在将来造成的全部损失，得到的碳社会成本约为每吨 31 美元（2010 年美元，对应 2015 年的排放）；\textcite{barrage2024} 更新模型后，数值大幅上升。分歧主要来自两处：高温时损害有多大，以及怎样贴现遥远的将来。
+
+短期的问题是，真给碳定了价，今年和明年会发生什么？物价涨多少，投资掉多少，中央银行要不要管？长期模型以五年十年为一期，回答不了这些。把排放放进 DSGE 模型的早期工作有 \textcite{heutel2012}，它研究碳税应当随周期怎样变动；\textcite{annic2015} 加入粘性价格，比较碳税与总量控制；\textcite{ghkt2014} 证明在较简单的条件下，最优碳税与产出成固定比例。本章的模型属于这一支，它主要回答第二个问题。
+
+\subsection{增长与强度的赛跑}
+图 \ref{fig:f08_data} 说明了气候问题的两面。全球排放由 2005 年的 300 亿吨升到 2024 年的 396 亿吨，中国由 62 亿吨升到 131 亿吨，美国和欧盟已经下降。同一时期，中国每单位产出的排放几乎减半，由每国际元 1.38 千克降到 0.71 千克。排放总量取决于产出增长与强度下降的赛跑，二十年来两位选手都跑得不慢，只是前者一直领先。
+%%en
+\chapter{Climate and Carbon Pricing}\label{ch:climate}
+\begin{block}
+Three things are added to the model of Chapter 4. Production causes carbon emissions; emissions accumulate into a stock of carbon that damages productivity; and firms can pay to abate. The government puts a price on each unit of emissions and returns the revenue to households.
+\end{block}
+
+Climate policy is often seen as a matter of decades, but its macroeconomic consequences begin in the year the carbon price starts to rise: costs go up, inflation moves, investment adjusts. Putting emissions into a medium-scale model lets us look at the short and the long run together.
+
+\section{Foundations in the Real Economy}
+\subsection{Two London smells}
+In 1661 John Evelyn presented Charles II with a pamphlet called \emph{Fumifugium}, on the coal smoke of London. The smoke came from brewers, dyers and lime-burners, who made a profit, and settled on everybody else. Evelyn proposed to move these trades out of the city and to surround it with hedges of sweet-smelling flowers. The king was charmed, a bill was drafted, and nothing much happened for about three hundred years.
+
+In the hot summer of 1858 the Thames, which served as the city's sewer, began to stink so badly that the curtains of the new Houses of Parliament had to be soaked in chloride of lime. This time a bill passed in under three weeks, and London got the sewers it still uses. The difference between the two cases was not the size of the damage. It was who had to breathe it. The smoke fell on other people. The river ran under the windows of the legislators.
+
+Carbon dioxide is Evelyn's problem in its purest form. It does not smell, it spreads over the whole planet, and most of those who will feel it are not born yet. Nobody's curtains are at stake, and so the price of electricity contains the coal, the wages and the profit, and nothing for the smoke.
+
+\subsection{Two questions about a tonne of carbon}
+Two questions follow. The long-run question is what it is worth to avoid a tonne. William Nordhaus attached a description of the climate to a model of economic growth and added up all future damage from one more tonne. In \textcite{nordhaus2017} this social cost of carbon is about 31 dollars (in 2010 dollars, for emissions in 2015); the updated model of \textcite{barrage2024} gives much higher values. Two points account for most of the disagreement: how large damage is at high temperatures, and how to discount the distant future.
+
+The short-run question is what happens this year and next once carbon has a price. How much do prices rise and investment fall, and should the central bank do anything about it? A model that moves in steps of five or ten years cannot say. Among early papers that put emissions into a DSGE model, \textcite{heutel2012} studies how a carbon tax should vary over the business cycle, and \textcite{annic2015} add sticky prices and compare a tax with a cap. \textcite{ghkt2014} show that under fairly simple conditions the optimal carbon tax is a constant fraction of output. The model of this chapter belongs to this family and is mainly about the second question.
+
+\subsection{A race}
+Figure~\ref{fig:f08_data} shows the two sides of the problem. Global emissions rose from 30.0 billion tonnes in 2005 to 39.6 in 2024. China's rose from 6.2 to 13.1, while those of the United States and the European Union have been falling. Over the same period China's emissions per unit of output almost halved, from 1.38 to 0.71 kilograms per international dollar. Total emissions are a race between the growth of output and the fall in intensity. Both have been running hard for twenty years, and growth has stayed in front.
+%%
+\fig{1}{f08_data}{\zhen{中国、美国与欧盟的二氧化碳排放总量与排放强度。数据来源：世界银行。}{Carbon dioxide emissions and emission intensity in China, the United States and the European Union. Source: World Bank.}}
+%%zh
+\section{微观经济基础}
+\subsection{缺了一个市场}
+福利定理的前提里，还剩一条没有动过：所有影响别人的东西都有价格。一家企业多排放一吨二氧化碳，损失由全世界分担，自己几乎不受影响，所以不会主动少排。这就是外部性，私人成本低于社会成本。它的另一种说法是缺了一个市场：如果干净的空气有主人，排放就得向主人买。
+
+既然病根是缺了价格，药方就是把价格补上。庇古主张由政府征税，税额等于造成的损害，使企业面对完整的成本。\textcite{coase1960} 指出，只要产权界定清楚、谈判没有成本，当事人自己也能谈出同样的结果；可惜大气的当事人有八十亿，还要加上没出生的，谈判桌摆不下。第三种办法是规定总量、允许买卖，孟子的“斧斤以时”加上一个集市，便是今天的碳市场。\textcite{weitzman1974} 证明，成本与损害都不确定时，定价格与定数量并不等价，附录第 \ref{sec:x_car} 节会比较它们。
+
+理想的碳价等于一吨排放在将来造成的全部损失的现值，称为\keyterm{碳的社会成本}。它的大小对贴现率极为敏感：一百年后的 100 元，按年利率 1\% 贴现，今天值 37 元，按 5\% 贴现，不到 8 角。经济学家关于气候的许多争吵，争的其实是我们该多看重曾孙。
+
+\subsection{减排的次序}
+企业可以改用清洁能源、更新设备或加装捕集装置。先做便宜的，再做贵的，所以边际减排成本递增。企业比较多减一吨的成本与少付的碳价，把减排做到两者相等为止，这与第 1 章企业决定雇多少人是同一种算法。由此得到定价优于命令的一般理由：所有企业面对同一个碳价，它们的边际减排成本便自动拉平，同样的减排量由最便宜的人去完成，而政府不必知道谁便宜。在本章的设定里，减排率只取决于碳价，与企业规模无关。
+
+\section{建模}
+\subsection{排放、碳存量与损害}
+扣除减排投入之前的产出称为毛产出 $y^g_t$：
+%%en
+\section{Microeconomic Foundations}
+\subsection{A missing market}
+One of the conditions of the welfare theorem has survived until now: everything that affects other people has a price. When a firm emits another tonne of carbon dioxide the damage is shared by the whole world and the firm itself hardly feels it, so it has no reason to emit less. This is an externality, a gap between private and social cost, and another name for it is a missing market. If clean air had an owner, emitters would have to buy it.
+
+If the disease is a missing price, the cure is to supply one. Arthur Pigou, writing about woods set on fire by sparks from railway engines, proposed that the state charge for the damage. \textcite{coase1960} answered that if property rights are clear and bargaining is free, the landowner and the railway will reach the same result by themselves. For sparks he had a point. For the atmosphere the parties number eight billion, not counting the unborn, and no table is long enough. A third method fixes the total and lets people trade it, which gives the commons of \textcite{hardin1968} a gate and a ticket office. \textcite{weitzman1974} showed that when costs and damages are uncertain it is not the same thing to fix the price and to fix the quantity; Section~\ref{sec:x_car} in the appendices compares them.
+
+The ideal price equals the present value of all future damage from one tonne, the \keyterm{social cost of carbon}. It is extremely sensitive to the discount rate. A hundred dollars a century from now is worth 37 dollars today at 1\% a year, and less than 80 cents at 5\%. Many quarrels among economists about the climate are really about how much we care for our great-grandchildren.
+
+\subsection{Cheap tonnes first}
+Firms can switch to clean energy, replace equipment or install capture facilities. They do the cheap things first and the expensive ones later, so the marginal cost of abatement rises. A firm compares the cost of abating one more tonne with the carbon price it saves and abates until the two are equal, by the same reasoning with which the firm of Chapter 1 decided how many people to hire. This is the general case for prices over commands. When all firms face one carbon price their marginal costs are equalised without anybody arranging it, every tonne is abated by whoever can do it most cheaply, and the government need not know who that is. In our setting the abatement rate depends only on the carbon price and not on the size of the firm.
+
+\section{Setting Up the Model}
+\subsection{Emissions, the carbon stock and damage}
+Output before abatement inputs are deducted is called gross output $y^g_t$:
+%%
+\begin{align}
+y^g_t&=e^{a_t}\,D(m_t)\,(u_tk_{t-1})^{\alpha}(n^d_t)^{1-\alpha},\qquad D(m_t)=e^{-\xi_mm_t},\\
+em_t&=\iota_t\,(1-\mu_t)\,y^g_t,\\
+m_t&=(1-\delta_m)\,m_{t-1}+em_t.
+\end{align}
+%%zh
+$\iota_t$ 是排放强度，$\mu_t\in[0,1]$ 是减排率，$m_t$ 是大气中的碳存量，每季度自然消散 $\delta_m=0.21\%$，半衰期约 83 年。损害系数 $D$ 随碳存量上升而下降。这里只有一个国家，碳存量全部来自自己的排放；代码中的 \file{erow} 可以加入其他地区的排放。
+
+\subsection{减排成本与碳价}
+把减排率提高到 $\mu_t$，要用掉毛产出的 $\theta_1\mu_t^{\theta_2}$。企业还要为剩下的排放支付碳价 $p^c_t$，收入 $p^c_tem_t$ 一次性退还家庭。每单位毛产出承担的气候成本为
+%%en
+$\iota_t$ is emission intensity, $\mu_t\in[0,1]$ the abatement rate and $m_t$ the stock of carbon in the atmosphere, of which $\delta_m=0.21\%$ disappears each quarter, a half-life of about 83 years. The damage factor $D$ falls as the stock rises. There is only one country here, and the stock comes entirely from its own emissions; \file{erow} in the code can add those of other regions.
+
+\subsection{Abatement costs and the carbon price}
+Raising the abatement rate to $\mu_t$ uses up a fraction $\theta_1\mu_t^{\theta_2}$ of gross output. Firms also pay the carbon price $p^c_t$ on remaining emissions, and the revenue $p^c_tem_t$ is returned to households as a lump sum. The climate cost per unit of gross output is
+%%
+\begin{equation}
+\theta_1\mu_t^{\theta_2}+p^c_t\iota_t(1-\mu_t).\label{eq:cl_cost}
+\end{equation}
+%%zh
+排放强度与碳价围绕稳态作一阶自回归变动。
+
+\section{推导}
+\subsection{最优减排}
+企业选择 $\mu_t$ 使 \eqref{eq:cl_cost} 最小：
+%%en
+Emission intensity and the carbon price follow first-order autoregressions around their steady states.
+
+\section{Derivation}
+\subsection{Optimal abatement}
+The firm chooses $\mu_t$ to minimise \eqref{eq:cl_cost}:
+%%
+\begin{equation}
+p^c_t\iota_t=\theta_1\theta_2\,\mu_t^{\theta_2-1}.\label{eq:cl_foc}
+\end{equation}
+%%zh
+右边是边际减排成本。取 $\theta_2=2.6$，减排率对碳价的弹性为 $1/(\theta_2-1)=0.625$：碳价提高 10\%，减排率上升约 6\%。$\theta_1\theta_2=0.19$ 是完全减排时的边际成本，与 \textcite{nordhaus2017} 的“后备技术”价格相对应。
+
+\subsection{净边际成本}
+边际成本 $mc_t$ 分成三部分：付给劳动与资本的 $mc^n_t$、减排支出、碳价支出。因此
+%%en
+The right side is the marginal cost of abatement. With $\theta_2=2.6$ the elasticity of the abatement rate with respect to the carbon price is $1/(\theta_2-1)=0.625$: a 10\% higher price raises the abatement rate by about 6\%. $\theta_1\theta_2=0.19$ is marginal cost at complete abatement and corresponds to the price of the ``backstop technology'' in \textcite{nordhaus2017}.
+
+\subsection{Net marginal cost}
+Marginal cost $mc_t$ has three parts: payments to labour and capital $mc^n_t$, abatement spending, and carbon payments. Hence
+%%
+\begin{equation}
+mc^n_t=mc_t-\theta_1\mu_t^{\theta_2}-p^c_t\iota_t(1-\mu_t),\qquad w_t=(1-\alpha)mc^n_t\frac{y^g_t}{n^d_t},\qquad r^k_t=\alpha mc^n_t\frac{y^g_t}{u_tk_{t-1}}.
+\end{equation}
+%%zh
+价格由 $mc_t$ 决定，要素报酬由 $mc^n_t$ 决定。碳价像楔子一样插在两者之间：短期内价格调整慢，楔子主要压低工资和资本租金；随着企业陆续改价，它逐步传到通胀。谁付碳价因此有一个随时间变化的答案，先是工人和资本的所有者，后是消费者。
+
+由包络定理，碳价小幅上升对成本的一阶影响等于 $\iota_t(1-\mu_t)\,\dd p^c_t$，减排支出的变化是二阶的。所以碳价较低时，成本主要是付出去又退回来的碳价，真正消耗的资源很少。这与第 3 章“小小菜单”的道理相同，只是这一回，二阶小量站在了政策的一边。
+
+\subsection{产出的用途}
+减排消耗资源，净产出为 $y_t\Delta_t=(1-\theta_1\mu_t^{\theta_2})y^g_t$，它用于消费、投资、政府购买和利用成本。
+
+\subsection{稳态}
+给定稳态减排率 $\mu=0.2$，由 \eqref{eq:cl_foc} 得到碳价；给定稳态损害占产出 0.5\%，由 $\xi_m=-\log(0.995)/m$ 反推损害系数。其余次序与第 4 章相同，只是用 $mc^n$ 代替 $mc$。
+
+\section{经济含义}
+%%en
+Prices depend on $mc_t$ and factor payments on $mc^n_t$. The carbon price is a wedge between them. In the short run, while prices adjust slowly, it mostly lowers wages and the rental rate; as firms reset their prices it feeds into inflation. Who pays for carbon thus has an answer that changes with time: workers and owners of capital at first, consumers later.
+
+By the envelope theorem the first-order effect of a small rise in the carbon price on cost is $\iota_t(1-\mu_t)\,\dd p^c_t$, and the change in abatement spending is of second order. At low carbon prices, therefore, most of the cost is money paid and handed back, and few real resources are used up. It is the argument of the small menu costs in Chapter 3, except that this time the second-order term is on the side of policy.
+
+\subsection{Uses of output}
+Abatement uses resources. Net output is $y_t\Delta_t=(1-\theta_1\mu_t^{\theta_2})y^g_t$, which goes to consumption, investment, government purchases and utilisation costs.
+
+\subsection{Steady state}
+A steady-state abatement rate of $\mu=0.2$ gives the carbon price through \eqref{eq:cl_foc}. Steady-state damage of 0.5\% of output gives $\xi_m=-\log(0.995)/m$. The rest follows the order of Chapter 4 with $mc^n$ in place of $mc$.
+
+\section{Economic Interpretation}
+%%
+\fig{1}{f08_irf}{\zhen{碳价上升 10\% 后的响应}{Responses to a 10\% rise in the carbon price}}
+%%zh
+图 \ref{fig:f08_irf} 是碳价上升 10\% 的响应。减排率由 20\% 升到 21.3\%，排放下降 1.6\%。产出最多下降 0.06\%，消费下降 0.02\%，投资下降 0.18\%。通胀当季上升 0.13 个百分点（年化）。
+
+产出下降而通胀上升，这是供给冲击的典型面孔，它使中央银行左右为难：压通胀就加深产出损失，保产出就容忍物价。好在这里的数字都很小，两难也就不太难。投资跌得比消费多，是因为楔子压低了资本的回报，家庭要保住今天的消费，便少为将来积累。
+
+最重要的一条反而在图上看不见：气候收益。碳存量在 40 个季度里只下降万分之三，对生产率的好处要几十年才显现，而且要全球一起行动才有意义。代价由今天的选民付，收益归明天的陌生人，气候政策之所以难，这张图里已经画出了一半，另一半是空白。
+
+\begin{insight}
+短期的宏观模型能衡量减排的成本与路径，不能单独回答该不该减排。那需要长期的损害估计，以及对后代福利的权重。
+\end{insight}
+
+\section{完整模型}
+%%en
+Figure~\ref{fig:f08_irf} shows the responses to a 10\% rise in the carbon price. The abatement rate goes from 20\% to 21.3\% and emissions fall by 1.6\%. Output falls by at most 0.06\%, consumption by 0.02\% and investment by 0.18\%. Inflation rises by 0.13 points (annualised) in the quarter.
+
+Output down and inflation up is the familiar face of a supply shock. It puts the central bank in an awkward position, since fighting inflation deepens the loss of output and sparing output means living with higher prices. Fortunately the numbers are small, and so is the awkwardness. Investment falls by more than consumption because the wedge lowers the return on capital, and households protect today's consumption by building less for later.
+
+The most important effect cannot be seen in the figure at all: the climate benefit. In 40 quarters the stock of carbon falls by 0.03\%; the gain in productivity takes decades to appear and requires the whole world to act. The costs fall on today's voters and the benefits on tomorrow's strangers. Half of the difficulty of climate policy is drawn in these panels, and the other half is what they leave blank.
+
+\begin{insight}
+A short-run macro model can measure the cost and the path of abatement. By itself it cannot say whether to abate. That takes estimates of long-run damage and a view on how much weight to give to later generations.
+\end{insight}
+
+\section{The Complete Model}
+%%
+%%zh
+表 \ref{tab:cl_eq} 列出全部三十九方程。第 4 章的生产函数在这里拆成毛产出与净产出两步，中间插进减排、排放、碳存量和气候损害。企业雇人、租机器时看的是扣除减排成本与碳价之后的净边际成本，两个要素需求因此改写。其余二十六方程与第 4 章相同，烟囱里冒出来的东西，要经过它们才变成物价和就业。
+%%en
+Table~\ref{tab:cl_eq} lists all thirty-nine equations. The production function of Chapter 4 is split into two steps, gross and net output, with abatement, emissions, the carbon stock and climate damage in between. Firms hire labour and rent capital by looking at marginal cost net of abatement and the carbon price, which rewrites the two factor demands. The other twenty-six equations are those of Chapter 4, and it is through them that what leaves the chimney turns into prices and jobs.
+%%
+\begin{eqtable}{\zhen{第 8 章的完整模型}{The complete model of Chapter 8}}{tab:cl_eq}
+\eqgroup{\zhen{消费与工资}{Consumption and wages}}
+ & \zhen{边际效用}{Marginal utility} & $\lambda_t=e^{z_t}(c_t-hc_{t-1})^{-\sigma}$\\*
+ & \zhen{工资涨幅}{Wage inflation} & $\pi^w_t=\pi_tw_t/w_{t-1}$\\*
+ & \zhen{劳动收入的现值}{Present value of labour income} & $h_{1,t}=\lambda_tw_tn^d_t+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w-1}h_{1,t+1}$\\
+ & \zhen{劳动负效用的现值}{Present value of labour disutility} & $h_{2,t}=\chi e^{z_t}(n^d_t)^{1+\varphi}+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w(1+\varphi)}h_{2,t+1}$\\
+ & \zhen{最优重设工资}{Optimal reset wage} & $(w^*_t)^{1+\varepsilon_w\varphi}=\frac{\varepsilon_w}{\varepsilon_w-1}h_{2,t}/h_{1,t}$\\
+ & \zhen{工资指数}{Wage index} & $1=\theta_w(\pi^w_t)^{\varepsilon_w-1}+(1-\theta_w)(w^*_t)^{1-\varepsilon_w}$\\
+ & \zhen{工资离散度}{Wage dispersion} & $\Delta^w_t=(1-\theta_w)(w^*_t)^{-\varepsilon_w}+\theta_w(\pi^w_t)^{\varepsilon_w}\Delta^w_{t-1}$\\
+ & \zhen{总工时与有效劳动}{Hours and effective labour} & $n_t=\Delta^w_tn^d_t$\\
+\eqgroup{\zhen{投资与储蓄}{Investment and saving}}
+ & \zhen{投资需求}{Investment demand} & $1=q_te^{\zeta_t}\left[1-S_t-S'_t\frac{x_t}{x_{t-1}}\right]+\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}q_{t+1}e^{\zeta_{t+1}}S'_{t+1}\left(\frac{x_{t+1}}{x_t}\right)^2$\\
+ & \zhen{资本价值}{Value of capital} & $q_t=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\left[r^k_{t+1}u_{t+1}-a(u_{t+1})+(1-\delta)q_{t+1}\right]$\\
+ & \zhen{利用率}{Utilisation} & $r^k_t=a_1\left[1+\frac{\psi}{1-\psi}(u_t-1)\right]$\\
+ & \zhen{利用成本}{Utilisation cost} & $a(u_t)=a_1\left[(u_t-1)+\frac{\psi}{1-\psi}\frac{(u_t-1)^2}{2}\right]$\\
+ & \zhen{名义债券的欧拉方程}{Nominal bond Euler equation} & $1=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\frac{R_t}{\pi_{t+1}}$\\
+ & \zhen{实际利率}{Real interest rate} & $R^r_t=\E_tR_t/\pi_{t+1}$\\
+\eqgroup{\zhen{生产、减排与气候}{Production, abatement and climate}}
+ & \zhen{毛产出}{Gross output}\new & $y^g_t=e^{a_t}D_t(u_tk_{t-1})^{\alpha}(n^d_t)^{1-\alpha}$\\
+ & \zhen{净产出}{Net output}\new & $y_t\Delta_t=(1-ac_t)y^g_t$\\
+ & \zhen{减排成本}{Abatement cost}\new & $ac_t=\theta_1\mu_t^{\theta_2}$\\
+ & \zhen{最优减排}{Optimal abatement}\new & $p^c_t\iota_t=\theta_1\theta_2\mu_t^{\theta_2-1}$\\
+ & \zhen{净边际成本}{Net marginal cost}\new & $mc^n_t=mc_t-ac_t-p^c_t\iota_t(1-\mu_t)$\\
+ & \zhen{排放}{Emissions}\new & $em_t=\iota_t(1-\mu_t)y^g_t$\\
+ & \zhen{碳存量}{Carbon stock}\new & $m_t=(1-\delta_m)m_{t-1}+em_t$\\
+ & \zhen{气候损害}{Climate damage}\new & $D_t=e^{-\xi_mm_t}$\\
+ & \zhen{碳价收入}{Carbon revenue}\new & $crev_t=p^c_tem_t$\\
+ & \zhen{排放强度}{Emission intensity}\new & $\log\iota_t=\rho_\iota\log\iota_{t-1}+\varepsilon^\iota_t$\\
+ & \zhen{碳价}{Carbon price}\new & $\log(p^c_t/p^c)=\rho_c\log(p^c_{t-1}/p^c)+\varepsilon^c_t$\\
+ & \zhen{劳动需求}{Labour demand}\new & $w_t=(1-\alpha)mc^n_ty^g_t/n^d_t$\\
+ & \zhen{资本需求}{Capital demand}\new & $r^k_t=\alpha mc^n_ty^g_t/(u_tk_{t-1})$\\
+\eqgroup{\zhen{定价}{Price setting}}
+ & \zhen{收入的现值}{Present value of revenue} & $f_{1,t}=\lambda_ty_t+\beta\theta\E_t\pi_{t+1}^{\varepsilon-1}f_{1,t+1}$\\
+ & \zhen{成本的现值}{Present value of cost} & $f_{2,t}=\lambda_tmc_ty_t+\beta\theta\E_t\pi_{t+1}^{\varepsilon}f_{2,t+1}$\\
+ & \zhen{最优重定价格}{Optimal reset price} & $p^*_t=\frac{\varepsilon}{\varepsilon-1}f_{2,t}/f_{1,t}$\\
+ & \zhen{价格指数}{Price index} & $1=\theta\pi_t^{\varepsilon-1}+(1-\theta)(p^*_t)^{1-\varepsilon}$\\
+ & \zhen{价格离散度}{Price dispersion} & $\Delta_t=(1-\theta)(p^*_t)^{-\varepsilon}+\theta\pi_t^{\varepsilon}\Delta_{t-1}$\\
+\eqgroup{\zhen{资本积累与资源约束}{Capital accumulation and the resource constraint}}
+ & \zhen{资本积累}{Capital accumulation} & $k_t=(1-\delta)k_{t-1}+e^{\zeta_t}(1-S_t)x_t$\\
+ & \zhen{资源约束}{Resource constraint} & $y_t=c_t+x_t+g_t+a(u_t)k_{t-1}$\\
+\eqgroup{\zhen{货币政策与外生过程}{Monetary policy and exogenous processes}}
+ & \zhen{货币政策规则}{Monetary policy rule} & $\frac{R_t}{R}=\left(\frac{R_{t-1}}{R}\right)^{\rho_R}\left[\pi_t^{\phi_\pi}\left(\frac{y_t}{y}\right)^{\phi_y}\right]^{1-\rho_R}e^{\varepsilon_{r,t}}$\\
+ & \zhen{生产率}{Productivity} & $a_t=\rho_aa_{t-1}+\varepsilon_{a,t}$\\
+ & \zhen{政府购买}{Government purchases} & $\log(g_t/g)=\rho_g\log(g_{t-1}/g)+\varepsilon_{g,t}$\\*
+ & \zhen{投资效率}{Investment efficiency} & $\zeta_t=\rho_{\zeta}\zeta_{t-1}+\varepsilon_{\zeta,t}$\\*
+ & \zhen{偏好}{Preference} & $z_t=\rho_zz_{t-1}+\varepsilon_{z,t}$\\
+\end{eqtable}
+\eqnote{\zhen{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$，$S'_t=\kappa(x_t/x_{t-1}-1)$，代码中直接展开写出。代码的碳存量方程中还有其他地区的排放 \file{erow}，基准取零。}{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$ and $S'_t=\kappa(x_t/x_{t-1}-1)$; the code writes them out in full. The equation for the carbon stock in the code also contains emissions of other regions, \file{erow}, set to zero in the baseline.}}
+\begin{table}[htbp]\centering\small
+\caption{\zhen{第 8 章新增参数}{New parameters in Chapter 8}}
+\begin{tabularx}{\textwidth}{@{}lr>{\raggedright\arraybackslash}X@{}}
+\toprule
+$\theta_1$ & 0.074 & \zhen{完全减排的成本占产出比重（DICE-2016）}{cost of complete abatement relative to output (DICE-2016)}\\
+$\theta_2$ & 2.6 & \zhen{减排成本曲率（DICE-2016）}{curvature of the abatement cost (DICE-2016)}\\
+$\delta_m$ & 0.0021 & \zhen{碳存量的季度消散率}{quarterly decay of the carbon stock}\\
+$1-D$ & 0.005 & \zhen{稳态气候损害占产出比重}{steady-state climate damage relative to output}\\
+$\mu$ & 0.2 & \zhen{稳态减排率}{steady-state abatement rate}\\
+$\rho_\iota,\ \rho_c$ & 0.9, 0.9 & \zhen{排放强度与碳价的持久性}{persistence of intensity and of the carbon price}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\codesection{\zhen{Dynare 代码}{Dynare Code}}
+\codefile{ch08_climate.mod}
+
+%%zh
+\section{现实案例：中国碳市场}
+\subsection{背景}
+中国的全国碳排放权交易市场 2021 年 7 月启动，起初只包括发电行业，2025 年起纳入钢铁、水泥和铝冶炼，覆盖全国排放的六成左右。配额按排放强度免费分配。2024 年均价约为每吨 96 元，2025 年均价回落到约 62 元，远低于欧盟的水平。要实现 2030 年前达峰的目标，价格需要上升多少、代价多大？
+
+\subsection{映射到模型}
+2024 年中国排放 131.2 亿吨二氧化碳，国内生产总值 134.9 万亿元，每百万元产出约 97 吨。按 60\% 的覆盖率，每吨 $P$ 元的碳价使全经济平均每单位产出承担 $P\times0.6\times97/10^6$ 的碳成本：60 元对应 0.35\%，200 元对应 1.16\%。由 \eqref{eq:cl_foc}，它们分别带来 8\% 与 17\% 的减排率。起点取减排率 1\%。
+
+比较三条路径：60 元，两年到位；200 元，十年内匀速提高；200 元，两年到位。路径事先宣布，家庭和企业完全相信。
+%%en
+\section{Case Study: China's Carbon Market}
+\subsection{Background}
+China's national emissions trading system opened in July 2021. It covered only power generation at first and was extended to steel, cement and aluminium smelting from 2025, which brings its coverage to about 60\% of national emissions. Allowances are allocated free of charge on the basis of emission intensity. The average price was about 96 yuan per tonne in 2024 and fell back to about 62 yuan in 2025, far below the level in the European Union. How far would the price have to rise to meet the goal of peaking emissions before 2030, and at what cost?
+
+\subsection{Mapping to the model}
+In 2024 China emitted 13.12 billion tonnes of carbon dioxide with a GDP of 134.9 trillion yuan, or about 97 tonnes per million yuan. With coverage of 60\%, a price of $P$ yuan per tonne means an average carbon cost per unit of output of $P\times0.6\times97/10^6$: 0.35\% for 60 yuan and 1.16\% for 200 yuan. By \eqref{eq:cl_foc} these bring abatement rates of 8\% and 17\%. The starting point is an abatement rate of 1\%.
+
+We compare three paths: 60 yuan within two years; 200 yuan reached at an even pace over ten years; and 200 yuan within two years. The path is announced in advance and fully believed.
+%%
+\fig{1}{f08_ets}{\zhen{中国碳价的三条路径及其宏观影响}{Three paths of the carbon price in China and their macroeconomic effects}}
+\begin{table}[htbp]\centering\small
+\caption{\zhen{三条碳价路径的影响（\%，占比除外）}{Effects of the three carbon price paths (\%, except shares)}}\label{tab:cl_case}
+\begin{tabular}{lcccc}
+\toprule
+& \zhen{长期排放}{\shortstack{Emissions,\\long run}} & \zhen{产出最大降幅}{\shortstack{Largest fall\\in output}} & \zhen{二十年后的产出}{\shortstack{Output after\\20 years}} & \zhen{碳价收入占产出}{\shortstack{Revenue\\over output}}\\
+\midrule
+\zhen{60 元，两年}{60 yuan, two years} & $-7.5$ & $-0.38$ & $-0.28$ & 0.32\\
+\zhen{200 元，十年}{200 yuan, ten years} & $-17.2$ & $-1.01$ & $-0.91$ & 0.96\\
+\zhen{200 元，两年}{200 yuan, two years} & $-17.2$ & $-1.23$ & $-0.89$ & 0.96\\
+\bottomrule
+\end{tabular}
+\end{table}
+%%zh
+\subsection{结果}
+碳价 60 元时，排放下降约 7.5\%，长期产出下降 0.3\%。升到 200 元，减排效果扩大到两倍多，长期产出下降约 0.9\%。快与慢殊途同归，路上的风景却不一样：两年到位时投资最多下降 3.4\%，产出最多下降 1.2\%；十年到位时，头两年产出几乎不变，投资还略有增加，企业有时间调整，赶在碳价升高以前先把该建的建好。
+
+产出损失大部分不是资源消耗。减排率 17\% 时，减排支出只占产出的 0.08\%。其余来自碳价对资本回报的压低，长期资本存量因此减少，作用与第 5 章的资本税相似。这意味着损失的大半可以靠改进税制来避免，不是减排本身的宿命。
+
+\subsection{怎样看待这个回答}
+几处简化使模型高估了代价。中国的配额是免费发放的，企业只需为超出基准的部分付费，这时边际激励仍在，平均成本却小得多，投资受到的抑制会比模型小；模型假定每一吨都付费，更接近配额拍卖。减排成本曲线取自全球模型，而中国煤电比重高，低价减排的机会可能更多，果树低处的果子还没摘完。碳价收入在模型里一次性退还；若用来降低资本税或劳动税，产出损失可以缩小，把第 5 章与本章合并就能计算。
+
+代价之外，好处也没有算全。烟囱里出来的不只有二氧化碳，少烧一吨煤，附近的空气马上就会干净一些，这项收益在当地、在近期就能得到，不必等曾孙来领。模型没有计入它。这些遗漏大多指向同一个方向，所以表 \ref{tab:cl_case} 中的产出损失宜看作偏高的估计；反过来的风险在执行，路径若不可信，十年方案平滑过渡的好处就不会出现。
+
+\codefile{ch08_ets.mod}
+
+\section{小结}
+碳价是插在价格与要素报酬之间的楔子，短期内类似供给冲击，长期内压低资本。减排率由边际成本等于碳价决定。中等碳价的产出代价在百分之一左右，路径越平缓、越可预期，过渡期的代价越小。炭价里补上了烟的钱，卖炭翁仍旧可以卖炭，买炭的人则会多想一想要不要换个炉子。
+
+\begin{exercises}
+\item 由 \eqref{eq:cl_foc} 推导总减排支出与碳价的关系，说明为什么碳价翻倍时减排支出增加不止一倍。
+\item 比较碳价固定与排放总量固定两种制度：把碳价方程换成 $em_t=em$，画出生产率上升时两种制度下产出与碳价的响应。哪种制度使产出更稳定？
+\item 令 \file{erow} 等于本国排放的两倍，重新计算损害系数。单个国家减排的收益占全球收益的多少？
+\item 把第 5 章的资本税加入本章模型，用碳价收入降低资本税率，重算 200 元方案的产出损失。
+\item 把免费配额写成对产出的补贴：企业每单位毛产出获得 $\phi_c$ 单位配额。写出新的净边际成本，说明为什么它减轻了产出损失却保留了减排激励。
+\end{exercises}
+
+\further
+\textcite{ghkt2014} 是用动态一般均衡推导最优碳税的代表作。\textcite{annic2015} 适合作为加入名义刚性的入门。附录第 \ref{sec:x_car} 节比较碳税、总量控制与强度目标，第 \ref{sec:x_cba} 节讨论碳边境调节。
+%%en
+\subsection{Results}
+At 60 yuan emissions fall by about 7.5\% and long-run output by 0.3\%. At 200 yuan abatement more than doubles and long-run output falls by about 0.9\%. Fast and slow lead to the same place by different roads. With two years, investment falls by up to 3.4\% and output by up to 1.2\%. With ten years, output hardly changes in the first two and investment even rises a little, because firms have time to adjust and build what they need before carbon becomes expensive.
+
+Most of the output loss is not resources used up. At an abatement rate of 17\%, abatement spending is only 0.08\% of output. The rest comes from the lower return on capital, which reduces the long-run capital stock much as the capital tax of Chapter 5 does. Most of the loss is therefore a matter of tax design and not the inevitable price of abatement.
+
+\subsection{How to read this answer}
+Several simplifications make the model overstate the cost. Chinese allowances are free, and firms pay only for emissions above the benchmark, so that the marginal incentive remains while the average cost is far smaller and investment would be held back less. The model charges for every tonne, which is closer to auctioning. The abatement cost curve comes from a global model, and with its large share of coal power China may have more fruit hanging low. Revenue is returned as a lump sum; using it to cut capital or labour taxes would reduce the output loss, which can be computed by merging this chapter with Chapter 5.
+
+The benefits are not fully counted either. More comes out of a chimney than carbon dioxide, and when less coal is burned the air nearby is cleaner at once. This gain accrues locally and soon, to people who vote, and it is left out. Most of the omissions point the same way, so the output losses in Table~\ref{tab:cl_case} are best read as high estimates. The risk on the other side lies in execution. If the announced path is not believed, the smooth transition of the ten-year plan will not materialise.
+
+\codefile{ch08_ets.mod}
+
+\section{Summary}
+A carbon price is a wedge between prices and factor payments. In the short run it resembles a supply shock and in the long run it lowers the capital stock. The abatement rate equates marginal abatement cost with the carbon price. For moderate prices the cost in output is around one per cent, and the smoother and more predictable the path, the lower the cost of transition. Parliament needed a bad smell to act. A price is a way of making something odourless noticeable.
+
+\begin{exercises}
+\item Use \eqref{eq:cl_foc} to derive total abatement spending as a function of the carbon price, and explain why doubling the price more than doubles spending.
+\item Compare a fixed carbon price with a fixed quantity of emissions: replace the carbon price equation by $em_t=em$ and plot the responses of output and the carbon price to a rise in productivity under both regimes. Which keeps output more stable?
+\item Set \file{erow} to twice home emissions and recompute the damage coefficient. What share of the global benefit does a single country receive from its own abatement?
+\item Add the capital tax of Chapter 5 to this model, use the carbon revenue to lower the capital tax rate and recompute the output loss of the 200-yuan path.
+\item Write free allocation as an output subsidy: a firm receives $\phi_c$ allowances per unit of gross output. Derive the new net marginal cost and explain why it reduces the output loss but keeps the incentive to abate.
+\end{exercises}
+
+\further
+\textcite{ghkt2014} is a leading example of deriving the optimal carbon tax in dynamic general equilibrium. \textcite{annic2015} is a good introduction to adding nominal rigidities. Section~\ref{sec:x_car} in the appendices compares a carbon tax, a cap and an intensity target, and Section~\ref{sec:x_cba} discusses a carbon border adjustment.
+%%
+\input{read08}

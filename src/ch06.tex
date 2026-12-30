@@ -1,0 +1,367 @@
+%%zh
+\chapter{银行与金融摩擦}\label{ch:banks}
+\begin{block}
+在第 4 章的模型上加一个银行部门。银行用净值和存款购买企业的资本，但它能借多少取决于净值，因为存款人担心银行挪用资产。资产价格、银行净值与信贷三者相互影响，形成金融加速器。中央银行可以越过银行直接放贷。
+\end{block}
+
+前几章里，家庭直接持有资本，储蓄变成投资不需要任何人帮忙。这意味着金融体系的状况与经济无关。2008 年的经验说明这不对。
+
+\section{现实经济基础}
+\subsection{一损皆损}
+《红楼梦》第四回，门子向新上任的贾雨村解释贾、史、王、薛四家的关系：“这四家皆连络有亲，一损皆损，一荣皆荣。”这句话用来形容亲戚是世故，用来形容金融是精确的描述。
+
+1883 年冬天，上海演过一回真的。红顶商人胡雪岩以一人之力囤积生丝，想逼洋商抬价，不料丝价转跌，货砸在手里，消息传开，存户纷纷到他开设的阜康钱庄提款。12 月 1 日，上海阜康停业，各地分号随之关门，与它往来的钱庄、商号跟着倒下一片。其中许多店铺一两生丝也没有做过，经营也没有出错，它们的毛病只是欠着别人的钱，或者被别人欠着钱。丝价下跌损失的银子本来有限，经过钱庄这一转手，损失便成倍放大。
+
+\subsection{看不见的零件}
+经济学家很晚才把这类故事写进模型。教科书长期把金融看成一层管道，水从储蓄流向投资，管道本身既不生水也不漏水。\textcite{bernanke1983} 研究 20 世纪 30 年代的大萧条时发现，银行倒闭的打击远不止货币减少：银行多年积累的本事是分辨谁会还钱，银行一垮，这种本事随之消失，好企业也借不到钱。管道原来是一个会生病的器官。以此为起点，\textcite{bgg1999} 提出了\keyterm{金融加速器}：资产价格下跌使借款人的家底变薄，家底薄了就更难借钱，借不到钱就减少投资，资产价格再跌。
+
+不过在那一代模型里，生病的是借钱的企业，银行自己总是健康的。2008 年秋天，倒下的恰恰是银行。\textcite{gk2011} 于是把同样的逻辑搬到银行的资产负债表上，并顺势问了一个当时迫在眉睫的问题：如果银行没有能力放贷，中央银行能不能替它放？本章的模型就是为回答这个问题而建的。1883 年的上海没有中央银行可以试一试，一百二十五年后的华盛顿有。
+
+\subsection{利差：金融体系的体温计}
+图 \ref{fig:f06_data} 是 2008 年前后的三组数据。Baa 级公司债与十年期国债的利差由 2007 年初的 1.6 个百分点升到 2008 年底的 6.0 个百分点；美联储总资产由 0.89 万亿美元扩大到 2.3 万亿美元；到谷底时，产出比 2007 年四季度低 3.8\%，私人投资低 29.5\%。投资的跌幅是产出的将近八倍，前几章的模型靠加息几个百分点是做不到的。
+%%en
+\chapter{Banks and Financial Frictions}\label{ch:banks}
+\begin{block}
+A banking sector is added to the model of Chapter 4. Banks use net worth and deposits to buy firms' capital, but how much they can borrow depends on their net worth, because depositors fear that a bank will divert assets. Asset prices, bank net worth and credit act on one another and form a financial accelerator. The central bank can bypass the banks and lend directly.
+\end{block}
+
+In the earlier chapters households owned the capital stock directly, and nobody was needed to turn saving into investment. That implies that the state of the financial system does not matter for the economy. The experience of 2008 says otherwise.
+
+\section{Foundations in the Real Economy}
+\subsection{The Queen's question}
+In November 2008 Queen Elizabeth II opened a new building at the London School of Economics and was shown some charts of the crisis by one of the professors, Luis Garicano. Why, she asked, had nobody noticed it coming? The question caused more embarrassment than any seminar. One of the honest answers was that the models most macroeconomists used had no place in which to notice it. In the model we built in Chapter 4, and in most of its relatives at the time, households owned the capital stock and lent to themselves. Finance was plumbing. Water ran from saving to investment, and nobody writes theories about pipes until the ceiling comes down.
+
+\subsection{From Lombard Street to the financial accelerator}
+There had been warnings. London lived through a panic about once a decade in the nineteenth century, and after the collapse of Overend, Gurney \& Company in 1866 Walter Bagehot, the editor of \emph{The Economist}, wrote \emph{Lombard Street} to explain what a panic is and what the Bank of England ought to do about it. Every banker, he saw, lives by the confidence of people who could ask for their money tomorrow. The central bank's part was ``to lend freely'', at a high rate, to those with good security.
+
+\textcite{bernanke1983} found the same organ failing in the Great Depression. Bank closures did more than reduce the quantity of money. What banks accumulate over the years is knowledge of who can be trusted to repay, and when they fail the knowledge goes with them, so that sound firms cannot borrow either. From this came the \keyterm{financial accelerator} of \textcite{bgg1999}: a fall in asset prices erodes the net worth of borrowers, borrowers with little net worth find it harder to borrow, investment falls, and asset prices fall again.
+
+In that generation of models it was the borrowing firm that fell ill, and the bank itself was always in good health. In the autumn of 2008 it was the banks. \textcite{gk2011} moved the logic to the balance sheet of the bank and took up a question that could not wait: if banks are unable to lend, can the central bank lend in their place? The model of this chapter was built to answer it.
+
+\subsection{Spreads, or the patient's temperature}
+Figure~\ref{fig:f06_data} shows three sets of data around 2008. The spread between Baa corporate bonds and ten-year Treasuries rose from 1.6 percentage points in early 2007 to 6.0 at the end of 2008. The Federal Reserve's total assets grew from 0.89 to 2.3 trillion dollars. At the trough output was 3.8\% and private investment 29.5\% below the fourth quarter of 2007. Investment fell almost eight times as much as output, which no modest rate rise in the earlier chapters could have brought about.
+%%
+\fig{1}{f06_data}{\zhen{2006 至 2012 年美国的信贷利差、美联储资产与实体经济。数据来源：FRED。}{Credit spreads, Federal Reserve assets and the real economy in the United States, 2006--2012. Source: FRED.}}
+%%zh
+利差不只是危机时才有用。\textcite{gz2012} 用个别公司债的价格构造利差，再扣除预期违约损失，得到“超额债券溢价”。这一部分利差与借款人会不会还钱无关，反映的是放款人还有没有胆量和本钱。它上升以后，产出、投资和就业都会明显下降，说明金融中介承担风险的能力本身就是波动的来源。模型需要的正是这样一个变量。
+
+\section{微观经济基础}
+\subsection{跑得了和尚跑不了庙}
+第 1 章说过，福利定理有一条不起眼的前提：市场完备，合同都能兑现。借贷是这条前提最先失守的地方，因为它把付出与回报隔在了两个时点上。钱今天交出去，还不还是明天的事。贷款人的困难有两种，一是看不清借款人用钱做什么，二是到期时未必能让他还。
+
+两类模型各取一面。\textcite{townsend1979} 开创的一支从“核实借款人的状况要花钱”出发，\textcite{bgg1999} 由此得到随杠杆上升的外部融资溢价。\textcite{km1997} 与本章采用的 \textcite{gk2011} 从“合同难以强制执行”出发，得到借贷数量的上限。它们殊途同归，得到同一条一般规律：借款人投入的自己的钱越多，与贷款人的利益越一致，能借到的也越多。民间说“跑得了和尚跑不了庙”，讲的就是抵押与净值，肯把庙放在那里的和尚，才值得赊米给他。
+
+一旦如此，Modigliani--Miller 定理就不成立了，资金来自自己还是来自别人变得要紧，“谁有钱”也就成了宏观变量。还有一层更深的后果。每家银行变卖资产时只考虑自己，不考虑这会压低价格、削弱所有同行的净值，个人的谨慎加总成了集体的踩踏。这叫金钱外部性，也是宏观审慎监管的理论依据。
+
+\subsection{银行家的手脚}
+山西票号的东家住在平遥、太谷，掌柜远在北京、汉口，银子每天从掌柜手里过，东家看不见。票号的办法是给掌柜和伙计“顶身股”，人出力也算股份，到账期与银股一起分红。自己的钱在锅里，才舍不得让锅砸了。
+
+\textcite{gk2011} 把同一个问题放在现代银行身上。每期开始后，银行家可以挪走比例为 $\vartheta$ 的资产，代价是存款人逼银行破产、收回其余部分。存款人事先知道这一点，只肯存到银行家“不值得挪用”为止。于是存款有上限，银行的资产是净值的若干倍，这个倍数就是杠杆率。注意均衡中没有人真的卷款潜逃，约束仍然起作用；防贼的锁让好人也得掏钥匙。
+
+如果银行家可以一直积累净值，早晚会不再需要存款，约束也就形同虚设。为此假定银行家每期以概率 $1-\gamma$ 退休，把净值交还家庭，由带着少量启动资金的新银行家接替。
+
+\section{建模}
+\subsection{银行的资产负债表}
+代表性银行购买 $s_t$ 单位资本，价格 $q_t$，资金来自净值 $n^b_t$ 与存款 $d_t$：$q_ts_t=n^b_t+d_t$。资本的回报与存款的实际回报为
+%%en
+Spreads are informative outside crises too. \textcite{gz2012} build a spread from the prices of individual corporate bonds and remove expected default losses, which leaves an ``excess bond premium''. This part of the spread has nothing to do with whether borrowers will repay. It reflects the nerve and the means of the lenders. When it rises, output, investment and employment fall markedly, which suggests that the capacity of financial intermediaries to bear risk is itself a source of fluctuations. It is a variable of this kind that the model needs.
+
+\section{Microeconomic Foundations}
+\subsection{Other people's money}
+Among the assumptions behind the welfare theorem of Chapter 1 is an inconspicuous one: markets are complete and contracts are kept. Lending is where it gives way first, because lending puts time between giving and getting back. The lender cannot see well what the borrower does with the money and cannot be sure of being repaid.
+
+Two families of models stress one difficulty each. One begins with \textcite{townsend1979} and the cost of verifying the borrower's condition; \textcite{bgg1999} obtain from it an external finance premium that rises with leverage. \textcite{km1997}, and \textcite{gk2011} whom we follow here, start from contracts that are hard to enforce and obtain a limit on the quantity of lending. They arrive at one general principle. The more of their own money borrowers have at stake, the closer their interests are to the lender's and the more they can borrow. Adam Smith had said as much about the directors of joint-stock companies. ``Being the managers rather of other people's money than of their own'', he wrote, they could not be expected to watch over it with the anxious vigilance of partners.
+
+With this the Modigliani--Miller theorem fails. It now matters whether funds are one's own, and who has money becomes a macroeconomic variable. There is a deeper consequence as well. A bank that sells assets thinks of itself and not of the fact that its sales depress prices and weaken every other bank. Prudence in each adds up to a stampede of all. This is known as a pecuniary externality, and it is the theoretical case for macroprudential regulation.
+
+\subsection{Moral hazard in banking}
+\textcite{gk2011} place the problem inside the bank. Once a period has begun the banker can divert a fraction $\vartheta$ of assets, at the cost that depositors force the bank into bankruptcy and recover the rest. Depositors know this in advance and lend only up to the point where diversion does not pay. Deposits therefore have a ceiling, and assets are a multiple of net worth; the multiple is the leverage ratio. In equilibrium nobody runs off to Brazil, and the constraint binds all the same. Honest people, too, have to carry keys.
+
+If bankers could accumulate net worth for ever they would eventually need no deposits, and the constraint would be idle. To prevent this, each banker retires with probability $1-\gamma$ per period, returns the net worth to the household and is replaced by a new banker with a small starting fund.
+
+\section{Setting Up the Model}
+\subsection{The bank's balance sheet}
+A representative bank buys $s_t$ units of capital at price $q_t$ with net worth $n^b_t$ and deposits $d_t$: $q_ts_t=n^b_t+d_t$. The return on capital and the real return on deposits are
+%%
+\begin{equation}
+R^k_t=\xi_t\,\frac{r^k_tu_t-a(u_t)+(1-\delta)q_t}{q_{t-1}},\qquad R^d_t=\frac{R_{t-1}}{\pi_t}.\label{eq:bk_ret}
+\end{equation}
+%%zh
+$\xi_t$ 是\keyterm{资本质量}。它下降意味着已有资本的一部分失去经济价值，例如盖好却没人要的房子。有效资本是 $\xi_tk_{t-1}$，它同时进入生产、积累和银行的回报。在职银行的净值按收益滚存：
+%%en
+$\xi_t$ is the \keyterm{quality of capital}. A fall means that part of the existing stock loses its economic value, like houses that have been built and that nobody wants. Effective capital is $\xi_tk_{t-1}$, which enters production, accumulation and the bank's return. The net worth of a continuing bank evolves with its earnings:
+%%
+\begin{equation}
+n^b_{t}=R^k_{t}q_{t-1}s_{t-1}-R^d_{t}d_{t-1}=(R^k_t-R^d_t)\,q_{t-1}s_{t-1}+R^d_tn^b_{t-1}.\label{eq:bk_nw}
+\end{equation}
+%%zh
+\subsection{银行家的目标}
+银行家最大化退休时净值的期望现值，用家庭的随机贴现因子 $\Lambda_{t,t+1}=\beta\lambda_{t+1}/\lambda_t$ 贴现：
+%%en
+\subsection{The banker's objective}
+The banker maximises the expected present value of net worth at retirement, discounted with the household's stochastic discount factor $\Lambda_{t,t+1}=\beta\lambda_{t+1}/\lambda_t$:
+%%
+\begin{equation}
+V_t=\E_t\Lambda_{t,t+1}\left[(1-\gamma)n^b_{t+1}+\gamma V_{t+1}\right],\qquad\text{s.t.}\quad V_t\ge\vartheta\,q_ts_t.\label{eq:bk_ic}
+\end{equation}
+%%zh
+约束的左边是继续诚实经营的价值，右边是挪用所得。诚实在这里不是美德，是一道不等式。
+
+\subsection{中央银行的信贷}
+中央银行也可以买资本，占总额的比例为 $\varsigma_t$，按利差行动：
+%%en
+The left side of the constraint is the value of staying honest and the right side the gain from diverting. Honesty, in this model, is an inequality.
+
+\subsection{Central bank credit}
+The central bank can buy capital too. Its share $\varsigma_t$ of the total responds to the spread:
+%%
+\begin{equation}
+\varsigma_t=\nu_{cb}\left[\E_t(R^k_{t+1}-R^d_{t+1})-(R^k-R^d)\right].
+\end{equation}
+%%zh
+它不受挪用问题限制，因为政府总会还钱；它的短处是效率低，不如银行家懂行，每单位信贷要消耗 $\tau_{cb}$ 单位资源。平时 $\nu_{cb}=0$，专业的事交给专业的人。
+
+\section{推导}
+\subsection{银行的价值是线性的}
+猜测 $V_t=\nu_tq_ts_t+\eta_tn^b_t$，其中 $\nu_t$ 是多持有一单位资产的边际价值，$\eta_t$ 是多一单位净值的边际价值。若约束取等号，$\nu_tq_ts_t+\eta_tn^b_t=\vartheta q_ts_t$，得到杠杆率
+%%en
+It faces no diversion problem, because the government always repays. Its disadvantage is inefficiency: civil servants are not bankers, and each unit of credit uses up $\tau_{cb}$ units of resources. In normal times $\nu_{cb}=0$.
+
+\section{Derivation}
+\subsection{The value of a bank is linear}
+Guess $V_t=\nu_tq_ts_t+\eta_tn^b_t$, where $\nu_t$ is the marginal value of an extra unit of assets and $\eta_t$ that of an extra unit of net worth. When the constraint binds, $\nu_tq_ts_t+\eta_tn^b_t=\vartheta q_ts_t$, which gives the leverage ratio
+%%
+\begin{equation}
+\ell_t\equiv\frac{q_ts_t}{n^b_t}=\frac{\eta_t}{\vartheta-\nu_t}.\label{eq:bk_lev}
+\end{equation}
+%%zh
+此时 $V_t=\vartheta\ell_tn^b_t$，即一单位净值值 $\vartheta\ell_t$。把它代回 \eqref{eq:bk_ic}，并用 \eqref{eq:bk_nw}，对照 $q_ts_t$ 与 $n^b_t$ 的系数：
+%%en
+Then $V_t=\vartheta\ell_tn^b_t$: a unit of net worth is worth $\vartheta\ell_t$. Substituting back into \eqref{eq:bk_ic}, using \eqref{eq:bk_nw} and matching the coefficients of $q_ts_t$ and $n^b_t$,
+%%
+\begin{align}
+\nu_t&=\E_t\Lambda_{t,t+1}\left(1-\gamma+\gamma\vartheta\ell_{t+1}\right)(R^k_{t+1}-R^d_{t+1}),\\
+\eta_t&=\E_t\Lambda_{t,t+1}\left(1-\gamma+\gamma\vartheta\ell_{t+1}\right)R^d_{t+1}.
+\end{align}
+%%zh
+猜测得到验证。$\nu_t$、$\eta_t$ 与单个银行的规模无关，所以各银行杠杆率相同，可以直接加总，大银行不过是许多小银行摞在一起。
+
+没有摩擦时，套利会使 $R^k=R^d$，于是 $\nu_t=0$。约束起作用时，银行明知买资本有利可图，却借不到钱去买，利差便不会消失。\textbf{利差是约束的影子价格。}地上有一百元没人捡，不一定是大家没看见，也可能是都弯不下腰。
+
+\subsection{总净值}
+在职银行保留 $\gamma$ 的比例，新银行家得到占现有资产 $\omega_b$ 比例的启动资金：
+%%en
+The guess is verified. $\nu_t$ and $\eta_t$ do not depend on the size of the bank, so all banks have the same leverage and can be added up. A large bank is a pile of small ones.
+
+Without the friction arbitrage would equate $R^k$ and $R^d$, and $\nu_t$ would be zero. When the constraint binds, banks know that buying capital is profitable but cannot borrow to do it, and the spread persists. \textbf{The spread is the shadow price of the constraint.} In the old joke an economist walks past a twenty-dollar bill on the pavement, since if it were real somebody would have picked it up. Here it is real, and everyone has a bad back.
+
+\subsection{Aggregate net worth}
+A fraction $\gamma$ of banks continue, and new bankers receive starting funds equal to a fraction $\omega_b$ of existing assets:
+%%
+\begin{equation}
+n^b_t=\gamma\left[(R^k_t-R^d_t)\ell_{t-1}+R^d_t\right]n^b_{t-1}e^{\varepsilon^n_t}+\omega_bq_tk_{t-1}.\label{eq:bk_agg}
+\end{equation}
+%%zh
+信贷市场出清：$(1-\varsigma_t)q_tk_t=\ell_tn^b_t$。
+
+\subsection{加速器的强度}
+把 \eqref{eq:bk_ret} 代入 \eqref{eq:bk_agg}：资产价格意外下降 1\%，资产回报约下降 1 个百分点，净值约下降 $\ell=4$ 个百分点。四元资产里只有一元是自己的，亏损却全由这一元承担。净值减少迫使银行缩减资产，资产价格再次下降，净值又少一截。胡雪岩的丝价与钱庄，走的就是这个循环。
+
+\subsection{稳态}
+给定稳态杠杆率 $\ell=4$、年化利差 1 个百分点和 $\gamma=0.972$，可以反推出 $\vartheta=0.385$ 与 $\omega_b=0.0021$。稳态中 $R^k=1/\beta+0.0025$，资本比第 4 章少约 10\%：即使天下太平，不信任也是要收费的。
+
+\section{经济含义}
+\subsection{加息的作用被放大}
+%%en
+The credit market clears when $(1-\varsigma_t)q_tk_t=\ell_tn^b_t$.
+
+\subsection{The strength of the accelerator}
+Substitute \eqref{eq:bk_ret} into \eqref{eq:bk_agg}. If the asset price unexpectedly falls by 1\%, the return on assets falls by about 1 percentage point and net worth by about $\ell=4$ points. Of every four dollars of assets only one is the bank's own, and that one bears the whole loss. With less net worth banks have to shrink their assets, the asset price falls again, and another slice of net worth is gone.
+
+\subsection{Steady state}
+Given steady-state leverage $\ell=4$, an annual spread of 1 percentage point and $\gamma=0.972$, we back out $\vartheta=0.385$ and $\omega_b=0.0021$. In steady state $R^k=1/\beta+0.0025$, and there is about 10\% less capital than in Chapter 4. Mistrust charges a fee even when all is quiet.
+
+\section{Economic Interpretation}
+\subsection{A rate rise is amplified}
+%%
+\fig{1}{f06_irf}{\zhen{货币政策收紧 1 个百分点（年化）后的响应：有无银行}{Responses to a monetary tightening of 1 percentage point (annualised), with and without banks}}
+%%zh
+图 \ref{fig:f06_irf} 显示，有银行时产出最多下降 0.49\%，没有银行时为 0.30\%；投资最多下降 1.93\%，是没有银行时的 2.6 倍。多出来的部分经由银行的账本而来。加息使资本价格下降 1.5\%，银行净值下降 5.7\%；资产缩得没有净值快，杠杆率上升 4.3\%，存款人因此更加警惕，利差扩大 0.67 个百分点（年化）。中央银行加的是无风险利率，企业实际面对的融资成本则在此之上又加了一层。通胀的差别不大，因为粘性工资仍然牵着成本。
+
+\subsection{不是所有冲击都被放大}
+“加速器”这个名字容易让人以为它遇事总要踩油门，其实要看资产价格怎样变。生产率上升时，资本价格只小幅上升，有无银行差别很小，产出峰值分别为 0.55\% 与 0.57\%。投资效率提高时，新资本更便宜，旧资本的价格反而下降，银行手里全是旧资本，净值受损 1.8\%，产出峰值由 0.25\% 降到 0.17\%：新技术造福后来者，却让手握旧资产的银行肉疼，金融摩擦在这里踩的是刹车。
+
+\begin{insight}
+金融加速器通过资产价格起作用。凡是使资产价格与产出同向变动的冲击，都会被放大；使两者反向变动的冲击，会被削弱。
+\end{insight}
+
+\section{完整模型}
+%%en
+Figure~\ref{fig:f06_irf} shows that output falls by at most 0.49\% with banks and 0.30\% without, and investment by at most 1.93\%, 2.6 times as much as without banks. The difference passes through the banks' books. The rate rise lowers the price of capital by 1.5\% and bank net worth by 5.7\%. Assets shrink more slowly than net worth, so leverage goes up by 4.3\%, depositors become warier, and the spread widens by 0.67 points (annualised). The central bank has raised the risk-free rate; the cost of funds that firms actually face goes up by that and more. Inflation differs little, since sticky wages still hold costs in place.
+
+\subsection{Not every shock is amplified}
+The name suggests a device that always puts its foot down, but whether amplification occurs depends on what happens to asset prices. When productivity rises the price of capital goes up only a little, and banks make little difference: output peaks at 0.55\% with them and 0.57\% without. When investment efficiency rises, new capital is cheaper and the price of old capital falls. Banks own nothing but old capital. Their net worth drops by 1.8\% and the peak of output goes from 0.25\% to 0.17\%. New technology is a gift to newcomers and a loss to whoever financed the old one, and here the financial friction works as a brake.
+
+\begin{insight}
+The financial accelerator works through asset prices. Shocks that move asset prices and output in the same direction are amplified; those that move them in opposite directions are weakened.
+\end{insight}
+
+\section{The Complete Model}
+%%
+%%zh
+表 \ref{tab:bk_eq} 列出全部三十八方程。家庭不再直接持有资本，所以第 4 章的“资本价值”方程 \eqref{eq:fr_q} 被银行一组十方程取代，其中最后两个是央行信贷与资本质量。资本质量还改写了生产函数、资本需求、资本积累与资源约束，其余二十四方程与第 4 章相同。家庭仍决定投资：投资品生产者归家庭所有，把新资本卖给企业。
+%%en
+Table~\ref{tab:bk_eq} lists all thirty-eight equations. Households no longer hold capital directly, so the equation for the value of capital in Chapter 4, \eqref{eq:fr_q}, is replaced by a bank block of ten, the last two of which are central bank credit and capital quality. Capital quality also rewrites the production function, capital demand, capital accumulation and the resource constraint. The other twenty-four equations are those of Chapter 4. Investment is still decided by households, who own the producers of capital goods and sell new capital to firms.
+%%
+\begin{eqtable}{\zhen{第 6 章的完整模型}{The complete model of Chapter 6}}{tab:bk_eq}
+\eqgroup{\zhen{消费与工资}{Consumption and wages}}
+ & \zhen{边际效用}{Marginal utility} & $\lambda_t=e^{z_t}(c_t-hc_{t-1})^{-\sigma}$\\*
+ & \zhen{工资涨幅}{Wage inflation} & $\pi^w_t=\pi_tw_t/w_{t-1}$\\*
+ & \zhen{劳动收入的现值}{Present value of labour income} & $h_{1,t}=\lambda_tw_tn^d_t+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w-1}h_{1,t+1}$\\
+ & \zhen{劳动负效用的现值}{Present value of labour disutility} & $h_{2,t}=\chi e^{z_t}(n^d_t)^{1+\varphi}+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w(1+\varphi)}h_{2,t+1}$\\
+ & \zhen{最优重设工资}{Optimal reset wage} & $(w^*_t)^{1+\varepsilon_w\varphi}=\frac{\varepsilon_w}{\varepsilon_w-1}h_{2,t}/h_{1,t}$\\
+ & \zhen{工资指数}{Wage index} & $1=\theta_w(\pi^w_t)^{\varepsilon_w-1}+(1-\theta_w)(w^*_t)^{1-\varepsilon_w}$\\
+ & \zhen{工资离散度}{Wage dispersion} & $\Delta^w_t=(1-\theta_w)(w^*_t)^{-\varepsilon_w}+\theta_w(\pi^w_t)^{\varepsilon_w}\Delta^w_{t-1}$\\
+ & \zhen{总工时与有效劳动}{Hours and effective labour} & $n_t=\Delta^w_tn^d_t$\\
+\eqgroup{\zhen{投资与银行}{Investment and banks}}
+ & \zhen{投资需求}{Investment demand} & $1=q_te^{\zeta_t}\left[1-S_t-S'_t\frac{x_t}{x_{t-1}}\right]+\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}q_{t+1}e^{\zeta_{t+1}}S'_{t+1}\left(\frac{x_{t+1}}{x_t}\right)^2$\\
+ & \zhen{资本回报}{Return on capital}\new & $R^k_t=\xi_t\left[r^k_tu_t-a(u_t)+(1-\delta)q_t\right]/q_{t-1}$\\
+ & \zhen{存款回报}{Return on deposits}\new & $R^d_t=R_{t-1}/\pi_t$\\
+ & \zhen{银行资产的边际价值}{Marginal value of bank assets}\new & $\nu_t=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}(1-\gamma+\gamma\vartheta\ell_{t+1})(R^k_{t+1}-R^d_{t+1})$\\
+ & \zhen{净值的边际价值}{Marginal value of net worth}\new & $\eta_t=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}(1-\gamma+\gamma\vartheta\ell_{t+1})R^d_{t+1}$\\
+ & \zhen{激励约束（杠杆率）}{Incentive constraint}\new & $\ell_t=\eta_t/(\vartheta-\nu_t)$\\
+ & \zhen{信贷供给}{Supply of bank credit}\new & $(1-\varsigma_t)q_tk_t=\ell_tn^b_t$\\
+ & \zhen{银行净值}{Bank net worth}\new & $n^b_t=\gamma\left[(R^k_t-R^d_t)\ell_{t-1}+R^d_t\right]n^b_{t-1}e^{\varepsilon^n_t}+\omega_bq_tk_{t-1}$\\
+ & \zhen{信贷利差}{Credit spread}\new & $sp_t=\E_t(R^k_{t+1}-R^d_{t+1})$\\
+ & \zhen{央行信贷}{Central bank credit}\new & $\varsigma_t=\nu_{cb}(sp_t-sp)$\\
+ & \zhen{资本质量}{Capital quality}\new & $\log\xi_t=\rho_\xi\log\xi_{t-1}+\varepsilon^\xi_t$\\
+\eqgroup{\zhen{利用率与利率}{Utilisation and interest rates}}
+ & \zhen{利用率}{Utilisation} & $r^k_t=a_1\left[1+\frac{\psi}{1-\psi}(u_t-1)\right]$\\
+ & \zhen{利用成本}{Utilisation cost} & $a(u_t)=a_1\left[(u_t-1)+\frac{\psi}{1-\psi}\frac{(u_t-1)^2}{2}\right]$\\
+ & \zhen{名义债券的欧拉方程}{Nominal bond Euler equation} & $1=\beta\E_t\frac{\lambda_{t+1}}{\lambda_t}\frac{R_t}{\pi_{t+1}}$\\
+ & \zhen{实际利率}{Real interest rate} & $R^r_t=\E_tR_t/\pi_{t+1}$\\
+\eqgroup{\zhen{生产}{Production}}
+ & \zhen{生产函数}{Production function}\new & $y_t\Delta_t=e^{a_t}(u_t\xi_tk_{t-1})^{\alpha}(n^d_t)^{1-\alpha}$\\
+ & \zhen{劳动需求}{Labour demand} & $w_t=(1-\alpha)mc_ty_t\Delta_t/n^d_t$\\
+ & \zhen{资本需求}{Capital demand}\new & $r^k_t=\alpha mc_ty_t\Delta_t/(u_t\xi_tk_{t-1})$\\
+\eqgroup{\zhen{定价}{Price setting}}
+ & \zhen{收入的现值}{Present value of revenue} & $f_{1,t}=\lambda_ty_t+\beta\theta\E_t\pi_{t+1}^{\varepsilon-1}f_{1,t+1}$\\
+ & \zhen{成本的现值}{Present value of cost} & $f_{2,t}=\lambda_tmc_ty_t+\beta\theta\E_t\pi_{t+1}^{\varepsilon}f_{2,t+1}$\\
+ & \zhen{最优重定价格}{Optimal reset price} & $p^*_t=\frac{\varepsilon}{\varepsilon-1}f_{2,t}/f_{1,t}$\\
+ & \zhen{价格指数}{Price index} & $1=\theta\pi_t^{\varepsilon-1}+(1-\theta)(p^*_t)^{1-\varepsilon}$\\
+ & \zhen{价格离散度}{Price dispersion} & $\Delta_t=(1-\theta)(p^*_t)^{-\varepsilon}+\theta\pi_t^{\varepsilon}\Delta_{t-1}$\\
+\eqgroup{\zhen{资本积累与资源约束}{Capital accumulation and the resource constraint}}
+ & \zhen{资本积累}{Capital accumulation}\new & $k_t=(1-\delta)\xi_tk_{t-1}+e^{\zeta_t}(1-S_t)x_t$\\
+ & \zhen{资源约束}{Resource constraint}\new & $y_t=c_t+x_t+g_t+a(u_t)\xi_tk_{t-1}+\tau_{cb}\varsigma_tq_tk_t$\\
+\eqgroup{\zhen{货币政策与外生过程}{Monetary policy and exogenous processes}}
+ & \zhen{货币政策规则}{Monetary policy rule} & $\frac{R_t}{R}=\left(\frac{R_{t-1}}{R}\right)^{\rho_R}\left[\pi_t^{\phi_\pi}\left(\frac{y_t}{y}\right)^{\phi_y}\right]^{1-\rho_R}e^{\varepsilon_{r,t}}$\\
+ & \zhen{生产率}{Productivity} & $a_t=\rho_aa_{t-1}+\varepsilon_{a,t}$\\
+ & \zhen{政府购买}{Government purchases} & $\log(g_t/g)=\rho_g\log(g_{t-1}/g)+\varepsilon_{g,t}$\\*
+ & \zhen{投资效率}{Investment efficiency} & $\zeta_t=\rho_{\zeta}\zeta_{t-1}+\varepsilon_{\zeta,t}$\\*
+ & \zhen{偏好}{Preference} & $z_t=\rho_zz_{t-1}+\varepsilon_{z,t}$\\
+\end{eqtable}
+\eqnote{\zhen{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$，$S'_t=\kappa(x_t/x_{t-1}-1)$，代码中直接展开写出。}{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$ and $S'_t=\kappa(x_t/x_{t-1}-1)$; the code writes them out in full.}}
+\begin{table}[htbp]\centering\small
+\caption{\zhen{第 6 章新增参数}{New parameters in Chapter 6}}
+\begin{tabularx}{\textwidth}{@{}lr>{\raggedright\arraybackslash}X@{}}
+\toprule
+$\gamma$ & 0.972 & \zhen{银行家留任概率，平均任期约九年}{probability that a banker continues; average tenure of about nine years}\\
+$\ell$ & 4 & \zhen{稳态杠杆率}{steady-state leverage}\\
+$sp$ & 0.0025 & \zhen{稳态季度利差，年化 1 个百分点}{steady-state quarterly spread, 1 point annualised}\\
+$\vartheta,\ \omega_b$ & 0.385, 0.0021 & \zhen{由以上三项反推}{backed out from the three above}\\
+$\rho_\xi$ & 0.66 & \zhen{资本质量的持久性}{persistence of capital quality}\\
+$\nu_{cb}$ & 0 & \zhen{央行信贷对利差的反应；案例中取 10}{response of central bank credit to the spread; 10 in the case}\\
+$\tau_{cb}$ & 0.001 & \zhen{央行信贷的效率成本}{efficiency cost of central bank credit}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\codesection{\zhen{Dynare 代码}{Dynare Code}}
+\codefile{ch06_banks.mod}
+
+%%zh
+\section{现实案例：2008 年金融危机与信贷政策}
+\subsection{背景}
+次级抵押贷款的损失先打击高杠杆的金融机构，再通过抛售资产和收缩信贷传到实体经济。2008 年底起，美联储在把政策利率降到零的同时大量购买抵押贷款支持证券和国债，也直接为商业票据市场提供资金。\textcite{gk2010} 把这类措施统称为信贷政策。中央银行平时只管利率，不管谁借得到钱，这一回它亲自当起了钱庄。
+
+\subsection{模型实验}
+沿用 \textcite{gk2011}，用资本质量一次性下降 5\% 代表住房及相关资产价值的损失。比较两种政策：中央银行只按利率规则行事；或者同时按利差放贷，$\nu_{cb}=10$，利差每扩大 1 个百分点（年化），央行多持有 2.5\% 的资本。
+%%en
+\section{Case Study: The 2008 Crisis and Credit Policy}
+\subsection{Background}
+Losses on subprime mortgages first hit highly leveraged financial institutions and then spread to the real economy through fire sales and a contraction of credit. From the end of 2008 the Federal Reserve cut its policy rate to zero, bought large amounts of mortgage-backed securities and Treasuries, and funded the commercial paper market directly. \textcite{gk2010} call such measures credit policy. Bagehot would have recognised the lending, though he might have asked what had become of the high rate.
+
+\subsection{The experiment}
+Following \textcite{gk2011}, a one-time fall of 5\% in the quality of capital stands for the loss of value of housing and related assets. We compare two policies. In one the central bank only follows its interest rate rule. In the other it also lends against the spread, with $\nu_{cb}=10$: for each percentage point (annualised) by which the spread widens it holds another 2.5\% of the capital stock.
+%%
+\fig{1}{f06_crisis}{\zhen{资本质量下降 5\% 后的响应：有无信贷政策}{Responses to a 5\% fall in the quality of capital, with and without credit policy}}
+%%zh
+\subsection{结果}
+没有信贷政策时，银行净值一个季度内损失 77\%，利差扩大 8.2 个百分点，投资下降 19.8\%，产出下降 3.5\%。5\% 的损失落到四倍杠杆上，再经过资产价格来回几趟，就成了灭顶之灾。中央银行放贷时，利差只扩大 3.0 个百分点，产出最多下降 2.5\%，投资下降 14.8\%。央行持有的资本最多占 7.6\%，相当于年产出的 14\%。
+
+表 \ref{tab:bk_case} 与数据对照。产出降幅与数据接近，利差扩大得多一些，投资下降得少一些。两种方案都不能直接等同于历史，因为真实的数据是信贷政策实施之后的结果，没有人见过不施救的 2009 年。美联储资产在危机中增加约 1.4 万亿美元，约为年产出的 10\%，与模型中的央行信贷同一量级。
+%%en
+\subsection{Results}
+Without credit policy banks lose 77\% of their net worth within a quarter, the spread widens by 8.2 points, investment falls by 19.8\% and output by 3.5\%. A loss of 5\%, multiplied by a leverage of four and sent round the loop of asset prices a few times, is enough to ruin almost everyone. When the central bank lends, the spread widens by only 3.0 points, output falls by at most 2.5\% and investment by 14.8\%. The central bank holds at most 7.6\% of the capital stock, or 14\% of annual output.
+
+Table~\ref{tab:bk_case} sets these against the data. The fall in output is close, the spread widens by more and investment falls by less. Neither experiment can be equated with history, because the data are what happened \emph{after} credit policy was applied, and nobody has seen the 2009 in which it was not. The Federal Reserve's assets grew by about 1.4 trillion dollars during the crisis, some 10\% of annual output, which is of the same order as central bank credit in the model.
+%%
+\begin{table}[htbp]\centering\small
+\caption{\zhen{危机的深度：数据与模型}{The depth of the crisis: data and model}}\label{tab:bk_case}
+\begin{tabular}{lccc}
+\toprule
+& \zhen{数据}{Data} & \multicolumn{2}{c}{\zhen{模型}{Model}}\\
+\cmidrule(lr){3-4}
+& & \zhen{没有信贷政策}{No credit policy} & \zhen{有信贷政策}{Credit policy}\\
+\midrule
+\zhen{产出谷底（\%）}{Output at trough (\%)} & $-3.8$ & $-3.5$ & $-2.5$\\
+\zhen{投资谷底（\%）}{Investment at trough (\%)} & $-29.5$ & $-19.8$ & $-14.8$\\
+\zhen{利差最大增幅（百分点）}{Largest rise in spread (points)} & 4.4 & 8.2 & 3.0\\
+\bottomrule
+\end{tabular}
+\figsource{\zhen{产出与投资相对 2007 年四季度；数据来源：FRED。}{Output and investment relative to 2007Q4. Source: FRED.}}
+\end{table}
+%%zh
+\subsection{怎样看待这个回答}
+模型有一处明显与数据不符：危机后通胀上升约 1.5 个百分点（年化），而 2009 年美国通胀是下降的。原因是资本质量冲击直接毁掉了一部分生产能力，兼有供给冲击的性质，如同一场只烧房子的火灾。这也使名义利率不降反升，零利率下限在模型里不起作用，而现实中的美联储之所以动用信贷政策，恰恰因为利率已经降无可降。如果改用银行净值冲击，通胀的方向会不同，习题 6.3 请读者比较。
+
+模型对危机的来龙去脉也只讲了后半段。银行在这里只是筹资困难，不会发生挤兑或倒闭，而挤兑自有一套理论，出自 \textcite{diamonddybvig1983}：存户抢着提款，可以仅仅因为担心别人抢着提款。挪用约束又假定始终成立，因此模型能说明火怎样蔓延，不能说明火从哪里烧起。施救的代价同样讲得过轻。中央银行放贷的坏处被简化为 0.1\% 的效率成本，没有考虑由此助长的冒险：知道有人兜底，下一位胡雪岩囤货时胆子会更大。把这几点放在一起，信贷政策在危机当中的作用大体可信，事前该不该许诺，模型就无从置评了。
+
+\codefile{ch06_crisis.mod}
+
+\section{小结}
+银行的借款能力取决于净值，净值又取决于资产价格，两者结合形成放大机制，“一损皆损”由此有了数学形式。利差是银行约束的影子价格，也是信贷政策可以瞄准的目标。模型适合回答“冲击发生后怎样传播”，不适合回答“危机为什么发生”。
+
+\begin{exercises}
+\item 从 $V_t=\nu_tq_ts_t+\eta_tn^b_t$ 出发，补全 $\nu_t$ 与 $\eta_t$ 的推导，并由此得到稳态的 $\vartheta$。
+\item 把稳态杠杆率改为 2 和 8，比较加息后产出的最大降幅。杠杆率与放大程度是线性关系吗？
+\item 把案例中的资本质量冲击换成银行净值冲击 $\varepsilon^n_t$，调整大小使产出谷底相同。通胀和名义利率的响应有什么不同？
+\item 在完美预见下加入零利率下限重做案例（用净值冲击）。信贷政策的作用会变大还是变小？
+\item 计算 $\nu_{cb}$ 取 0、5、10、50 时产出谷底与央行信贷规模，画出两者的关系。边际作用是否递减？
+\end{exercises}
+
+\further
+\textcite{gk2010} 详细推导了本章的银行部门，并加入银行间市场。\textcite{bgg1999} 是金融加速器的经典文献。附录第 \ref{sec:x_mac} 节加入逆周期的宏观审慎政策。
+%%en
+\subsection{How to read this answer}
+In one respect the model is clearly at odds with the data: inflation rises by about 1.5 points (annualised) after the shock, whereas US inflation fell in 2009. The reason is that a capital quality shock directly destroys productive capacity and so is partly a supply shock, like a fire. It also makes the nominal rate rise instead of fall, so the zero lower bound plays no role, whereas the Federal Reserve turned to credit policy precisely because its rate had nowhere left to go. A shock to bank net worth moves inflation differently; Exercise 6.3 asks readers to compare.
+
+The model also tells only the second half of the story. Banks here merely have trouble raising funds. They do not suffer runs, for which there is a separate theory due to \textcite{diamonddybvig1983}: depositors may rush to the counter for no other reason than that they expect others to rush. The diversion constraint is assumed to bind at all times, so the model can say how the fire spreads and not where it started. And it is lenient about the cost of rescue. The drawbacks of central bank lending are reduced to an efficiency cost of 0.1\%, without the risk-taking it may encourage; bankers who know that there is a fire brigade are careless with matches. Taken together, these points suggest that the model can be trusted, broadly, on what credit policy does in the middle of a crisis, and has nothing to say on whether it should be promised in advance. The Queen's question remains open.
+
+\codefile{ch06_crisis.mod}
+
+\section{Summary}
+What a bank can borrow depends on its net worth, and its net worth depends on asset prices. Together they form an amplification mechanism. The spread is the shadow price of the bank's constraint and something credit policy can aim at. The model is suited to the question of how shocks spread, not to why crises happen.
+
+\begin{exercises}
+\item Starting from $V_t=\nu_tq_ts_t+\eta_tn^b_t$, complete the derivation of $\nu_t$ and $\eta_t$ and obtain the steady-state value of $\vartheta$.
+\item Change steady-state leverage to 2 and to 8 and compare the largest fall in output after a rate rise. Is amplification linear in leverage?
+\item Replace the capital quality shock in the case by the net worth shock $\varepsilon^n_t$, scaled to give the same trough in output. How do the responses of inflation and the nominal rate differ?
+\item Redo the case (with the net worth shock) under perfect foresight and a zero lower bound. Does credit policy become more or less effective?
+\item Compute the trough of output and the size of central bank credit for $\nu_{cb}=0$, 5, 10 and 50 and plot one against the other. Are there diminishing returns?
+\end{exercises}
+
+\further
+\textcite{gk2010} derive the banking sector of this chapter in detail and add an interbank market. \textcite{bgg1999} is the classic reference on the financial accelerator. Section~\ref{sec:x_mac} in the appendices adds countercyclical macroprudential policy.
+%%
+\input{read06}

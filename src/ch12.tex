@@ -1,0 +1,409 @@
+%%zh
+\chapter{两种资产：完整的 HANK 模型}\label{ch:hank2}
+\begin{block}
+家庭持有两种资产：随时可用但回报低的流动资产，回报高但动用要付代价的非流动资产。于是出现了“富裕的月光族”：有房子、有养老金，手里却没有多少现金。模型第一次能同时解释很高的财富总量与很高的边际消费倾向。这是全书的最后一块积木。
+\end{block}
+
+第 11 章只有一种资产，家庭资产必须设得很低，才能得到合理的消费倾向。可是美国家庭的净财富约为国内生产总值的六倍（2026 年三季度，美联储数据），中国城镇家庭的大部分财富是住房。\textcite{kv2014} 指出，答案不在财富的多少，而在财富能不能随时变成现金。
+
+\section{现实经济基础}
+\subsection{贾琏的难处}
+《红楼梦》第二回，冷子兴评论荣国府：“如今外面的架子虽未甚倒，内囊却也尽上来了。”到了第七十二回，内囊见底的情形便演给读者看。老太太的寿辰刚过，几家的大礼又凑在一起，贾琏手头转不开，“几处房租地税通在九月才得，这会子竟接不上”，只好央求鸳鸯：“暂且把老太太查不着的金银家伙偷着运出一箱子来，暂押千数两银子支腾过去。”
+
+这一段可以直接当作本章的案例题。贾府穷吗？田庄、房产、满箱的金银器皿，净财富高得惊人。贾府富吗？当家人要靠偷运祖母的箱子周转一千两银子。两者都对，因为账要分开记：一本记有多少财产，一本记有多少能马上花的钱。第 11 章的模型只有一本账，它会断定贾琏是富人，消费倾向应当接近于零；他手里若忽然多出一千两，会不会花光，读过小说的人心里都有数。
+
+\subsection{富裕的月光族}
+今天的贾琏不必偷箱子，他多半是一位有房贷的城市中产，资产负债表上写着几百万元，工资卡上剩着几百元。\textcite{kvw2014} 用八个国家的家庭调查数据计算，月光族中多数是有非流动财富的家庭。在美国，月光族约占家庭的三成，其中约三分之二是富裕的月光族。只看净财富，会把他们误当作能够平滑消费的人。
+
+这一发现解开了上一章的死结。\textcite{kv2014} 由此说明退税为什么有那么大的作用，\textcite{kmv2018} 则把这种家庭放进新凯恩斯模型，得到 HANK 这个名字，并重新回答了一个老问题：中央银行加息，究竟是怎样影响到普通人家的？
+
+\subsection{房贷与消费}
+许多家庭最大的非流动资产是住房，最大的固定支出是房贷，两者恰好落在两本账上。\textcite{dimaggio2017} 研究美国浮动利率房贷的利率重置：月供减少后，家庭的汽车购买增加，收入低、房产净值少的家庭反应更大。\textcite{cloyne2020} 比较英美两国的房贷家庭、无房贷的房主与租房者，发现货币政策对消费的影响主要来自第一类家庭，而他们正是有财富、少现金的人。
+
+\section{微观经济基础}
+\subsection{为什么聪明人也会月光}
+贾府的问题或许出在管理上，但有财富而无现金完全可以是理性的选择。设非流动资产每年比流动资产多赚 3 个百分点。家庭若为平滑消费而留 1 万元现金，每年放弃 300 元。收入波动不大时，不平滑的损失更小，因为在最优点附近，消费的小幅波动只造成二阶的效用损失。于是理性的选择是把几乎所有储蓄都放进高回报的资产，接受消费随收入波动。这样的家庭有财富，却与穷人一样对现金敏感。
+
+这是第 3 章“小小菜单”的又一次登场：个人的损失是二阶的，所以听之任之；总需求却因此对每一笔现金都极为敏感，后果是一阶的。它也是货币需求理论的老题目。人们为什么持有不生息的现金？因为把资产变成现金有成本。计然说“财币欲其行如流水”，流水要有渠道，而每条渠道都有闸门。
+
+\subsection{动用资产的代价}
+卖房要付中介费和税，提前支取养老金有罚金，赎回定期存款要损失利息；此外还有看不见的时间和精力，以及贾琏所担心的，不好向老太太交代。远水救不了近火，不是因为没有水。
+
+经济学处理这类代价有两种办法。若成本与数额无关，每动一次交一笔固定费用，家庭会攒到一定程度才动一次，平时纹丝不动，与第 3 章的菜单成本同理。若成本随数额递增得越来越快，家庭就会小步慢调，与第 2 章的投资调整成本同理。前者更接近卖房，后者更容易计算。模型采用后一种，用一个凸的调整成本概括：存取越多、越快，代价越高。
+
+\section{建模}
+\subsection{家庭}
+家庭选择消费 $c$、流动资产 $b'$ 与非流动资产 $a'$：
+%%en
+\chapter{Two Assets: The Full HANK Model}\label{ch:hank2}
+\begin{block}
+Households hold two assets: a liquid one that can be used at any time and pays little, and an illiquid one that pays more and is costly to use. This gives rise to the ``wealthy hand-to-mouth'', who have a house and a pension but little cash. For the first time the model can explain large total wealth together with high marginal propensities to consume. It is the last block of the book.
+\end{block}
+
+Chapter 11 had one asset, and household assets had to be set very low to obtain reasonable propensities to consume. Yet the net worth of US households is about six times GDP (third quarter of 2026, Federal Reserve), and most of the wealth of urban households in China is housing. \textcite{kv2014} point out that what matters is not how much wealth people have but whether it can be turned into cash at any time.
+
+\section{Foundations in the Real Economy}
+\subsection{Sir Walter Elliot is short of cash}
+Jane Austen's \emph{Persuasion} opens with a balance sheet. Sir Walter Elliot, of Kellynch Hall in Somersetshire, owns a handsome estate and is deep in debt. ``There was only a small part of his estate that Sir Walter could dispose of; but had every acre been alienable, it would have made no difference. He had condescended to mortgage as far as he had the power, but he would never condescend to sell.'' In the end he lets the house to an admiral and removes to Bath, where one can be important at comparatively little expense.
+
+Is Sir Walter rich or poor? By net worth he is one of the great men of his county. By what he can lay hands on this week he is Mr Micawber with a baronetcy. The question has two answers because it concerns two accounts, one for what a person owns and one for what a person can spend, and part of his property cannot be moved from the first to the second at any price. The model of Chapter 11 keeps a single account. It would classify him among the wealthy and predict a propensity to consume of about zero, which is not how anybody at Kellynch would have described him.
+
+\subsection{The wealthy hand-to-mouth}
+Today's Sir Walter has a mortgage on a family house, a pension he cannot touch until he is sixty, and very little in his current account at the end of the month. He is not rare. From household surveys in eight countries \textcite{kvw2014} find that most hand-to-mouth households do own illiquid wealth. In the United States the hand-to-mouth are about three in ten households, and about two thirds of them are wealthy hand-to-mouth. Looking at net worth alone, one would take them for people able to smooth consumption.
+
+This finding untied the knot in which Chapter 11 ended. \textcite{kv2014} used it to explain why tax rebates have such large effects. \textcite{kmv2018} put such households into a New Keynesian model, gave HANK its name, and asked an old question again: when a central bank raises its rate, how exactly does that reach an ordinary family?
+
+\subsection{Mortgages and consumption}
+For many households the largest illiquid asset is a home and the largest fixed expense is the mortgage, one entry in each account. \textcite{dimaggio2017} study rate resets on US adjustable-rate mortgages. When monthly payments fall, households buy more cars, and the response is larger among those with low incomes and little housing equity. \textcite{cloyne2020} compare mortgagors, outright owners and renters in the United Kingdom and the United States and find that monetary policy affects consumption mainly through the first group, the people with wealth but little cash.
+
+\section{Microeconomic Foundations}
+\subsection{Why sensible people live hand to mouth}
+Sir Walter was vain, but one can end up in his position by being perfectly sensible. Suppose illiquid assets earn 3 percentage points a year more than liquid ones. A household that keeps 10{,}000 in cash to smooth consumption gives up 300 a year. When income does not fluctuate much, not smoothing costs less than that, because close to the optimum small fluctuations in consumption cause only second-order losses. The rational choice is then to put nearly all savings into the asset with the high return and let consumption move with income. Such a household has wealth and is as sensitive to cash as a poor one.
+
+This is the small menu cost of Chapter 3 on another stage. The loss to the individual is of second order and is shrugged off. Total demand becomes sensitive to every payment that arrives, and that is a first-order matter. It is also an old theme in the theory of money. Why does anybody hold cash that earns nothing? Because it costs something to turn other things into cash.
+
+\subsection{The cost of using assets}
+Selling a house involves fees and taxes, withdrawing a pension early means a penalty, and breaking a term deposit loses interest. Time and trouble come on top, and sometimes, as at Kellynch, embarrassment.
+
+There are two ways of describing such costs. If every transaction costs a fixed amount regardless of size, households wait until enough has built up, act once and then sit still, as with the menu costs of Chapter 3. If the cost rises more and more steeply with the amount, they adjust in small steps, as with the investment adjustment costs of Chapter 2. The first is closer to selling a house and the second is easier to compute. We use the second and summarise everything by a convex adjustment cost: the larger and faster the movement, the higher the cost.
+
+\section{Setting Up the Model}
+\subsection{Households}
+Households choose consumption $c$, liquid assets $b'$ and illiquid assets $a'$:
+%%
+\begin{align}
+V_t(e,b,a)&=\max_{c,\;b'\ge0,\;a'\ge0}\;e^{z_t}\left[\frac{c^{1-\sigma}}{1-\sigma}-\chi\frac{n_t^{1+\varphi}}{1+\varphi}\right]+\beta_h\E_tV_{t+1}(e',b',a'),\label{eq:h2_bell}\\
+c+b'+a'+\Phi_t(a',a)&=r^b_tb+r^a_ta+Z_te+tr_t.\label{eq:h2_bc}
+\end{align}
+%%zh
+调整成本取决于家庭存入或取出的数额与原有资产之比：
+%%en
+The adjustment cost depends on the amount paid in or taken out relative to existing assets:
+%%
+\begin{equation}
+\Phi_t(a',a)=\frac{\chi_1}{2}\,\frac{(a'-r^a_ta)^2}{r^a_ta+\chi_0}.\label{eq:h2_cost}
+\end{equation}
+%%zh
+若把全部回报留在账户里（$a'=r^a_ta$），没有成本。$\chi_0$ 使没有非流动资产的家庭也能开户。
+
+\subsection{两种回报}
+流动资产存在银行，银行全部用来持有政府债券并收取 $\xi_b$ 的中介成本。非流动资产是基金份额，基金持有可交易的股权和其余的政府债券：
+%%en
+If the whole return is left in the account ($a'=r^a_ta$) there is no cost. $\chi_0$ allows households without illiquid assets to open an account.
+
+\subsection{Two returns}
+Liquid assets are deposits in banks, which hold government bonds and charge an intermediation cost $\xi_b$. Illiquid assets are shares in the fund that owns tradable equity and the remaining government bonds:
+%%
+\begin{align}
+r^b_t&=\frac{R_{t-1}}{\pi_t}-\xi_b,\label{eq:h2_rb}\\
+r^a_t&=\frac{v_t+\varsigma d_t+\frac{R_{t-1}}{\pi_t}(b_{t-1}-B_{t-1})}{v_{t-1}+b_{t-1}-B_{t-1}}.\label{eq:h2_ra}
+\end{align}
+%%zh
+$B_t$ 是家庭的流动资产总量，$b_t$ 仍表示政府债务。当 $B_t>b_t$ 时，差额是基金向银行的借款。稳态中 $r^a=1/\beta$，年化约 4.1\%；流动资产每季度少 $\xi_b=0.75$\%，年化回报约 1.0\%。
+
+\subsection{市场出清}
+%%en
+$B_t$ is households' total holding of liquid assets, while $b_t$ is still government debt. When $B_t>b_t$ the difference is borrowed by the fund from the banks. In steady state $r^a=1/\beta$, about 4.1\% a year. The liquid asset pays $\xi_b=0.75$\% less per quarter, about 1.0\% a year.
+
+\subsection{Market clearing}
+%%
+\begin{equation}
+y_t=c_t+x_t+g_t+\int\Phi_{it}\,\dd i+\xi_bB_{t-1},\qquad A_t+B_t=v_t+b_t.\label{eq:h2_clear}
+\end{equation}
+%%zh
+调整成本和中介成本都是真实的资源耗费，稳态中合计为产出的 1.8\%。
+
+\section{推导}
+\subsection{最优条件}
+记 $V^b$、$V^a$ 为两种资产的边际价值，$\Phi_1$ 为对 $a'$ 的导数。两个欧拉方程是
+%%en
+Adjustment and intermediation costs both use up real resources, together 1.8\% of output in steady state.
+
+\section{Derivation}
+\subsection{Optimality conditions}
+Let $V^b$ and $V^a$ be the marginal values of the two assets and $\Phi_1$ the derivative with respect to $a'$. The two Euler equations are
+%%
+\begin{align}
+e^{z_t}c^{-\sigma}&\ge\beta_h\E_tV^b_{t+1}(e',b',a'),&&\text{\zhen{当 $b'>0$ 时取等号}{equality if $b'>0$}};\label{eq:h2_eb}\\
+e^{z_t}c^{-\sigma}\left[1+\Phi_{1,t}(a',a)\right]&=\beta_h\E_tV^a_{t+1}(e',b',a'),&&\Phi_{1,t}=\chi_1\frac{a'-r^a_ta}{r^a_ta+\chi_0}.\label{eq:h2_ea}
+\end{align}
+%%zh
+由包络定理，
+%%en
+By the envelope theorem,
+%%
+\begin{equation}
+V^b_t=r^b_te^{z_t}c^{-\sigma},\qquad V^a_t=r^a_te^{z_t}c^{-\sigma}\left[1+\Phi_{1,t}+\frac{\Phi_{1,t}^2}{2\chi_1}\right].\label{eq:h2_env}
+\end{equation}
+%%zh
+\subsection{谁会碰到流动性约束}
+两式相除，若流动性约束不起作用，
+%%en
+\subsection{Who hits the liquidity constraint}
+Dividing one by the other, if the liquidity constraint does not bind,
+%%
+\begin{equation}
+1+\Phi_{1,t}(a',a)=\frac{\E_tV^a_{t+1}}{\E_tV^b_{t+1}}.\label{eq:h2_ratio}
+\end{equation}
+%%zh
+右边是非流动资产的相对价值，左边是得到它的边际代价。回报差越大，家庭越愿意把钱存进非流动账户，直到边际成本赶上来。约束起作用时，\eqref{eq:h2_eb} 变成不等式，当期现金的影子价值高于将来的价值，边际消费倾向随之升高。但它一般小于 1：家庭还可以少存或多取一点非流动资产，实在不行还有一箱子金银家伙可以押。这就是富裕月光族与贫穷月光族的差别。
+
+\subsection{算法}
+内生网格法推广到两维：先对每个 $(b',a)$ 用 \eqref{eq:h2_ratio} 找出 $a'$，再用 \eqref{eq:h2_eb} 得到消费，由预算约束反推期初的 $b$；流动性约束起作用的区域改用约束的乘子作网格。状态空间有 $3\times40\times50=6000$ 个点。动态仍用第 \ref{sec:h1_ssj} 节的序列空间方法，家庭的输入多了一条流动资产回报的路径。
+
+\section{经济含义}
+\subsection{稳态中的家庭}
+%%en
+On the right is the relative value of the illiquid asset, on the left the marginal cost of obtaining it. The larger the gap in returns, the more households pay into the illiquid account until the marginal cost catches up. When the constraint binds, \eqref{eq:h2_eb} becomes an inequality, cash today is worth more than its future value, and the marginal propensity to consume rises. It is generally below one, however, because the household can still pay in a little less or take out a little more of the illiquid asset. This is what separates the wealthy from the poor hand-to-mouth: there is always something that could be let to an admiral.
+
+\subsection{Algorithm}
+The endogenous grid method extends to two dimensions. For each $(b',a)$ find $a'$ from \eqref{eq:h2_ratio}, obtain consumption from \eqref{eq:h2_eb}, and back out initial $b$ from the budget constraint. Where the liquidity constraint binds, the grid is over its multiplier instead. The state space has $3\times40\times50=6000$ points. The dynamics again use the sequence-space method of Section~\ref{sec:h1_ssj}, with one more input path, the return on liquid assets.
+
+\section{Economic Interpretation}
+\subsection{Households in steady state}
+%%
+\fig{1}{f12_household}{\zhen{两资产模型中的三类家庭与跨期边际消费倾向}{Three kinds of household and intertemporal MPCs in the two-asset model}}
+%%zh
+模型的家庭总财富为年产出的 3.5 倍，是第 11 章的七倍，平均季度边际消费倾向仍有 0.15，一年累计 0.22。图 \ref{fig:f12_household} 按期末资产把家庭分成三类。贫穷的月光族两种资产都几乎没有，占 1.6\%，边际消费倾向为 1，他们是晁错笔下的农户。富裕的月光族有非流动资产而流动资产为零，占 54.6\%，边际消费倾向为 0.21，他们是贾琏。其余 43.8\% 的家庭有流动资产，边际消费倾向为 0.04，他们才是前八章的那位代表。
+
+一资产模型里，若把财富提高到同样的水平，消费倾向会降到百分之几。两种资产解决了上一章的矛盾，但不是没有代价：模型中富裕月光族的比重明显高于美国数据中的两成左右。真实的家庭会为急需保留一点现金，也有信用卡可用，这些都不在模型里。
+
+\subsection{加息}
+%%en
+Total household wealth is 3.5 times annual output, seven times that of Chapter 11, and yet the average quarterly MPC is still 0.15 and 0.22 over a year. Figure~\ref{fig:f12_household} divides households into three groups by their assets at the end of the period. The poor hand-to-mouth, 1.6\% of households, own almost nothing of either asset and have an MPC of one; this is where Mr Micawber lives. The wealthy hand-to-mouth, 54.6\%, own some illiquid and no liquid assets and have an MPC of 0.21; these are the Elliots. The remaining 43.8\% have some liquid assets and an MPC of 0.04, and only they resemble the representative of the first eight chapters.
+
+In the one-asset model, wealth of this size would push the MPC down to a few per cent. Two assets resolve the contradiction of the last chapter, though not for free. The share of wealthy hand-to-mouth is well above the 20\% or so in US data. Real households keep a little cash for emergencies and have credit cards, and neither is in the model.
+
+\subsection{A rate rise}
+%%
+\fig{0.72}{f12_split}{\zhen{两资产模型中加息后消费响应的分解}{Decomposition of the consumption response to a rate rise in the two-asset model}}
+%%zh
+消费当季下降 0.45\%，仍与代表性家庭模型相近。图 \ref{fig:f12_split} 把它分为三部分：流动资产回报约占四分之一，可支配收入约占六分之一，非流动资产回报约占六成。最后一项主要是股权价值下跌造成的损失。
+
+\textcite{kmv2018} 只把流动资产利率的作用称为直接效应，其余都称为间接效应。按这个定义，本章的直接效应约占四分之一，间接效应约占四分之三，与他们“间接效应为主”的结论一致。代表性家庭模型则大致相反，绝大部分是直接效应。中央银行的利率变动，主要是经过资产价格、就业和收入才到达家庭的。
+
+\subsection{转移支付}
+普遍发放季度产出的 1\%，消费当季上升 0.20\%，产出只上升 0.04\%。产出增加得少，有一个需要留意的原因：得到现金的家庭少从非流动账户取款，节省了相当于转移额 7.5\% 的调整成本，而调整成本在模型中算作对产品的需求。若把它看作不耗费资源的费用，产出的反应约为 0.1\%。
+
+\section{五种家庭部门的比较}
+%%en
+Consumption falls by 0.45\% in the quarter, again close to the representative-household model. Figure~\ref{fig:f12_split} divides it into three parts: about a quarter comes from the return on liquid assets, a sixth from disposable income, and six tenths from the return on illiquid assets. The last is mainly the loss from lower equity values.
+
+\textcite{kmv2018} reserve the term direct effect for the interest rate on liquid assets and call everything else indirect. By that definition the direct effect here is about a quarter and the indirect effect three quarters, in line with their conclusion that indirect effects dominate. With a representative household it is the other way round: almost everything is direct. A change in the central bank's rate reaches households mainly by way of asset prices, employment and income.
+
+\subsection{Transfers}
+A universal transfer of 1\% of quarterly output raises consumption by 0.20\% in the quarter and output by only 0.04\%. One reason for the small rise in output deserves attention. Households that receive cash withdraw less from their illiquid accounts, which saves adjustment costs worth 7.5\% of the transfer, and in the model these costs count as demand for goods. If they were fees that use no resources, output would rise by about 0.1\%.
+
+\section{Five Household Sectors Compared}
+%%
+\fig{1}{f12_compare}{\zhen{五种家庭部门对加息与普遍转移支付的响应}{Responses of five household sectors to a rate rise and a universal transfer}}
+\begin{table}[htbp]\centering\small
+\caption{\zhen{五种家庭部门的比较（冲击当季，\%）}{Five household sectors compared (impact quarter, \%)}}\label{tab:h2_five}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{\zhen{加息 1 个百分点}{Rate rise, 1 point}} & \multicolumn{2}{c}{\zhen{普遍转移 1\%}{Transfer, 1\%}} & \zhen{购买}{Purchases}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-6}
+ & \zhen{产出}{Output} & \zhen{消费}{Consump.} & \zhen{产出}{Output} & \zhen{消费}{Consump.} & \zhen{乘数}{Multiplier}\\
+\midrule
+\zhen{代表性家庭}{Representative} & $-0.34$ & $-0.43$ & 0 & 0 & 0.70\\
+\zhen{两类家庭（第 9 章）}{Two types (Ch.~9)} & $-0.34$ & $-0.43$ & 0.39 & 0.65 & 0.99\\
+\zhen{易处理 HANK（第 10 章）}{Tractable HANK (Ch.~10)} & $-0.38$ & $-0.49$ & 0 & 0 & 0.56\\
+\zhen{一资产 HANK（第 11 章）}{One-asset HANK (Ch.~11)} & $-0.34$ & $-0.44$ & 0.21 & 0.37 & 0.85\\
+\zhen{两资产 HANK（第 12 章）}{Two-asset HANK (Ch.~12)} & $-0.34$ & $-0.45$ & 0.04 & 0.20 & 0.74\\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{0.92\textwidth}\footnotesize \zhen{第 10 章的政府每期平衡预算，普遍转移由当期等额税收支付，因此没有作用；其购买乘数也因此较低。其余各行以债务融资。}{In Chapter 10 the budget is balanced every period, so a universal transfer is paid for by an equal tax in the same quarter and has no effect; the multiplier is lower for the same reason. The other rows are debt-financed.}\end{minipage}
+\end{table}
+%%zh
+表 \ref{tab:h2_five} 和图 \ref{fig:f12_compare} 用同一副骨架比较全部五种家庭部门，是全书后半部分的总账。
+
+先看加息两栏，五行数字几乎可以互换，产出下降都在 0.34\% 至 0.38\% 之间。费了四章的篇幅，请来各式各样的家庭，总量竟然不为所动。原因是总量由工资和价格粘性、投资调整成本与利率规则决定，家庭部门决定的是渠道和分配。这对代表性家庭是一种辩护：它虽然代表不了谁，算这笔总账却没有算错。
+
+再看转移支付，辩护就到此为止了。消费的反应从零到 0.65\%，相差悬殊，这里没有绕过异质性的捷径。值得留意的是反应最强的那一行。它不是最精细的模型，而是最粗糙的两类家庭模型，因为它把月光族的边际消费倾向定为 1，也不允许他们把一部分钱存起来。模型越复杂，作用未必越大；复杂的好处不是放大结论，而是知道结论从哪里来。
+
+\begin{insight}
+选择模型时先问问题。总量的货币政策分析，用第 4 章的代表性家庭；要快速理解分配怎样影响总量，用第 9、10 章；要与微观数据对照，用第 11 章；涉及资产结构、住房和财富，用第 12 章。
+\end{insight}
+
+\section{完整模型}
+%%en
+Table~\ref{tab:h2_five} and Figure~\ref{fig:f12_compare} compare all five household sectors in the same frame. They are the balance sheet of the second half of the book.
+
+Look first at the columns for a rate rise. The five rows are almost interchangeable, with output falling by between 0.34\% and 0.38\% in every case. After four chapters spent on assembling households of every kind, the totals do not seem to care. They are determined by sticky wages and prices, investment adjustment costs and the interest rate rule, while the household sector determines the channels and the distribution. This is a defence of the representative household of a sort. It represents nobody and still gets the sum right.
+
+The defence ends with the columns for transfers. The response of consumption ranges from zero to 0.65\%, and there is no short cut around heterogeneity. It is worth noticing which row reacts most. It is not the most refined model but the crudest, the one with two types, because it fixes the MPC of the hand-to-mouth at one and does not let them save any of the money. More complicated models need not produce larger effects. What one gains from complication is not a bigger answer but the knowledge of where the answer comes from.
+
+\begin{insight}
+Choose the model by the question. For the aggregate effects of monetary policy, use the representative household of Chapter 4. For a quick understanding of how distribution affects aggregates, use Chapters 9 and 10. To compare with micro data, use Chapter 11. For questions about portfolios, housing and wealth, use Chapter 12.
+\end{insight}
+
+\section{The Complete Model}
+%%
+%%zh
+方程仍分两张表。表 \ref{tab:h2_hh} 是一户的方程，由四个增至七个，本章的新意几乎都在这里：多了一种资产，就多了一个欧拉方程、一个边际价值和一笔调整成本。表 \ref{tab:h2_eq} 是三十七个总量方程，与第 11 章相比只动了五个，即流动资产与调整成本两个加总、两种资产各自的回报和资源约束。生产、定价、工资与货币政策部分完全相同，家里的钱从一个口袋变成两个口袋，工厂和中央银行并不过问。
+%%en
+There are again two tables. Table~\ref{tab:h2_hh} has the equations of one household, seven where there were four, and nearly everything new in this chapter is there: a second asset brings a second Euler equation, a second marginal value and a cost of moving between the two. Table~\ref{tab:h2_eq} has the thirty-seven equations of the aggregates. Only five differ from Chapter 11: the totals of liquid assets and of adjustment costs, the returns on the two assets, and the resource constraint. Production, price setting, wages and monetary policy are the same. Households now keep their money in two pockets instead of one, and neither the factory nor the central bank asks which.
+%%
+\begin{eqtable}{\zhen{第 12 章的完整模型：每户的方程}{The complete model of Chapter 12: each household}}{tab:h2_hh}
+ & \zhen{流动资产的欧拉方程}{Euler equation, liquid asset}\new & $e^{z_t}c_{it}^{-\sigma}-\beta_h\E_tV^b_{i,t+1}\ge0\ \perp\ b_{it}\ge0$\\
+ & \zhen{非流动资产的欧拉方程}{Euler equation, illiquid asset}\new & $e^{z_t}c_{it}^{-\sigma}(1+\Phi_{1,it})-\beta_h\E_tV^a_{i,t+1}\ge0\ \perp\ a_{it}\ge0$\\
+ & \zhen{预算约束}{Budget constraint}\new & $c_{it}+a_{it}+b_{it}+\Phi_{it}=r^a_ta_{i,t-1}+r^b_tb_{i,t-1}+Z_te_{it}+tr_t$\\
+ & \zhen{调整成本}{Adjustment cost}\new & $\Phi_{it}=\frac{\chi_1}{2}\frac{(a_{it}-r^a_ta_{i,t-1})^2}{r^a_ta_{i,t-1}+\chi_0}$\\
+ & \zhen{流动资产的边际价值}{Marginal value of the liquid asset}\new & $V^b_{it}=r^b_te^{z_t}c_{it}^{-\sigma}$\\
+ & \zhen{非流动资产的边际价值}{Marginal value of the illiquid asset}\new & $V^a_{it}=r^a_te^{z_t}c_{it}^{-\sigma}\left[1+\Phi_{1,it}+\Phi_{1,it}^2/(2\chi_1)\right]$\\
+ & \zhen{按效率加权的边际效用}{Marginal utility weighted by productivity} & $\mu_{it}=e_{it}e^{z_t}c_{it}^{-\sigma}$\\
+\end{eqtable}
+\eqnote{\zhen{$\Phi_{1,it}=\chi_1(a_{it}-r^a_ta_{i,t-1})/(r^a_ta_{i,t-1}+\chi_0)$ 是边际调整成本，代码中直接展开写出；$\chi_0$ 在代码中是 \file{piv}。}{$\Phi_{1,it}=\chi_1(a_{it}-r^a_ta_{i,t-1})/(r^a_ta_{i,t-1}+\chi_0)$ is the marginal adjustment cost, written out in full in the code, where $\chi_0$ is \file{piv}.}}
+\begin{eqtable}{\zhen{第 12 章的完整模型：总量方程}{The complete model of Chapter 12: aggregates}}{tab:h2_eq}
+\eqgroup{\zhen{加总、派息与资产回报}{Aggregation, payouts and asset returns}}
+ & \zhen{总消费}{Aggregate consumption} & $c_t=\int c_{it}\,\dd i$\\*
+ & \zhen{工会使用的边际效用}{Marginal utility used by the union} & $\lambda^u_t=\int\mu_{it}\,\dd i$\\*
+ & \zhen{非流动资产总和}{Illiquid assets} & $A_t=\int a_{it}\,\dd i$\\
+ & \zhen{流动资产总和}{Liquid assets}\new & $B_t=\int b_{it}\,\dd i$\\
+ & \zhen{调整成本合计}{Adjustment costs}\new & $\Phi_t=\int\Phi_{it}\,\dd i$\\
+ & \zhen{流动资产回报}{Return on liquid assets}\new & $r^b_t=R_{t-1}/\pi_t-\xi_b$\\
+ & \zhen{企业净派息}{Net payouts of firms} & $d_t=y_t-w_tn^d_t-x_t$\\
+ & \zhen{基金的股权价值}{Equity value of the fund} & $v_t=\E_t\frac{\pi_{t+1}}{R_t}(v_{t+1}+\varsigma d_{t+1})$\\
+ & \zhen{非流动资产回报}{Return on illiquid assets}\new & $r^a_t=\frac{v_t+\varsigma d_t+R_{t-1}(b_{t-1}-B_{t-1})/\pi_t}{v_{t-1}+b_{t-1}-B_{t-1}}$\\
+ & \zhen{非资产收入}{Non-asset income} & $Z_t=w_tn^d_t-t_t+(1-\varsigma)d_t$\\
+\eqgroup{\zhen{财政}{Fiscal policy}}
+ & \zhen{政府预算}{Government budget} & $b_t+t_t=R_{t-1}b_{t-1}/\pi_t+g_t+tr_t$\\
+ & \zhen{财政规则}{Fiscal rule} & $t_t=t+\phi_bb_{t-1}$\\
+ & \zhen{普遍转移}{Universal transfer} & $tr_t=\rho_{tr}tr_{t-1}+y\varepsilon^{tr}_t$\\
+\eqgroup{\zhen{利率与工资}{Interest rates and wages}}
+ & \zhen{实际利率}{Real interest rate} & $R^r_t=\E_tR_t/\pi_{t+1}$\\
+ & \zhen{工资涨幅}{Wage inflation} & $\pi^w_t=\pi_tw_t/w_{t-1}$\\
+ & \zhen{劳动收入的现值}{Present value of labour income} & $h_{1,t}=\lambda^u_tw_tn^d_t+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w-1}h_{1,t+1}$\\
+ & \zhen{劳动负效用的现值}{Present value of labour disutility} & $h_{2,t}=\chi e^{z_t}(n^d_t)^{1+\varphi}+\beta\theta_w\E_t(\pi^w_{t+1})^{\varepsilon_w(1+\varphi)}h_{2,t+1}$\\
+ & \zhen{最优重设工资}{Optimal reset wage} & $(w^*_t)^{1+\varepsilon_w\varphi}=\frac{\varepsilon_w}{\varepsilon_w-1}h_{2,t}/h_{1,t}$\\
+ & \zhen{工资指数}{Wage index} & $1=\theta_w(\pi^w_t)^{\varepsilon_w-1}+(1-\theta_w)(w^*_t)^{1-\varepsilon_w}$\\
+ & \zhen{工资离散度}{Wage dispersion} & $\Delta^w_t=(1-\theta_w)(w^*_t)^{-\varepsilon_w}+\theta_w(\pi^w_t)^{\varepsilon_w}\Delta^w_{t-1}$\\
+ & \zhen{总工时与有效劳动}{Hours and effective labour} & $n_t=\Delta^w_tn^d_t$\\
+\eqgroup{\zhen{投资}{Investment}}
+ & \zhen{投资需求}{Investment demand} & $1=q_t\left[1-S_t-S'_t\frac{x_t}{x_{t-1}}\right]+\E_t\frac{\pi_{t+1}}{R_t}q_{t+1}S'_{t+1}\left(\frac{x_{t+1}}{x_t}\right)^2$\\
+ & \zhen{资本价值}{Value of capital} & $q_t=\E_t\frac{\pi_{t+1}}{R_t}\left[r^k_{t+1}+(1-\delta)q_{t+1}\right]$\\
+\eqgroup{\zhen{生产}{Production}}
+ & \zhen{生产函数}{Production function} & $y_t\Delta_t=e^{a_t}k_{t-1}^{\alpha}(n^d_t)^{1-\alpha}$\\
+ & \zhen{劳动需求}{Labour demand} & $w_t=(1-\alpha)mc_ty_t\Delta_t/n^d_t$\\
+ & \zhen{资本需求}{Capital demand} & $r^k_t=\alpha mc_ty_t\Delta_t/k_{t-1}$\\
+\eqgroup{\zhen{定价}{Price setting}}
+ & \zhen{收入的现值}{Present value of revenue} & $f_{1,t}=y_t+\theta\E_t\frac{\pi_{t+1}}{R_t}\pi_{t+1}^{\varepsilon-1}f_{1,t+1}$\\
+ & \zhen{成本的现值}{Present value of cost} & $f_{2,t}=mc_ty_t+\theta\E_t\frac{\pi_{t+1}}{R_t}\pi_{t+1}^{\varepsilon}f_{2,t+1}$\\
+ & \zhen{最优重定价格}{Optimal reset price} & $p^*_t=\frac{\varepsilon}{\varepsilon-1}f_{2,t}/f_{1,t}$\\
+ & \zhen{价格指数}{Price index} & $1=\theta\pi_t^{\varepsilon-1}+(1-\theta)(p^*_t)^{1-\varepsilon}$\\
+ & \zhen{价格离散度}{Price dispersion} & $\Delta_t=(1-\theta)(p^*_t)^{-\varepsilon}+\theta\pi_t^{\varepsilon}\Delta_{t-1}$\\
+\eqgroup{\zhen{资本积累与资源约束}{Capital accumulation and the resource constraint}}
+ & \zhen{资本积累}{Capital accumulation} & $k_t=(1-\delta)k_{t-1}+(1-S_t)x_t$\\
+ & \zhen{资源约束}{Resource constraint}\new & $y_t=c_t+x_t+g_t+\Phi_t+\xi_bB_{t-1}$\\
+\eqgroup{\zhen{货币政策与外生过程}{Monetary policy and exogenous processes}}
+ & \zhen{货币政策规则}{Monetary policy rule} & $\frac{R_t}{R}=\left(\frac{R_{t-1}}{R}\right)^{\rho_R}\left[\pi_t^{\phi_\pi}\left(\frac{y_t}{y}\right)^{\phi_y}\right]^{1-\rho_R}e^{\varepsilon_{r,t}}$\\
+ & \zhen{生产率}{Productivity} & $a_t=\rho_aa_{t-1}+\varepsilon_{a,t}$\\*
+ & \zhen{政府购买}{Government purchases} & $\log(g_t/g)=\rho_g\log(g_{t-1}/g)+\varepsilon_{g,t}$\\*
+ & \zhen{偏好}{Preference} & $z_t=\rho_zz_{t-1}+\varepsilon_{z,t}$\\
+\end{eqtable}
+\eqnote{\zhen{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$，$S'_t=\kappa(x_t/x_{t-1}-1)$，代码中直接展开写出。}{$S_t=\frac{\kappa}{2}(x_t/x_{t-1}-1)^2$ and $S'_t=\kappa(x_t/x_{t-1}-1)$; the code writes them out in full.}}
+\begin{table}[htbp]\centering\small
+\caption{\zhen{第 12 章新增或改动的参数}{New or changed parameters in Chapter 12}}
+\begin{tabularx}{\textwidth}{@{}lr>{\raggedright\arraybackslash}X@{}}
+\toprule
+$(A+B)/y$ & 14 & \zhen{家庭总资产与季度产出之比}{total household assets relative to quarterly output}\\
+$\sigma_e$ & 0.92 & \zhen{对数效率的标准差，用 3 个状态离散}{standard deviation of log productivity, 3 states}\\
+$\chi_1$ & 6.4 & \zhen{调整成本系数}{adjustment cost coefficient}\\
+$\chi_0$ & 0.25 & \zhen{调整成本分母的常数，以人均非资产收入计}{constant in the adjustment cost, in units of average non-asset income}\\
+$\xi_b$ & 0.0075 & \zhen{流动资产的季度中介成本}{quarterly intermediation cost of liquid assets}\\
+$\beta_h$ & 0.9774 & \zhen{由资产市场出清反推}{backed out from asset market clearing}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%%zh
+按表中的参数，流动资产为季度产出的 0.71 倍，非流动资产为 13.3 倍。总财富的基尼系数为 0.50，最富的 10\% 家庭拥有 32\%，低于现实，原因与第 11 章相同。
+
+\codesection{Dynare 代码}
+家庭部分现在有两个互补条件和两个边际价值。稳态由 \file{hank2\_steady.m} 计算，全文见附录 \ref{app:code}。
+%%en
+With these parameters liquid assets are 0.71 times quarterly output and illiquid assets 13.3 times. The Gini coefficient of total wealth is 0.50 and the richest 10\% hold 32\%, below actual figures for the same reasons as in Chapter 11.
+
+\codesection{Dynare Code}
+The household block now has two complementarity conditions and two marginal values. The steady state is computed by \file{hank2\_steady.m}, listed in full in Appendix~\ref{app:code}.
+%%
+\codefile{ch12_hank2.mod}
+
+%%zh
+\section{现实案例：中国 2023 年存量房贷降息}
+\subsection{背景}
+2022 年以后，中国新发放房贷的利率明显低于存量房贷，不少家庭动用储蓄提前还贷。2023 年 8 月底，中国人民银行与金融监管部门宣布降低存量首套住房贷款利率，自 9 月 25 日起实施。据中国人民银行公布的数据，超过 22 万亿元存量房贷的利率平均下降 0.73 个百分点，惠及超过 5000 万户、约 1.5 亿人，每年减少利息支出约 1600 亿至 1700 亿元，户均约 3200 元。
+
+这笔钱怎样影响消费？受益的家庭大多有房、现金却不宽裕，正是本章的富裕月光族。没有老太太的箱子可搬，月供少一点，便是最直接的周转。
+
+\subsection{模型实验}
+用稳态的家庭部门计算，不考虑一般均衡的反馈。户均每季度少付 800 元，约为平均收入的 3.1\%。比较两种情形：同样的 800 元只发一次；或者每季度 800 元，持续十年，家庭从一开始就知道。
+%%en
+\section{Case Study: Lower Rates on Existing Mortgages in China, 2023}
+\subsection{Background}
+From 2022 new mortgages in China carried much lower rates than existing ones, and many households used savings to repay early. (American readers, who refinance, may find this odd; in China refinancing with another bank was not generally possible.) At the end of August 2023 the People's Bank of China and the financial regulator announced lower rates on existing first-home mortgages, effective from 25 September. According to the central bank, the average rate on more than 22 trillion yuan of mortgages fell by 0.73 percentage points. Over 50 million households with some 150 million people benefited, and interest payments fell by 160 to 170 billion yuan a year, or about 3{,}200 yuan per household.
+
+How does this money affect consumption? Most of the households concerned own a home and are short of cash: they are the wealthy hand-to-mouth of this chapter.
+
+\subsection{The experiment}
+We use the household sector in steady state and leave out general equilibrium feedback. Each household pays 800 yuan less per quarter, about 3.1\% of average income. We compare two cases: 800 yuan paid only once, and 800 yuan every quarter for ten years, known from the start.
+%%
+\fig{1}{f12_mortgage}{\zhen{每得到 1 元，各类家庭在各季度多消费多少。左：一次性发放；右：利息减少持续十年，纵轴为当季消费增量与当季少付利息之比}{Additional consumption per yuan in each quarter by type of household. Left: a one-off payment. Right: ten years of lower interest, as a ratio of the increase in consumption to the interest saved in the same quarter}}
+%%zh
+\subsection{结果}
+一次性发放时，三类家庭差别很大（图 \ref{fig:f12_mortgage} 左）。贫穷月光族当季花掉 0.36，一年花掉 0.78；富裕月光族分别是 0.15 和 0.25；其他家庭只有 0.04 和 0.14。贫穷月光族在这里没有花掉全部，是因为 800 元已足以让他们暂时脱离约束。
+
+利息减少持续十年时，差别几乎消失。富裕月光族从第一季度起把少付利息的 84\% 用于消费，贫穷月光族为 100\%，其他家庭为 97\%。持久的收入变动，人人都会花掉大部分，这正是持久收入假说的含义。其他家庭手里有流动资产，可以提前花掉将来的一部分；富裕月光族没有，还会趁机多存一些高回报的非流动资产，所以略少。发一次钱，考的是谁手头紧；长年减负，考的是谁都会做的除法。
+
+由此估计，每年 1600 亿至 1700 亿元的利息减少可使受益家庭的消费增加约 1400 亿元，约为 2023 年国内生产总值的 0.11\%。
+
+\subsection{怎样看待这个回答}
+这是受益一方的反应，不是净效果。银行少收的利息必须有人承担：银行股东、存款人，或者财政。如果承担者的收入也持久减少，他们的消费也会下降，而图 \ref{fig:f12_mortgage} 右边说明，持久变动时各类家庭的反应相差不大。纯粹的再分配因此对总消费影响很小。这与一次性发放不同，那时把 1 元从“其他家庭”转给富裕月光族，当季总消费增加 0.11 元。
+
+不过，利息账之外还有流动性的账。存量利率下调以后，提前还贷的人少了，家庭的存款得以留在手里，下次遇到急事便不必求人；月供降低，违约的风险也随之降低；中央银行若同时降低银行的资金成本，承担者的损失还会小一些。这些好处都不在上面的计算里。模型本身也没有住房和房贷合同，它用一串确定的收入代替少付的利息，忽略了家庭对房价和将来利率的预期。0.11\% 因此是一条渠道的估计，不是一项政策的评语。
+
+\codefile{ch12_mortgage.mod}
+
+\section{小结}
+两种资产使模型同时具有大量财富和较高的消费倾向，也使货币政策主要经由间接渠道起作用。从第 1 章的一个家庭、一种商品，到这里的六千种家庭状态，模型每次只多一块积木，前一章总是后一章的特例。老子说：“合抱之木，生于毫末；九层之台，起于累土。”读者可以沿着同样的办法继续加：把第 6 章的银行、第 7 章的开放经济或第 8 章的碳价接到本章的家庭部门上。附录 \ref{app:forge} 说明怎样在“\href{https://www.infsum.com/zh/products/macroforge/workbench}{宏观模型工坊}”中组合它们。
+
+\begin{exercises}
+\item 由 \eqref{eq:h2_cost} 推导 \eqref{eq:h2_env} 中的 $V^a$。
+\item 把 \file{xib} 由 0.0075 改为 0.0025。流动资产、富裕月光族的比重与平均边际消费倾向怎样变化？
+\item 把 \file{chi1} 加倍，再减半。调整成本趋于零时，模型应当回到哪一章？为什么数值上难以直接取零？
+\item 在案例中，令利息减少持续 1、4、20、40 个季度，画出三类家庭首季消费反应与持续时间的关系。
+\item 本章假定房贷利息减少由外部负担。设它全部来自非流动资产的回报，估计总消费的净变化。（提示：先算出 $r^a$ 需要下降多少。）
+\end{exercises}
+
+\further
+\textcite{kmv2018} 是两资产 HANK 模型的代表作。\textcite{kv2014} 讨论富裕月光族与财政刺激。\textcite{bayer2024} 用美国数据估计两资产模型，并据此分析经济周期与不平等。
+%%en
+\subsection{Results}
+With a one-off payment the three groups differ a great deal (Figure~\ref{fig:f12_mortgage}, left). The poor hand-to-mouth spend 0.36 in the quarter and 0.78 within a year, the wealthy hand-to-mouth 0.15 and 0.25, and the others only 0.04 and 0.14. The poor do not spend everything here because 800 yuan is enough to lift them off the constraint for a while.
+
+When the saving lasts ten years the differences almost disappear. The wealthy hand-to-mouth spend 84\% of the interest saved from the first quarter on, the poor 100\% and the others 97\%. Everyone spends most of a lasting change in income, just as the permanent income hypothesis says. The others have liquid assets and can spend part of the future payments in advance. The wealthy hand-to-mouth cannot, and they also take the opportunity to put more into the illiquid asset with its high return, so they spend a little less. A single payment tests who is short of cash. A lasting one tests only who can do division.
+
+On this basis, a fall in interest payments of 160 to 170 billion yuan a year raises the consumption of the households concerned by about 140 billion, or 0.11\% of China's 2023 GDP.
+
+\subsection{How to read this answer}
+This is the response of the beneficiaries, not the net effect. Someone has to bear the interest that banks no longer receive: their shareholders, depositors or the budget. If the income of these people also falls for a long time, their consumption falls too, and the right panel of Figure~\ref{fig:f12_mortgage} shows that responses to lasting changes differ little between groups. Pure redistribution therefore has little effect on total consumption. This is unlike a one-off payment, where moving 1 yuan from ``other households'' to the wealthy hand-to-mouth raises consumption in the quarter by 0.11.
+
+Besides the account of interest there is one of liquidity, which the calculation leaves out. With lower rates fewer households repay early, and their deposits stay where they can be reached the next time something breaks. Lower monthly payments mean a lower risk of default. If the central bank also provides banks with cheaper funds, those who bear the cost lose less. Nor does the model have housing or a mortgage contract; it replaces the interest saved by a certain stream of income and leaves out expectations about house prices and future rates. The figure of 0.11\% is thus an estimate of one channel and not a verdict on a policy.
+
+\codefile{ch12_mortgage.mod}
+
+\section{Summary}
+Two assets give the model large wealth together with high propensities to consume, and make monetary policy work mainly through indirect channels. From the one household and one good of Chapter 1 to the six thousand household states here, each model has added one block, and each chapter has been a special case of a later one. Readers can go on in the same way and attach the banks of Chapter 6, the open economy of Chapter 7 or the carbon price of Chapter 8 to the household sector of this chapter. Appendix~\ref{app:forge} explains how to combine them in \href{https://www.infsum.com/zh/products/macroforge/workbench}{MacroForge}.
+
+\begin{exercises}
+\item Derive $V^a$ in \eqref{eq:h2_env} from \eqref{eq:h2_cost}.
+\item Change \file{xib} from 0.0075 to 0.0025. What happens to liquid assets, the share of wealthy hand-to-mouth and the average MPC?
+\item Double \file{chi1} and then halve it. To which chapter should the model return as the adjustment cost goes to zero, and why is it hard to set it to zero numerically?
+\item In the case, let the interest saving last 1, 4, 20 and 40 quarters and plot the first-quarter response of consumption in the three groups against duration.
+\item The chapter assumes that the lower interest is paid for from outside. Suppose it comes entirely out of the return on illiquid assets and estimate the net change in total consumption. (Hint: first find by how much $r^a$ has to fall.)
+\end{exercises}
+
+\further
+\textcite{kmv2018} is the leading two-asset HANK paper. \textcite{kv2014} discuss the wealthy hand-to-mouth and fiscal stimulus. \textcite{bayer2024} estimate a two-asset model on US data and use it to study business cycles and inequality.
+%%
+\input{read12}
