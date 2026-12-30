@@ -30,6 +30,8 @@
 \vfill
 {\small\color{soft}\zhen{全书、代码与数据}{Book, code and data}\zhen{：}{: }\url{https://github.com/wenddymacro/from_rbc_to_hank}\par}
 \vspace{0.15cm}
+{\small\color{soft}\zhen{英文版下载（SSRN）}{English edition on SSRN}\zhen{：}{: }\url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880598}\par}
+\vspace{0.15cm}
 {\small\color{soft}\zhen{2026 年 12 月}{December 2026}\par}
 \end{titlepage}
 
@@ -70,7 +72,7 @@
 每章有一个现实案例。案例的目的是示范怎样把一个政策问题翻译成模型实验，怎样用数据确定冲击的大小，以及怎样判断模型的回答是否可信。它们不是对历史事件的定论。每个案例都写明了数据来源、映射时所作的假定，以及模型没有包含的因素。模型参数取文献中的常用值，没有针对任何国家作估计。
 
 \section*{关于代码}
-本书中英文两版的 PDF、排版源文件、网页版的生成程序，以及全部模型代码、数据和计算结果，都放在公开仓库 \url{https://github.com/wenddymacro/from_rbc_to_hank}，以后的更新也在那里发布。
+本书中英文两版的 PDF、排版源文件、网页版的生成程序，以及全部模型代码、数据和计算结果，都放在公开仓库 \url{https://github.com/wenddymacro/from_rbc_to_hank}，以后的更新也在那里发布。英文版还可以从 SSRN 下载：\url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880598}。
 
 全部代码都用 Dynare 7.1 在 MATLAB R2021a 和 GNU Octave 11 上各运行过一遍，共 73 种方案、七千五百多条脉冲响应。两边的相对差别一般不超过 $10^{-7}$；只有附录 \ref{app:real} 的中间品模型例外，因为它的变量量级相差悬殊，最大相对差别为 $2\times10^{-5}$。第 11、12 章用到 Dynare 7 新增的异质性家庭模块。书中模型的结果还与“宏观模型工坊”（MacroForge，\url{https://www.infsum.com/zh/products/macroforge/workbench}）的 Python 求解器逐项比较过：第 1 至第 8 章两边的脉冲响应相差不超过 $10^{-11}$，第 11、12 章相差不超过 $10^{-4}$；第 9、10 章则用嵌套关系检验，关掉新加的机制后应当回到上一章的模型，误差不超过 $10^{-10}$。附录中的替换设定也这样核对过，相差不超过 $10^{-7}$，多数在 $10^{-11}$ 以内。附录 \ref{app:code} 说明怎样运行代码，附录 \ref{app:forge} 说明怎样在工坊中重现各章模型。
 
@@ -112,7 +114,7 @@ For each block the main text presents one specification. Others that are common 
 Each chapter has one case study. The purpose is to show how a policy question is translated into a model experiment, how data pin down the size of a shock, and how to judge whether the model's answer is credible. The cases are not verdicts on historical events. Each states its data sources, the assumptions made in the mapping, and what the model leaves out. Parameters are standard values from the literature; nothing is estimated for a particular country.
 
 \section*{About the code}
-Both editions of this book, with their LaTeX sources, the programs that generate the web edition, and all the model code, data and results, are in a public repository, \url{https://github.com/wenddymacro/from_rbc_to_hank}. Updates will appear there too.
+Both editions of this book, with their LaTeX sources, the programs that generate the web edition, and all the model code, data and results, are in a public repository, \url{https://github.com/wenddymacro/from_rbc_to_hank}. Updates will appear there too. The English edition can also be downloaded from SSRN at \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880598}.
 
 All the code was run with Dynare 7.1 under both MATLAB R2021a and GNU Octave 11: 73 variants and more than 7,500 impulse responses. The relative difference between the two is generally below $10^{-7}$. The one exception is the model with intermediate goods in Appendix~\ref{app:real}, whose variables differ greatly in magnitude; there the largest relative difference is $2\times10^{-5}$. Chapters 11 and 12 use the heterogeneity module introduced in Dynare 7. The results were also compared, response by response, with the Python solver of MacroForge, a companion model workshop (\url{https://www.infsum.com/zh/products/macroforge/workbench}). For Chapters 1 to 8 the two sets of impulse responses differ by less than $10^{-11}$, and for Chapters 11 and 12 by at most $10^{-4}$. Chapters 9 and 10 are checked by nesting: with the new mechanism switched off, each must return to the model of the chapter before, and does so to within $10^{-10}$. The alternatives in the appendices were compared in the same way; they agree to within $10^{-7}$, most of them to within $10^{-11}$. Appendix~\ref{app:code} explains how to run the code and Appendix~\ref{app:forge} how to reproduce the models in the workshop.
 

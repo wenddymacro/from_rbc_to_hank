@@ -14,7 +14,7 @@
 | 内容 | 位置 |
 |---|---|
 | 中文版 PDF | [`从RBC到HANK.pdf`](从RBC到HANK.pdf) |
-| 英文版 PDF | [`From-RBC-to-HANK.pdf`](From-RBC-to-HANK.pdf) |
+| 英文版 PDF | [`From-RBC-to-HANK.pdf`](From-RBC-to-HANK.pdf)，也可从 [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880598) 下载 |
 | 全部复现代码、数据与结果 | [`replication/`](replication/README.md) |
 | 其中的 Dynare 模型文件 | 中文注释 [`replication/dynare/zh`](replication/dynare/zh)，英文注释 [`replication/dynare/en`](replication/dynare/en) |
 | 其中的数据 | [`replication/data`](replication/data)，来源见[复现说明](replication/README.md#数据来源--data) |
@@ -79,7 +79,7 @@ This is the public repository of *From RBC to HANK*: both editions of the book, 
 
 | Contents | Location |
 |---|---|
-| English edition, PDF | [`From-RBC-to-HANK.pdf`](From-RBC-to-HANK.pdf) |
+| English edition, PDF | [`From-RBC-to-HANK.pdf`](From-RBC-to-HANK.pdf), also on [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880598) |
 | Chinese edition, PDF | [`从RBC到HANK.pdf`](从RBC到HANK.pdf) |
 | All replication code, data and results | [`replication/`](replication/README.md#english) |
 | Dynare model files | English comments in [`replication/dynare/en`](replication/dynare/en), Chinese in [`replication/dynare/zh`](replication/dynare/zh) |

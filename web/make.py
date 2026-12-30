@@ -20,6 +20,7 @@ BOOK = HERE.parent
 CODE, SRC, SITE = BOOK / "replication", BOOK / "src", BOOK / "site"
 MATH = HERE / "static" / "math"
 REPO = "https://github.com/wenddymacro/from_rbc_to_hank"
+SSRN = "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880598"  # 英文版
 sys.path[:0] = [str(HERE), str(BOOK / "tools")]
 import build as pdf  # noqa: E402
 import tex  # noqa: E402
@@ -273,7 +274,7 @@ class Site:
 <h1>{TITLE[self.lang]}</h1>
 <p class="sub">{SUB[self.lang].replace("学习", "<wbr>学习")}</p>
 <p class="by"><b>{t("许文立", "Wenli Xu")}</b><br>{t("澳门城市大学金融学院", "Faculty of Finance, City University of Macau")}<br>wlxu@cityu.edu.mo<br>{t("2026 年 12 月", "December 2026")}</p>
-<div class="go"><a href="preface.html">{t("从前言读起", "Start with the preface")}</a><a href="lab.html">{t("代码实验室", "Code laboratory")}</a><a href="../assets/{"book-zh" if self.lang == "zh" else "book-en"}.pdf">{t("PDF 版", "PDF edition")}</a><a href="{REPO}" rel="noopener">{t("代码与数据", "Code and data")}</a></div>
+<div class="go"><a href="preface.html">{t("从前言读起", "Start with the preface")}</a><a href="lab.html">{t("代码实验室", "Code laboratory")}</a><a href="../assets/{"book-zh" if self.lang == "zh" else "book-en"}.pdf">{t("PDF 版", "PDF edition")}</a>{t("", f'<a href="{SSRN}" rel="noopener">SSRN</a>')}<a href="{REPO}" rel="noopener">{t("代码与数据", "Code and data")}</a></div>
 </div>
 <nav class="tower" aria-label="{t("各章的积木", "The blocks, chapter by chapter")}">{"".join(tower)}
 <p class="key">{t("从下往上读。第 1 至第 4 章是共同的塔基；第 5 至第 8 章各自独立，可以选读；第 9 至第 12 章一块压一块，应按顺序读。", "Read from the bottom up. Chapters 1 to 4 are the common base; Chapters 5 to 8 stand on their own and can be read selectively; Chapters 9 to 12 rest on one another and should be read in order.")}</p></nav></section>
@@ -283,7 +284,7 @@ class Site:
 <li>{t("右上角“中 / EN”切换语言，停在同一处。两种语言的公式、图表和小节编号相同。", "Switch language with the 中 / EN control at the top right; the page stays where you were. Equation, figure and section numbers are the same in both.")}</li>
 <li>{t("公式编号、图表编号和文献都可以把指针停在上面预览。按 / 键搜索全书。", "Hover over an equation number, a figure number or a citation to preview it. Press / to search the whole book.")}</li>
 <li>{t("每段 Dynare 代码都能在网页里直接运行。按“改参数”或“修改代码”之后再运行，新旧结果会画在同一张图里。计算在你的浏览器中完成，不需要安装 Dynare，也不上传任何内容。", "Every Dynare listing runs in the page. Change a parameter or edit the code and run it again, and the old and new results are drawn together. The calculation takes place in your browser: Dynare is not needed and nothing is uploaded.")}</li></ul></section>
-<footer class="foot">{t("许文立，澳门城市大学金融学院", "Wenli Xu, Faculty of Finance, City University of Macau")}<br>{t("全书、代码与数据：", "Book, code and data: ")}<a href="{REPO}" rel="noopener">{REPO.removeprefix("https://")}</a></footer>"""
+<footer class="foot">{t("许文立，澳门城市大学金融学院", "Wenli Xu, Faculty of Finance, City University of Macau")}<br>{t("全书、代码与数据：", "Book, code and data: ")}<a href="{REPO}" rel="noopener">{REPO.removeprefix("https://")}</a><br>{t("英文版下载（SSRN）：", "English edition on SSRN: ")}<a href="{SSRN}" rel="noopener">{SSRN.removeprefix("https://")}</a></footer>"""
         self.write("index", self.shell("index", TITLE[self.lang], body, kind="home"))
 
     def refs(self):
